@@ -7,33 +7,34 @@ Tag (opzionali): vela · costiera · GPS · SOG · mappa offline
 Visibilità: UNLISTED (condivisione solo tramite link)
 Note di rilascio v0.1.12: incollare release-notes/0.1.12.txt nella Play Console
  (formato: <en-US>…</en-US><de-DE>…</de-DE>, max. 500 caratteri per lingua)
+Copiare ogni blocco nella Play Console → Scheda store principale.
 Tono: progetto personale condiviso così com'è, non un lancio di prodotto.
 
 --- Nome app (max. 30 caratteri) ---
 SeaCheck
 
 --- Descrizione breve (max. 80 caratteri) ---
-Aiuto nav. costiera: GPS, SOG, mappa offline. Con carte di carta.
+SeaCheck mette il GPS sulla carta con allarme àncora e mappe offline.
 
 --- Descrizione completa (max. 4000 caratteri) ---
-SeaCheck l'ho costruito per le mie uscite in barca piccola. Un compagno di ponte alle carte cartacee, non un sostituto.
+SeaCheck è qualcosa che ho costruito per la mia navigazione su una piccola barca. È un'app companion da coperta per le carte nautiche cartacee, non un loro sostituto.
 
-Lo uso per la velocità, le coordinate, una posizione rapida sulla carta senza scendere sotto, schizzi di rotta e allarmi di ancora. Lo condivido nel caso possa servire a un altro navigatore costiero. Niente lancio, nessuna promessa di supporto. Uso a tuo rischio.
+La uso per velocità della barca, coordinate, una rapida posizione sulla carta senza scendere sotto coperta, schizzi di rotta e allarmi àncora. La condivido nel caso in cui un altro velista costiero la trovi utile. Nessun lancio, nessuna promessa di supporto. Uso a proprio rischio.
 
 NON PER LA NAVIGAZIONE PRIMARIA
-Solo aiuto alla navigazione. Non è un plotter certificato. Le mappe usano dati volontari OpenSeaMap / OpenStreetMap e possono essere obsolete. Porta sempre carte nautiche ufficiali e corrette.
+Ausilio alla navigazione soltanto. Non è un plotter cartografico certificato. Le mappe utilizzano dati volontari OpenSeaMap / OpenStreetMap e possono essere obsolete. Porti sempre con sé carte nautiche ufficiali corrette.
 
 FUNZIONI
 • GPS sulla carta: COG, SOG, rilevamento
-• Pianificazione di rotta, waypoint, export GPX
-• Pacchetti regioni offline (download Wi‑Fi)
-• Allarmi di ancora, arrivo e fuori rotta
+• Pianificazione dei passaggi, waypoint, esportazione GPX
+• Pacchetti regionali offline (download via Wi-Fi)
+• Allarmi di àncora, arrivo e fuori rotta
 • Registrazione della traccia
 • Interfaccia EN / DE
 
-Gratis. Senza pubblicità. Senza analytics. I dati restano sul tuo dispositivo.
+SeaCheck è gratuita, senza pubblicità e senza analytics, e i Suoi dati restano sul Suo dispositivo.
 
-Realizzato da Alexander Mäule / Software by Design GbR, Schleswig, Germania (progetto parallelo).
+Creata da Alexander Mäule / Software by Design GbR, Schleswig, Germania (progetto collaterale).
 
 --- Email di contatto ---
 info@software-by-design.de
