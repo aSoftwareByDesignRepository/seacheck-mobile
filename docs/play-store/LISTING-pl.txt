@@ -12,33 +12,31 @@ Ton: osobisty projekt poboczny udostępniony jak jest: nie premierę produktu.
 SeaCheck
 
 --- Krótki opis (maks. 80 znaków) ---
-Osobista naw. przybrzeżna: GPS, SOG, mapa offline. Z mapami papierowymi.
+SeaCheck wyświetla pozycję GPS na mapie z alarmem kotwicznym i mapami offline.
 
 --- Pełny opis (maks. 4000 znaków) ---
-SeaCheck zrobiłem na własne rejsy małą łodzią: towarzysz pokładowy do map papierowych, nie ich zamiennik.
-
-Używam go do prędkości, współrzędnych, szybkiej pozycji na mapie bez schodzenia pod pokład, szkiców trasy i alarmów kotwicznych. Udostępniam na wypadek, gdyby inny żeglarz przybrzeżny uznał to za przydatne. Bez premiery, bez obietnicy wsparcia, na własne ryzyko.
+SeaCheck zbudowałem dla własnych rejsów małą łodzią i używam go jako towarzysza pokładowego do map papierowych, a nie jako ich zamiennika. Używam go do prędkości łodzi, współrzędnych, szybkiego ustalenia pozycji na mapie bez schodzenia pod pokład, szkiców trasy oraz alarmów kotwicznych. Udostępniam go w nadziei, że inny żeglarz przybrzeżny uzna go za przydatny, bez premiery produktu i bez obietnicy wsparcia, a korzystanie z niego odbywa się na własne ryzyko użytkownika.
 
 NIE DO NAWIGACJI GŁÓWNEJ
-Tylko pomoc nawigacyjna. To nie certyfikowany ploter. Mapy korzystają z danych wolontariuszy OpenSeaMap / OpenStreetMap i mogą być nieaktualne. Zawsze miej na pokładzie oficjalne, poprawione mapy morskie.
+Jest to wyłącznie pomoc nawigacyjna, a nie certyfikowany ploter map. Mapy korzystają z danych wolontariuszy OpenSeaMap i OpenStreetMap, które mogą być nieaktualne, dlatego należy zawsze mieć na pokładzie oficjalne, poprawione mapy morskie.
 
 FUNKCJE
-• GPS na mapie: COG, SOG, namiar
-• Planowanie przejścia, waypointy, eksport GPX
-• Pakiety regionów offline (pobieranie przez Wi‑Fi)
+• GPS na mapie: COG, SOG i namiar
+• Planowanie przejścia, punkty trasy i eksport GPX
+• Pakiety regionów offline pobierane przez Wi-Fi
 • Alarmy kotwicy, przybycia i zejścia z kursu
 • Nagrywanie śladu
-• UI EN / DE
+• Interfejs EN i DE
 
-Za darmo. Bez reklam. Bez analytics. Dane zostają na Twoim urządzeniu.
+SeaCheck jest bezpłatny, bez reklam i bez analityki, a dane pozostają na urządzeniu użytkownika.
 
-Zrobił Alexander Mäule / Software by Design GbR, Schleswig, Niemcy (projekt poboczny).
+Zbudował Alexander Mäule / Software by Design GbR, Schleswig, Niemcy (projekt poboczny).
 
 --- E-mail kontaktowy ---
 info@software-by-design.de
 
 --- Strona WWW ---
-(opcjonalnie, zostaw puste lub software-by-design.de)
+(opcjonalnie, proszę pozostawić puste lub użyć software-by-design.de)
 
 --- Polityka prywatności ---
 https://nextcloud.software-by-design.de/pl/privacy-seacheck-mobile.html
