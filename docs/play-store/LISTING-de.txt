@@ -13,12 +13,12 @@ Ton: persönliches Projekt, weitergegeben wie besehen: kein Produkt-Launch.
 SeaCheck
 
 --- Kurzbeschreibung (max. 80 Zeichen) ---
-Persönliche Küsten-Nav: GPS, Fahrt, Offline-Karte. Begleiter zu Papierkarten.
+Sie ergänzen Ihre Papierkarten an Bord um GPS, Fahrt und Offline-Karte.
 
 --- Vollständige Beschreibung ---
-SeaCheck habe ich für mein eigenes kleines Boot gebaut. Ein Begleiter zu den Papierkarten an Deck, kein Ersatz dafür.
+SeaCheck habe ich für mein eigenes kleines Boot gebaut. Die App ergänzt die Papierkarten an Deck und ersetzt sie nicht.
 
-Ich nutze es für Fahrt, Koordinaten, schnelle Positionsanzeige ohne unter Deck zu gehen, Törnskizzen und Ankeralarme. Ich stelle es einfach bereit, falls es anderen Küstenseglern hilft. Kein Launch, kein Support-Versprechen. Nutzung auf eigene Verantwortung.
+Ich nutze sie für Fahrt, Koordinaten und eine schnelle Positionsanzeige, ohne unter Deck gehen zu müssen, außerdem für Törnskizzen und Ankeralarme. Ich stelle sie bereit, falls sie anderen Küstenseglern hilft. Einen Produktlaunch und ein Supportversprechen gibt es nicht; Sie nutzen die App auf eigene Verantwortung.
 
 NICHT FÜR HAUPTNAVIGATION
 Nur Navigationshilfe. Kein zertifizierter Kartenplotter. Karten aus OpenSeaMap/OpenStreetMap-Freiwilligendaten, können veraltet sein. Immer offizielle, berichtigte Seekarten mitführen.
@@ -31,7 +31,7 @@ FUNKTIONEN
 • Track-Aufzeichnung
 • DE / EN Oberfläche
 
-Kostenlos. Keine Werbung. Keine Analyse-SDKs. Daten bleiben auf dem Gerät.
+Die Nutzung ist kostenlos, ohne Werbung und ohne Analyse-SDKs. Ihre Daten bleiben auf dem Gerät.
 
 Von Alexander Mäule / Software by Design GbR, Schleswig (Nebenprojekt).
 
