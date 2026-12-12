@@ -13,27 +13,27 @@ Tono: proyecto personal compartido tal cual, no es un lanzamiento de producto.
 SeaCheck
 
 --- Descripción breve (máx. 80 caracteres) ---
-Ayuda nav. costera: GPS, SOG, mapa offline. Con cartas de papel.
+SeaCheck muestra el GPS en la carta, con alarma de ancla y mapas sin conexión.
 
 --- Descripción completa (máx. 4000 caracteres) ---
-SeaCheck lo hice para mi propia navegación en barco pequeño. Un compañero de cubierta junto a las cartas de papel, no un sustituto.
+SeaCheck es algo que construí para mi propia navegación en velero pequeño. Es una compañera de cubierta para las cartas de papel, no un sustituto de ellas.
 
-Lo uso para la velocidad, las coordenadas, una posición rápida en la carta sin bajar abajo, bocetos de derrota y alarmas de ancla. Lo comparto por si a otro navegante costero le resulta útil. Sin lanzamiento, sin promesa de soporte. Úsalo bajo tu propia responsabilidad.
+La uso para la velocidad del barco, las coordenadas, una posición rápida en la carta sin bajar al interior, bocetos de travesía y alarmas de ancla. La comparto por si otro navegante costero la encuentra útil. Sin lanzamiento, sin promesa de soporte. Úsela bajo su propia responsabilidad.
 
 NO PARA NAVEGACIÓN PRINCIPAL
-Solo ayuda a la navegación. No es un plotter certificado. Los mapas usan datos voluntarios de OpenSeaMap / OpenStreetMap y pueden estar desactualizados. Lleva siempre cartas náuticas oficiales y corregidas.
+Solo es una ayuda a la navegación. No es un plóter cartográfico certificado. Los mapas utilizan datos voluntarios de OpenSeaMap y OpenStreetMap y pueden estar desactualizados. Lleve siempre cartas náuticas oficiales y corregidas.
 
 FUNCIONES
-• GPS en la carta: COG, SOG, demora
-• Planificación de derrota, waypoints, export GPX
-• Paquetes de regiones sin conexión (descarga por Wi‑Fi)
-• Alarmas de ancla, llegada y desviación de rumbo
+• GPS en la carta: COG, SOG y demora
+• Planificación de travesía, waypoints y exportación GPX
+• Paquetes regionales sin conexión (descarga por Wi-Fi)
+• Alarmas de ancla, llegada y desviación del rumbo
 • Grabación de track
-• Interfaz EN / DE
+• Interfaz en EN y DE
 
-Gratis. Sin anuncios. Sin analytics. Los datos se quedan en tu dispositivo.
+SeaCheck es gratuita, sin publicidad y sin analítica, y sus datos permanecen en su dispositivo.
 
-Hecho por Alexander Mäule / Software by Design GbR, Schleswig, Alemania (proyecto paralelo).
+Creada por Alexander Mäule / Software by Design GbR, Schleswig, Alemania (proyecto paralelo).
 
 --- Correo de contacto ---
 info@software-by-design.de
