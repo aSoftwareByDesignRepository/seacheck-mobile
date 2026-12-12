@@ -12,25 +12,25 @@ Ton: personligt sidoprojekt delat som det är, inte en produktlansering.
 SeaCheck
 
 --- Kort beskrivning (max 80 tecken) ---
-Personlig kustnav: GPS, fart, offlinekarta. Med papperssjökort.
+SeaCheck lägger GPS på sjökortet med ankarlarm och offlinekartor.
 
 --- Fullständig beskrivning (max 4000 tecken) ---
-SeaCheck byggde jag för min egen småbåtssegling. En däckscompanion till papperssjökort, inte en ersättare.
+SeaCheck är något jag har byggt för min egen småbåtssegling. Det är en däckskamrat till papperssjökort, inte en ersättning för dem.
 
-Jag använder den för fart, koordinater, snabb kartposition utan att gå ner, ruttutkast och ankaralarm. Jag delar den ifall en annan kustseglare har nytta av den. Ingen lansering, inget supportlöfte, på egen risk.
+Jag använder den för båtens fart, koordinater, en snabb sjökortsposition utan att gå under däck, passagesorienteringar och ankarlarm. Jag delar den om en annan kustseglare har nytta av den. Ingen lansering och inget supportlöfte. Använd den på egen risk.
 
-INTE FÖR PRIMÄRNAVIGERING
-Endast navigeringshjälp. Inte en certifierad plotter. Kartorna bygger på OpenSeaMap / OpenStreetMap-volontärdata och kan vara inaktuella. Ha alltid officiella, korrigerade sjökort ombord.
+INTE FÖR PRIMÄR NAVIGERING
+Endast hjälpmedel för navigering. Ingen certifierad sjökortsplotter. Kartorna använder volontärdata från OpenSeaMap / OpenStreetMap och kan vara föråldrade. Ha alltid officiella, rättade sjökort ombord.
 
 FUNKTIONER
-• GPS på kartan: COG, SOG, bäring
-• Passagerplanering, waypoints, GPX-export
-• Offline-regionpaket (nedladdning via Wi‑Fi)
+• GPS på sjökortet: COG, SOG, bäring
+• Passageplanering, waypoints och GPX-export
+• Offline-regionpaket (nedladdning via Wi-Fi)
 • Ankar-, ankomst- och kursavvikelsealarm
 • Spårinspelning
-• UI EN / DE
+• Gränssnitt på EN / DE
 
-Gratis. Inga annonser. Ingen analytics. Data stannar på din enhet.
+SeaCheck är kostnadsfritt, utan annonser och utan analys, och era data stannar på er enhet.
 
 Byggd av Alexander Mäule / Software by Design GbR, Schleswig, Tyskland (sidoprojekt).
 
