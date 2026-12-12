@@ -1,0 +1,46 @@
+Version: 0.1.12
+Build: 12
+=== GOOGLE PLAY LİSTESİ — TÜRKÇE (tr-TR) ===
+Paket adı: de.softwarebydesign.seacheck
+Kategori (Mağaza ayarları): Haritalar ve Navigasyon
+Etiketler (isteğe bağlı): yelken · kıyı · GPS · SOG · çevrimdışı harita
+Görünürlük: LİSTEDE YOK (yalnızca bağlantı paylaşılır)
+Sürüm notları v0.1.12: release-notes/0.1.12.txt dosyasını Play Console'a yapıştırın
+ (biçim: <en-US>…</en-US><de-DE>…</de-DE>, yerel başına en çok 500 karakter)
+Her bloğu Play Console → Ana mağaza girişine kopyalayın.
+Ton: olduğu gibi paylaşılan kişisel bir projedir, ürün lansmanı değildir.
+
+--- Uygulama adı (en çok 30 karakter) ---
+SeaCheck
+
+--- Kısa açıklama (en çok 80 karakter) ---
+SeaCheck GPS'i haritaya koyar; demir alarmı ve çevrimdışı haritalar sunar.
+
+--- Tam açıklama (en çok 4000 karakter) ---
+SeaCheck'i kendi küçük teknemle yelken yapmak için kendim yaptım. Bu uygulama güvertede kâğıt haritaların yanında kullanılır, onların yerine geçmez.
+
+Tekne hızı, koordinatlar, aşağı inmeden hızlı harita konumu, rota taslakları ve demir alarmları için kullanıyorum. Başka bir kıyı yelkencisinin işine yarayabileceğini umarak paylaşıyorum. Lansman yoktur, destek sözü yoktur. Sorumluluk size aittir; kendi riskinizle kullanın.
+
+BİRİNCİL SEYİR İÇİN DEĞİL
+Yalnızca seyre yardımcı olur. Sertifikalı bir çizelge çizici değildir. Haritalar OpenSeaMap / OpenStreetMap gönüllü verilerini kullanır ve güncel olmayabilir. Her zaman resmi ve düzeltilmiş denizcilik haritalarınızı yanınızda taşıyın.
+
+ÖZELLİKLER
+• Harita üzerinde GPS: COG, SOG, istikamet
+• Rota planlama, yol noktaları, GPX dışa aktarımı
+• Çevrimdışı bölge paketleri (Wi-Fi ile indirme)
+• Demir, varış ve rota dışına çıkma alarmları
+• İz kaydı
+• EN / DE kullanıcı arayüzü
+
+SeaCheck ücretsizdir; reklam ve analitik yoktur, verileriniz cihazınızda kalır.
+
+Alexander Mäule / Software by Design GbR, Schleswig, Almanya tarafından yapılmıştır (yan proje).
+
+--- İletişim e-postası ---
+info@software-by-design.de
+
+--- Web sitesi ---
+(isteğe bağlı, boş bırakın ya da software-by-design.de kullanın)
+
+--- Gizlilik politikası URL'si ---
+https://nextcloud.software-by-design.de/tr/gizlilik-seacheck-mobile.html
