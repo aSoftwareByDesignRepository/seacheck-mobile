@@ -13,27 +13,27 @@ Toon: persoonlijk project gedeeld zoals het is. Geen productlancering.
 SeaCheck
 
 --- Korte beschrijving (max. 80 tekens) ---
-Persoonlijke kustnav: GPS, vaart, offlinekaart. Bij papieren kaarten.
+SeaCheck plaatst uw GPS-positie op de kaart, met ankeralarm en offline kaarten.
 
 --- Volledige beschrijving (max. 4000 tekens) ---
-SeaCheck heb ik gemaakt voor mijn eigen zeilen in een klein bootje. Een dekgenoot naast papieren kaarten, geen vervanging ervan.
+SeaCheck is iets dat ik heb gebouwd voor mijn eigen zeilen met een klein bootje. De app is een compagnon naast papieren kaarten aan dek en geen vervanging van die kaarten.
 
-Ik gebruik het voor vaart, coördinaten, snel de positie op de kaart zonder onderdeks te gaan, routeschetsen en ankeralarms. Ik deel het voor het geval een andere kustzeiler er iets aan heeft. Geen lancering, geen supportbelofte. Gebruik op eigen risico.
+Ik gebruik SeaCheck voor bootsnelheid, coördinaten, een snelle kaartpositie zonder onderdeks te gaan, routeschetsen en ankeralarms. Ik deel de app voor het geval een andere kustzeiler haar nuttig vindt. Er is geen lancering en geen supportbelofte. Gebruik is op uw eigen risico.
 
 NIET VOOR PRIMAIRE NAVIGATIE
-Alleen navigatiehulp. Geen gecertificeerde kaartplotter. Kaarten komen uit OpenSeaMap-/OpenStreetMap-vrijwilligersdata en kunnen verouderd zijn. Neem altijd officiële, gecorrigeerde zeekaarten mee.
+De app is uitsluitend een navigatiehulp. De app is geen gecertificeerde kaartplotter. De kaarten gebruiken vrijwilligersgegevens van OpenSeaMap en OpenStreetMap en kunnen verouderd zijn. Neemt u altijd officiële, gecorrigeerde zeekaarten mee.
 
 FUNCTIES
-• GPS op de kaart: COG, SOG, peiling
-• Routeplanning, waypoints, GPX-export
-• Offline-regiopakketten (download via Wi‑Fi)
-• Anker-, aankomst- en koersafwijkingsalarmen
-• Trackopname
-• EN / DE-interface
+• GPS op de kaart: COG, SOG en peiling.
+• Routeplanning, waypoints en GPX-export.
+• Offline regiopakketten (download via wifi).
+• Anker-, aankomst- en koersafwijkingalarms.
+• Trackopname.
+• Interface in het Engels en Duits (EN/DE).
 
-Gratis. Geen ads. Geen analytics. Gegevens blijven op je apparaat.
+SeaCheck is gratis, er worden geen advertenties en geen analytics gebruikt en uw gegevens blijven op uw apparaat.
 
-Gemaakt door Alexander Mäule / Software by Design GbR, Schleswig, Duitsland (nevenproject).
+Gebouwd door Alexander Mäule / Software by Design GbR, Schleswig, Duitsland (nevenproject).
 
 --- Contact-e-mail ---
 info@software-by-design.de
