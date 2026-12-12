@@ -12,25 +12,25 @@ Tone: personlig sideprosjekt delt som det er, ikke en produktlansering.
 SeaCheck
 
 --- Kort beskrivelse (maks. 80 tegn) ---
-Personlig kystnav: GPS, fart, offlinekart. Sammen med papirkart.
+SeaCheck legger GPS på kartet med ankeralarm og offline-kart.
 
 --- Full beskrivelse (maks. 4000 tegn) ---
-SeaCheck bygde jeg for egen småbåtseiling. En dekkskompanjong til papirsjøkart, ikke en erstatning.
+SeaCheck er noe jeg bygde for min egen småbåtseiling. Det er en dekkvennlig følgesvenn til papirsjøkart, ikke en erstatning for dem.
 
-Jeg bruker den til fart, koordinater, rask kartposisjon uten å gå under dekk, ruteskisser og ankeralarmer. Jeg deler den i tilfelle en annen kystseiler har nytte av den. Ingen lansering, ingen supportgaranti, på egen risiko.
+Jeg bruker den til båtfart, koordinater, en rask kartposisjon uten å gå under dekk, passasjeskisser og ankeralarmer. Jeg deler den i tilfelle en annen kystseiler har nytte av den. Ingen lansering, ingen supportløfte. Bruk på egen risiko.
 
 IKKE FOR PRIMÆRNAVIGASJON
-Kun navigasjonshjelp. Ikke en sertifisert plotter. Kartene bruker OpenSeaMap / OpenStreetMap-frivilligdata og kan være utdaterte. Ha alltid offisielle, korrigerte sjøkart om bord.
+Kun et navigasjonshjelpemiddel. Ikke en sertifisert kartplotter. Kartene bruker frivillige data fra OpenSeaMap/OpenStreetMap og kan være utdaterte. Ha alltid offisielle, korrigerte sjøkart om bord.
 
 FUNKSJONER
-• GPS på kartet: COG, SOG, peiling
-• Passasjeplanlegging, waypoints, GPX-eksport
+• GPS på kartet: COG, SOG, kurs
+• Passasjeplanlegging, veipunkter, GPX-eksport
 • Offline-regionpakker (nedlasting over Wi‑Fi)
 • Anker-, ankomst- og kursavviksalarmer
 • Sporopptak
-• UI EN / DE
+• EN/DE-grensesnitt
 
-Gratis. Ingen reklame. Ingen analytics. Data blir på enheten din.
+SeaCheck er gratis, uten annonser og uten analyse, og dataene deres blir på enheten deres.
 
 Bygget av Alexander Mäule / Software by Design GbR, Schleswig, Tyskland (sideprosjekt).
 
