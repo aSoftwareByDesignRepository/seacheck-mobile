@@ -1,0 +1,46 @@
+Version: 0.1.12
+Build: 12
+=== GOOGLE PLAY 商品詳情 — 繁體中文（zh-TW）===
+套件名稱：de.softwarebydesign.seacheck
+類別（商店設定）：地圖與導航
+標籤（可選）：航行 · 沿岸 · GPS · SOG · 離線地圖
+可見性：未公開（僅分享連結）
+發行說明 v0.1.12：將 release-notes/0.1.12.txt 貼到 Play Console
+（格式：<en-US>…</en-US><de-DE>…</de-DE>，每個語言環境最多 500 字元）
+將各區塊複製到 Play Console → 主要商品詳情。
+語氣：個人專案，原樣分享，不是產品發表。
+
+--- 應用程式名稱（最多 30 字元）---
+SeaCheck
+
+--- 簡短說明（最多 80 字元）---
+SeaCheck 在海圖上顯示 GPS，附錨泊警報與離線地圖。
+
+--- 完整說明（最多 4000 字元）---
+SeaCheck 是我為自己的小型帆船航行打造的產品。它是紙海圖旁的甲板移動與終端應用，不是替代品。
+
+我用它查看船速、座標、不必下艙即可快速定位的海圖位置、航段草圖與錨泊警報。我分享它，是希望另一位沿岸帆船水手也能覺得有用。沒有發表，沒有支援承諾。風險由您自行承擔。
+
+不適用於主要導航
+僅為航行輔助，不是經認證的海圖繪圖儀。地圖使用 OpenSeaMap／OpenStreetMap 的志願者資料，可能已過時。請務必攜帶官方、已校正的航海海圖。
+
+功能
+• 海圖上的 GPS：COG、SOG、方位
+• 航段規劃、航點、GPX 匯出
+• 離線區域包（Wi-Fi 下載）
+• 錨泊、抵達與偏離航線警報
+• 航跡記錄
+• 英文／德文介面
+
+SeaCheck 免費，無廣告、無分析，您的資料留在您的裝置上。
+
+由 Alexander Mäule／Software by Design GbR, Schleswig, Germany 打造（個人專案）。
+
+--- 聯絡電子郵件 ---
+info@software-by-design.de
+
+--- 網站 ---
+（可選，留空或使用 software-by-design.de）
+
+--- 隱私權政策網址 ---
+https://nextcloud.software-by-design.de/zh-hant/privacy-seacheck-mobile.html
