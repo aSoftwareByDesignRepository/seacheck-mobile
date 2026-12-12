@@ -13,27 +13,27 @@ Tone: personligt projekt delt som det er, ikke et produktlaunch.
 SeaCheck
 
 --- Kort beskrivelse (maks. 80 tegn) ---
-Personlig kystnav: GPS, fart, offline-kort. Sammen med papirkort.
+SeaCheck viser GPS-positionen på kortet og giver ankeralarm og offline-kort.
 
 --- Fuld beskrivelse (maks. 4000 tegn) ---
-SeaCheck har jeg bygget til min egen sejllads i en lille båd. En dæksledsager til papirkortene, ikke en erstatning for dem.
+SeaCheck har jeg bygget til min egen sejlads i en lille båd. Det er en ledsager ved siden af papirkortene på dækket og ikke en erstatning for dem.
 
-Jeg bruger den til fart, koordinater, hurtig positionsvisning uden at gå under dæk, ruteskitser og ankeralarmer. Jeg deler den, hvis en anden kystsejler kan bruge den. Intet launch, intet supportløfte. Brug på eget ansvar.
+Jeg bruger den til bådfart, koordinater, en hurtig kortposition uden at gå under dæk, ruteudsnit og ankeralarmer. Jeg deler den i håb om, at en anden kystsejler kan bruge den. Ingen lancering og intet supportløfte. I bruger den på eget ansvar.
 
-IKKE TIL PRIMÆRNAVIGATION
-Kun navigationshjælp. Ikke en certificeret kortplotter. Kortene bygger på OpenSeaMap-/OpenStreetMap-frivilligdata og kan være forældede. Medbring altid officielle, rettede søkort.
+IKKE TIL PRIMÆR NAVIGATION
+Kun et navigationshjælpemiddel. Ikke en certificeret kortplotter. Kortene bygger på frivillige data fra OpenSeaMap og OpenStreetMap og kan være forældede. Medbring altid officielle og rettede søkort.
 
 FUNKTIONER
-• GPS på kortet: COG, SOG, pejling
-• Ruteplanlægning, waypoints, GPX-eksport
-• Offline-regionpakker (Wi‑Fi-download)
+• GPS på kortet: COG, SOG og pejling
+• Ruteplanlægning, waypoints og GPX-eksport
+• Offline-regionpakker (download via Wi-Fi)
 • Anker-, ankomst- og kursafvigelsesalarmer
-• Track-optagelse
-• EN / DE-grænseflade
+• Sporoptagelse
+• Brugergrænseflade på engelsk og tysk
 
-Gratis. Ingen reklamer. Ingen analytics. Data bliver på din enhed.
+SeaCheck er gratis uden reklamer og uden analyse, og jeres data bliver på jeres enhed.
 
-Lavet af Alexander Mäule / Software by Design GbR, Schleswig, Tyskland (sideprojekt).
+Bygget af Alexander Mäule og Software by Design GbR, Schleswig, Tyskland (sideprojekt).
 
 --- Kontakt-e-mail ---
 info@software-by-design.de
