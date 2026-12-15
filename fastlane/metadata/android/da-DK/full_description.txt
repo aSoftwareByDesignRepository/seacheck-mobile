@@ -1,18 +1,18 @@
-SeaCheck har jeg bygget til min egen sejllads i en lille båd. En dæksledsager til papirkortene, ikke en erstatning for dem.
+SeaCheck er noget, jeg har bygget til min egen sejlads i en lille båd. Det er en ledsager ved siden af papirkortene på dækket, ikke en erstatning for dem.
 
-Jeg bruger den til fart, koordinater, hurtig positionsvisning uden at gå under dæk, ruteskitser og ankeralarmer. Jeg deler den, hvis en anden kystsejler kan bruge den. Intet launch, intet supportløfte. Brug på eget ansvar.
+Jeg bruger det til bådens fart, koordinater, en hurtig kortposition uden at gå nedenunder, passageskitser og ankeralarmer. Jeg deler det, i tilfælde af at en anden kystsejler finder det nyttigt. Ingen lancering og intet løfte om support. Brug på eget ansvar.
 
-IKKE TIL PRIMÆRNAVIGATION
-Kun navigationshjælp. Ikke en certificeret kortplotter. Kortene bygger på OpenSeaMap-/OpenStreetMap-frivilligdata og kan være forældede. Medbring altid officielle, rettede søkort.
+IKKE TIL PRIMÆR NAVIGATION
+Kun hjælp til navigation. Ingen certificeret kortplotter. Kort bruger frivillige data fra OpenSeaMap og OpenStreetMap og kan være forældede. Medbring altid officielle, rettede søkort.
 
 FUNKTIONER
-• GPS på kortet: COG, SOG, pejling
-• Ruteplanlægning, waypoints, GPX-eksport
-• Offline-regionpakker (Wi‑Fi-download)
-• Anker-, ankomst- og kursafvigelsesalarmer
-• Track-optagelse
-• EN / DE-grænseflade
+• GPS på kortet: COG, SOG og pejling
+• Passageplanlægning, vejpunkter og eksport til GPX
+• Offline regionpakker med download over Wi-Fi
+• Ankeralarmer samt alarmer ved ankomst og afvigelse fra kursen
+• Registrering af spor
+• Brugerflade på engelsk og tysk
 
-Gratis. Ingen reklamer. Ingen analytics. Data bliver på din enhed.
+SeaCheck er gratis, uden reklamer og uden analyse. Dine data bliver på din enhed.
 
-Lavet af Alexander Mäule / Software by Design GbR, Schleswig, Tyskland (sideprojekt).
+Bygget af Alexander Mäule og Software by Design GbR, Schleswig, Tyskland (sideprojekt).

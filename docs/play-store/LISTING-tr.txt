@@ -1,40 +1,40 @@
 Version: 0.1.12
 Build: 12
-=== GOOGLE PLAY LİSTESİ — TÜRKÇE (tr-TR) ===
+=== GOOGLE PLAY LİSTESİ: TÜRKÇE (tr-TR) ===
 Paket adı: de.softwarebydesign.seacheck
 Kategori (Mağaza ayarları): Haritalar ve Navigasyon
 Etiketler (isteğe bağlı): yelken · kıyı · GPS · SOG · çevrimdışı harita
-Görünürlük: LİSTEDE YOK (yalnızca bağlantı paylaşılır)
+Görünürlük: LİSTE DEĞİL (yalnızca bağlantıyı paylaşın)
 Sürüm notları v0.1.12: release-notes/0.1.12.txt dosyasını Play Console'a yapıştırın
- (biçim: <en-US>…</en-US><de-DE>…</de-DE>, yerel başına en çok 500 karakter)
-Her bloğu Play Console → Ana mağaza girişine kopyalayın.
-Ton: olduğu gibi paylaşılan kişisel bir projedir, ürün lansmanı değildir.
+ (biçim: <en-US>…</en-US><de-DE>…</de-DE>, dil başına en çok 500 karakter)
+Her bloğu Play Console → Ana mağaza girişi bölümüne kopyalayın.
+Ton: olduğu gibi paylaşılan kişisel proje, ürün lansmanı değildir.
 
 --- Uygulama adı (en çok 30 karakter) ---
 SeaCheck
 
 --- Kısa açıklama (en çok 80 karakter) ---
-SeaCheck GPS'i haritaya koyar; demir alarmı ve çevrimdışı haritalar sunar.
+SeaCheck haritaya GPS ekler. Çapa alarmı ve çevrimdışı haritalar dahildir.
 
 --- Tam açıklama (en çok 4000 karakter) ---
-SeaCheck'i kendi küçük teknemle yelken yapmak için kendim yaptım. Bu uygulama güvertede kâğıt haritaların yanında kullanılır, onların yerine geçmez.
+SeaCheck'i kendi küçük tekne yelkenim için yaptım. Kâğıt haritaların yanında güvertede kullanılan bir eşlik uygulamasıdır. Onların yerine geçmez.
 
-Tekne hızı, koordinatlar, aşağı inmeden hızlı harita konumu, rota taslakları ve demir alarmları için kullanıyorum. Başka bir kıyı yelkencisinin işine yarayabileceğini umarak paylaşıyorum. Lansman yoktur, destek sözü yoktur. Sorumluluk size aittir; kendi riskinizle kullanın.
+Tekne hızı, koordinatlar, aşağı inmeden hızlı harita konumu, seyir taslakları ve çapa alarmları için kullanıyorum. Başka bir kıyı yelkencisinin işine yararsa diye paylaşıyorum. Lansman yoktur, destek sözü yoktur. Sorumluluk size aittir.
 
-BİRİNCİL SEYİR İÇİN DEĞİL
-Yalnızca seyre yardımcı olur. Sertifikalı bir çizelge çizici değildir. Haritalar OpenSeaMap / OpenStreetMap gönüllü verilerini kullanır ve güncel olmayabilir. Her zaman resmi ve düzeltilmiş denizcilik haritalarınızı yanınızda taşıyın.
+BİRİNCİL NAVİGASYON İÇİN DEĞİLDİR
+Yalnızca navigasyon yardımıdır. Sertifikalı harita çizici değildir. Haritalar OpenSeaMap ve OpenStreetMap gönüllü verisini kullanır ve güncel olmayabilir. Her zaman resmî, düzeltilmiş deniz haritalarını yanınızda taşıyın.
 
 ÖZELLİKLER
-• Harita üzerinde GPS: COG, SOG, istikamet
-• Rota planlama, yol noktaları, GPX dışa aktarımı
-• Çevrimdışı bölge paketleri (Wi-Fi ile indirme)
-• Demir, varış ve rota dışına çıkma alarmları
+• Haritada GPS: COG, SOG, kerteriz
+• Seyir planlama, ara noktalar, GPX dışa aktarımı
+• Wi-Fi indirmesiyle çevrimdışı bölge paketleri
+• Çapa, varış ve rota dışı alarmları
 • İz kaydı
-• EN / DE kullanıcı arayüzü
+• EN ve DE arayüz
 
-SeaCheck ücretsizdir; reklam ve analitik yoktur, verileriniz cihazınızda kalır.
+SeaCheck ücretsizdir. Reklam ve analiz yoktur. Verileriniz cihazınızda kalır.
 
-Alexander Mäule / Software by Design GbR, Schleswig, Almanya tarafından yapılmıştır (yan proje).
+Yapan: Alexander Mäule / Software by Design GbR, Schleswig, Almanya (yan proje).
 
 --- İletişim e-postası ---
 info@software-by-design.de

@@ -2,51 +2,63 @@
 Bundle ID: de.softwarebydesign.seacheck
 Version: 0.1.12
 Build: 12
-Add localization: Dutch
+Category: Navigatie (primair). Secundair, Hulpprogramma's, indien aangeboden.
 
 --- Name (max 30) ---
 SeaCheck
 
 --- Subtitle (max 30) ---
-Kustnavigatie-hulp
+Kustnavigatie voor zeilers
 
---- Promotional text (max 170, optional, editable without a new review) ---
-GPS op de kaart, anker alarm en offline-pakketten. Een dek-maatje bij de papieren kaarten, geen gecertificeerde plotter. Geen account.
+--- Promotional text (max 170, optional) ---
+GPS op de kaart, ankeralarm, offline pakketten. Een begeleider aan dek bij papieren kaarten, geen gecertificeerde plotter. Geen account.
 
 --- Keywords (max 100, commas, no spaces after commas) ---
-zeilen,kust,GPS,kaart,anker,offline,OpenSeaMap,route,navigatie,boot
+zeilen,kust,GPS,kaart,anker,offline,OpenSeaMap,passage,navigatie,boot
 
 --- Description (max 4000) ---
-SeaCheck heb ik gemaakt voor mijn eigen zeilen in een klein bootje. Een dekgenoot naast papieren kaarten, geen vervanging ervan.
+SeaCheck is een persoonlijke begeleider voor kustnavigatie bij het zeilen met een kleine boot. Een hulpmiddel aan dek bij papieren kaarten, geen vervanging van officiële zeekaarten. Hij is gebouwd voor de kuip van een kleine boot: fel genoeg om in de zon te lezen, eenvoudig genoeg om met één hand te bedienen en eerlijk over wat hij niet is.
 
-Ik gebruik het voor vaart, coördinaten, snel de positie op de kaart zonder onderdeks te gaan, routeschetsen en ankeralarms. Ik deel het voor het geval een andere kustzeiler er iets aan heeft. Geen lancering, geen supportbelofte. Gebruik op eigen risico.
+Voor wie
+• Kustzeilers die GPS op een kaart, passageschetsen en ankeralarmen willen, zonder cloudaccount
+• Schippers die OpenSeaMap-regio's via wifi downloaden voor offline gebruik onderweg
 
-Niet voor primaire navigatie
-Alleen navigatiehulp. Geen gecertificeerde kaartplotter. Kaarten komen uit OpenSeaMap-/OpenStreetMap-vrijwilligersdata en kunnen verouderd zijn. Neem altijd officiële, gecorrigeerde zeekaarten mee.
+Wat je nodig hebt
+• Een Android- of een iPhone/iPad-toestel met GPS
+• Optioneel: wifi om offline kaartpakketten te downloaden
+• Geen registratie, geen Nextcloud-server, geen licentiesleutel
 
-Functies
+Wat de app doet
 • GPS op de kaart: COG, SOG, peiling
-• Routeplanning, waypoints, GPX-export
-• Offline-regiopakketten (download via Wi‑Fi)
-• Anker-, aankomst- en koersafwijkingsalarmen
-• Trackopname
-• UI in het Engels en Duits (plus meer EU-talen)
+• Passages plannen, waypoints, GPX-export
+• Offline regiopakketten (basislaag van OpenSeaMap + betonning)
+• Optionele online dieptlaag (GEBCO WMS, alleen online)
+• Anker-, aankomst- en uit-koersalarmen
+• Trackregistratie
+• Interface in het Engels en Duits (plus meer EU-talen)
 
-Gratis. Geen ads. Geen analytics. Gegevens blijven op je apparaat.
+Belangrijk: niet voor primaire navigatie
+Alleen een hulpmiddel voor navigatie. Kaarten gebruiken vrijwilligersgegevens van OpenSeaMap / OpenStreetMap en kunnen verouderd zijn. Neem altijd officiële, gecorrigeerde zeekaarten mee.
 
-Gemaakt door Alexander Mäule / Software by Design GbR, Schleswig, Duitsland (nevenproject).
+Privacy
+• Geen analytics- of advertentie-SDK's van derden
+• Passages, tracks en GPS-geschiedenis blijven op je toestel
+• Online kaarttegels en optionele Overpass-opzoekingen kunnen onthullen welke kaartgebieden je bekijkt (zie privacybeleid)
+
+Uitgever: Software by Design GbR, Schleswig, Duitsland · info@software-by-design.de
 
 --- What's New (this version) ---
 • Een crash na een verse installatie / onboarding verholpen
-• Duidelijkere downloadvoortgang en annuleren tijdens het opslaan van offline-pakketten
+• Het downloaden van kaarten verduistert niet langer andere tabs op Android
+• Duidelijkere downloadvoortgang en annuleren tijdens het opslaan van offline pakketten
 
---- Support URL ---
+--- Support-URL ---
 https://software-by-design.de
 
---- Marketing URL ---
+--- Marketing-URL ---
 https://software-by-design.de
 
---- Privacy policy URL ---
+--- Privacybeleid-URL ---
 https://nextcloud.software-by-design.de/nl/privacy-seacheck-mobile.html
 
 --- Copyright ---

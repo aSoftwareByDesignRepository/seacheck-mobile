@@ -6,31 +6,33 @@ Kategori (butikkinnstillinger): Kart og navigasjon
 Tagger (valgfritt): seiling · kyst · GPS · SOG · offlinekart
 Synlighet: UNLISTED (kun delingslenke)
 Versjonsmerknader v0.1.12: lim inn release-notes/0.1.12.txt i Play Console
-Tone: personlig sideprosjekt delt som det er, ikke en produktlansering.
+ (format: <en-US>…</en-US><de-DE>…</de-DE>, maks. 500 tegn per språk)
+Kopier hver blokk til Play Console → Hovedoppføring i butikken.
+Tone: personlig prosjekt delt som det er, ikke en produktlansering.
 
---- Appnavn (maks. 30 tegn) ---
+--- App-navn (maks. 30 tegn) ---
 SeaCheck
 
 --- Kort beskrivelse (maks. 80 tegn) ---
-SeaCheck legger GPS på kartet med ankeralarm og offline-kart.
+SeaCheck legger GPS på kartet med ankeralarm og offlinekart.
 
---- Full beskrivelse (maks. 4000 tegn) ---
-SeaCheck er noe jeg bygde for min egen småbåtseiling. Det er en dekkvennlig følgesvenn til papirsjøkart, ikke en erstatning for dem.
+--- Fullstendig beskrivelse (maks. 4000 tegn) ---
+SeaCheck er noe jeg bygde for min egen småbåtseiling. Det er en følgesvenn på dekket til papirsjøkart, ikke en erstatning for dem.
 
-Jeg bruker den til båtfart, koordinater, en rask kartposisjon uten å gå under dekk, passasjeskisser og ankeralarmer. Jeg deler den i tilfelle en annen kystseiler har nytte av den. Ingen lansering, ingen supportløfte. Bruk på egen risiko.
+Jeg bruker den til båtfart, koordinater, en rask kartposisjon uten å gå under dekk, rutepassasjer og ankeralarmer. Jeg deler den i tilfelle en annen kystseiler har nytte av den. Ingen lansering, og ingen støtteløfte. Bruk på egen risiko.
 
 IKKE FOR PRIMÆRNAVIGASJON
-Kun et navigasjonshjelpemiddel. Ikke en sertifisert kartplotter. Kartene bruker frivillige data fra OpenSeaMap/OpenStreetMap og kan være utdaterte. Ha alltid offisielle, korrigerte sjøkart om bord.
+Kun et navigasjonshjelpemiddel. Ikke en sertifisert kartplotter. Kartene bruker frivillige data fra OpenSeaMap og OpenStreetMap og kan være utdaterte. Ha alltid offisielle, korrigerte sjøkart om bord.
 
 FUNKSJONER
 • GPS på kartet: COG, SOG, kurs
 • Passasjeplanlegging, veipunkter, GPX-eksport
-• Offline-regionpakker (nedlasting over Wi‑Fi)
+• Offline-regionpakker med nedlasting over Wi-Fi
 • Anker-, ankomst- og kursavviksalarmer
 • Sporopptak
-• EN/DE-grensesnitt
+• Engelsk og tysk brukergrensesnitt
 
-SeaCheck er gratis, uten annonser og uten analyse, og dataene deres blir på enheten deres.
+SeaCheck er gratis, uten annonser og uten analyse. Dataene dine blir på enheten din.
 
 Bygget av Alexander Mäule / Software by Design GbR, Schleswig, Tyskland (sideprosjekt).
 
@@ -38,7 +40,7 @@ Bygget av Alexander Mäule / Software by Design GbR, Schleswig, Tyskland (sidepr
 info@software-by-design.de
 
 --- Nettsted ---
-(valgfritt, la stå tomt eller software-by-design.de)
+(valgfritt, la stå tomt eller bruk software-by-design.de)
 
---- Personvernerklæring ---
+--- URL til personvernerklæring ---
 https://nextcloud.software-by-design.de/nb/privacy-seacheck-mobile.html

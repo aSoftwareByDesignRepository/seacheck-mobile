@@ -9,35 +9,38 @@ Notes de version v0.1.12 : coller release-notes/0.1.12.txt dans la Play Console
  (format : <en-US>…</en-US><de-DE>…</de-DE>, max. 500 caractères par langue)
 Style : projet personnel partagé tel quel, pas un lancement produit.
 
---- Nom de l'application (max. 30 caractères) ---
+--- Nom de l’application (max. 30 caractères) ---
 SeaCheck
 
 --- Description courte (max. 80 caractères) ---
-SeaCheck affiche le GPS sur la carte avec alarme d'ancre et cartes hors ligne.
+SeaCheck met le GPS sur la carte, avec alarme de mouillage et cartes hors ligne.
 
 --- Description complète (max. 4000 caractères) ---
-SeaCheck est une application que j'ai créée pour mes propres sorties en voile sur un petit bateau. C'est un compagnon de pont pour vos cartes papier, et non un remplacement de ces cartes. Je l'utilise pour suivre ma vitesse, mes coordonnées, ma position rapide sur la carte sans descendre sous le pont, mes esquisses de route et mes alarmes d'ancre. Je la partage au cas où un autre navigateur côtier la trouverait utile ; je ne fais aucune promesse de lancement ni de support, et vous l'utilisez à vos risques et périls.
+SeaCheck est une application que j’ai créée pour mes propres sorties en voile sur un petit bateau. C’est un compagnon de pont pour les cartes papier, pas un remplacement.
 
-NE PAS UTILISER POUR LA NAVIGATION PRINCIPALE
-SeaCheck est uniquement une aide à la navigation. Ce n'est pas un traceur de cartes certifié. Les cartes utilisent les données bénévoles d'OpenSeaMap et d'OpenStreetMap et peuvent être obsolètes. Emportez toujours des cartes marines officielles et mises à jour.
+Je l’utilise pour la vitesse du bateau, les coordonnées, une position rapide sur la carte sans descendre sous le pont, des croquis de route et des alarmes de mouillage. Je la partage au cas où un autre navigateur côtier la trouverait utile. Aucun lancement, aucune promesse d’assistance. Usage à vos risques et périls.
 
-FONCTIONNALITÉS
-• Vous affichez le GPS sur la carte, avec le COG, le SOG et le relèvement.
-• Vous préparez vos traversées, vous posez des waypoints et vous exportez en GPX.
-• Vous téléchargez des packs de régions hors ligne via le Wi-Fi.
-• Vous recevez des alarmes d'ancre, d'arrivée et de sortie de route.
-• Vous enregistrez vos traces.
-• L'interface est disponible en anglais et en allemand (EN/DE).
+PAS POUR LA NAVIGATION PRINCIPALE
+Aide à la navigation uniquement. Pas un traceur de cartes certifié. Les cartes utilisent les données bénévoles OpenSeaMap et OpenStreetMap et peuvent être périmées. Emportez toujours des cartes marines officielles et corrigées.
 
-SeaCheck est gratuite, sans publicité ni analyse, et vos données restent sur votre appareil.
+FONCTIONS
+• GPS sur la carte : COG, SOG, relèvement.
+• Planification de traversées, waypoints, export GPX.
+• Packs de régions hors ligne (téléchargement Wi-Fi).
+• Alarmes de mouillage, d’arrivée et de sortie de route.
+• Enregistrement des traces.
+• Interface EN et DE.
 
-Conçue par Alexander Mäule / Software by Design GbR, Schleswig, Allemagne, dans le cadre d'un projet personnel.
+SeaCheck est gratuite, sans publicité et sans analyse, et vos données restent sur votre appareil.
+
+Créée par Alexander Mäule / Software by Design GbR, Schleswig, Allemagne (projet personnel).
 
 --- E-mail de contact ---
 info@software-by-design.de
 
 --- Site web ---
-(optionnel, laisser vide ou software-by-design.de)
+(optionnel, laisser vide ou utiliser software-by-design.de)
 
 --- Politique de confidentialité ---
 https://nextcloud.software-by-design.de/fr/privacy-seacheck-mobile.html
+

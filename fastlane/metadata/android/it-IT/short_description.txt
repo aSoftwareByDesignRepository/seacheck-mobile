@@ -1,1 +1,1 @@
-Aiuto nav. costiera: GPS, SOG, mappa offline. Con carte di carta.
+SeaCheck mette il GPS sulla carta con allarme àncora e mappe offline.

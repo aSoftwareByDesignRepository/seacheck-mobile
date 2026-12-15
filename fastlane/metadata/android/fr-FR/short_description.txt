@@ -1,1 +1,1 @@
-Aide nav. côtière: GPS, vitesse, carte hors ligne. Avec cartes papier.
+SeaCheck met le GPS sur la carte, avec alarme de mouillage et cartes hors ligne.

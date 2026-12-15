@@ -1,4 +1,4 @@
-=== APP STORE CONNECT — ENGLISH (U.S.) ===
+=== APP STORE CONNECT, ENGLISH (U.S.) ===
 Bundle ID: de.softwarebydesign.seacheck
 Version: 0.1.12
 Build: 12
@@ -8,47 +8,47 @@ Category: Navigation (primary). Secondary: Utilities if offered.
 SeaCheck
 
 --- Subtitle (max 30) ---
-Coastal nav aid for sailors
+Coastal sailing aid
 
 --- Promotional text (max 170, optional) ---
-GPS on the chart, anchor alarm, offline packs. A deck-side companion to paper charts, not a certified plotter. No account.
+GPS on the chart, anchor alarm, and offline packs. A deck-side companion to paper charts. No account is required.
 
 --- Keywords (max 100, commas, no spaces after commas) ---
-sailing,coastal,GPS,chart,anchor,offline,OpenSeaMap,passage,navigation,boat
+sailing,coastal,GPS,chart,anchor,offline,passage,navigation,boat,OpenSeaMap
 
 --- Description (max 4000) ---
-SeaCheck is a personal coastal navigation companion for small-boat sailing. A deck-side aid to paper charts, not a replacement for official nautical charts. It was built for the cockpit of a small boat: bright enough to read in glare, simple enough to use one-handed, honest about what it isn't.
+SeaCheck is a personal coastal navigation companion for small-boat sailing. It is a deck-side aid to paper charts, and not a replacement for official nautical charts. It was built for the cockpit of a small boat, bright enough to read in glare and simple enough to use with one hand.
 
 Who it is for
 • Coastal sailors who want GPS on a chart, passage sketches, and anchor alarms without a cloud account
-• Skippers who download OpenSeaMap regions on Wi‑Fi for offline use underway
+• Skippers who download OpenSeaMap regions on Wi-Fi for offline use underway
 
 What you need
-• An Android or iPhone / iPad with GPS
-• Optional: Wi‑Fi to download offline chart packs
-• No sign-up, no Nextcloud server, no license key
+• An iPhone or iPad with GPS
+• Optional: Wi-Fi to download offline chart packs
+• No sign-up, no Nextcloud server, and no licence key
 
 What the app does
-• GPS on chart: COG, SOG, bearing
-• Passage planning, waypoints, GPX export
-• Offline region packs (OpenSeaMap base + seamarks)
-• Optional online depth overlay (GEBCO WMS, online only)
+• GPS on chart with COG, SOG, and bearing
+• Passage planning, waypoints, and GPX export
+• Offline region packs with OpenSeaMap base map and seamarks
+• Optional online depth overlay from GEBCO WMS, online only
 • Anchor, arrival, and off-course alarms
 • Track recording
-• English and German UI (plus additional EU languages)
+• English and German interface, plus additional EU languages
 
-Important: not for primary navigation
-Aid to navigation only. Maps use OpenSeaMap / OpenStreetMap volunteer data and may be outdated. Always carry official, corrected nautical charts.
+Important. Not for primary navigation.
+Aid to navigation only. Maps use OpenSeaMap and OpenStreetMap volunteer data and may be outdated. Always carry official, corrected nautical charts.
 
 Privacy
-• No third-party analytics or advertising SDKs
+• No third-party analytics or advertising software development kits
 • Passages, tracks, and GPS history stay on your device
-• Online map tile and optional Overpass lookups may reveal map areas you view (see privacy policy)
+• Online map tiles and optional Overpass lookups may reveal map areas you view. See the privacy policy for details.
 
 Publisher: Software by Design GbR, Schleswig, Germany · info@software-by-design.de
 
 --- What's New (this version) ---
-• Fixed a crash after fresh install / onboarding
+• Fixed a crash after a fresh install and onboarding
 • Chart download no longer blacks out other tabs on Android
 • Clearer download progress and cancel while saving offline packs
 

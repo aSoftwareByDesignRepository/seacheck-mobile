@@ -2,43 +2,56 @@
 Bundle ID: de.softwarebydesign.seacheck
 Version: 0.1.12
 Build: 12
+Category: Navigation (primary). Secondary: Utilities if offered.
 Add localization: Norwegian Bokmål
 
 --- Name (max 30) ---
 SeaCheck
 
 --- Subtitle (max 30) ---
-Kystnav-hjelp for seilere
+Kystnavigasjon for seilere
 
---- Promotional text (max 170, optional, editable without a new review) ---
-GPS på kartet, ankeralarm og offline-pakker. En dekk-kamerat til papirkartene, ikke en sertifisert plotter. Ingen konto.
+--- Promotional text (max 170, optional) ---
+GPS på kartet, ankeralarm og offlinepakker. En følgesvenn på dekket til papirkartene, ikke en sertifisert plotter. Ingen konto.
 
 --- Keywords (max 100, commas, no spaces after commas) ---
-seiling,kyst,GPS,kart,anker,offline,OpenSeaMap,rute,navigasjon,båt
+seiling,kyst,GPS,kart,anker,offline,OpenSeaMap,passasje,navigasjon,båt
 
 --- Description (max 4000) ---
-SeaCheck bygde jeg for egen småbåtseiling. En dekkskompanjong til papirsjøkart, ikke en erstatning.
+SeaCheck bygde jeg for min egen småbåtseiling. En følgesvenn på dekket til papirsjøkart, ikke en erstatning for offisielle sjøkart. Den ble laget for cockpiten i en liten båt: lys nok til å leses i blendende sol, enkel nok til å brukes med én hånd, og ærlig om hva den ikke er.
 
-Jeg bruker den til fart, koordinater, rask kartposisjon uten å gå under dekk, ruteskisser og ankeralarmer. Jeg deler den i tilfelle en annen kystseiler har nytte av den. Ingen lansering, ingen supportgaranti, på egen risiko.
+For hvem
+• Kystseilere som ønsker GPS på kartet, rutepassasjer og ankeralarmer uten skykonto
+• Skippere som laster ned OpenSeaMap-regioner over Wi-Fi for offlinebruk underveis
 
-Ikke for primærnavigasjon
-Kun navigasjonshjelp. Ikke en sertifisert plotter. Kartene bruker OpenSeaMap / OpenStreetMap-frivilligdata og kan være utdaterte. Ha alltid offisielle, korrigerte sjøkart om bord.
+Det du trenger
+• En Android-telefon eller iPhone / iPad med GPS
+• Valgfritt: Wi-Fi for å laste ned offlinekartpakker
+• Ingen registrering, ingen Nextcloud-server, ingen lisensnøkkel
 
-Funksjoner
-• GPS på kartet: COG, SOG, peiling
-• Passasjeplanlegging, waypoints, GPX-eksport
-• Offline-regionpakker (nedlasting over Wi‑Fi)
+Hva appen gjør
+• GPS på kartet: COG, SOG, kurs
+• Passasjeplanlegging, veipunkter, GPX-eksport
+• Offline-regionpakker (OpenSeaMap-grunnkart og sjømerker)
+• Valgfritt dybdekart på nett (GEBCO WMS, kun på nett)
 • Anker-, ankomst- og kursavviksalarmer
 • Sporopptak
-• ui en / de
+• Engelsk og tysk brukergrensesnitt (pluss flere EU-språk)
 
-Gratis. Ingen reklame. Ingen analytics. Data blir på enheten din.
+Viktig: ikke for primærnavigasjon
+Kun et navigasjonshjelpemiddel. Kartene bruker frivillige data fra OpenSeaMap og OpenStreetMap og kan være utdaterte. Ha alltid offisielle, korrigerte sjøkart om bord.
 
-Bygget av Alexander Mäule / Software by Design GbR, Schleswig, Tyskland (sideprosjekt).
+Personvern
+• Ingen analyse- eller annonse-SDK-er fra tredjeparter
+• Passasjer, spor og GPS-historikk blir på enheten din
+• Kartfliser på nett og valgfrie Overpass-oppslag kan vise kartområder du ser (se personvernerklæringen)
+
+Utgiver: Software by Design GbR, Schleswig, Tyskland · info@software-by-design.de
 
 --- What's New (this version) ---
-• Fikset et krasj etter fersk installasjon / onboarding
-• Tydeligere nedlastingsfremdrift og avbryting under lagring av offline-pakker
+• Rettet et krasj etter fersk installasjon og ombordstigning
+• Nedlasting av kart gjør ikke lenger andre faner svarte på Android
+• Tydeligere nedlastingsforløp og avbryt mens offlinepakkene lagres
 
 --- Support URL ---
 https://software-by-design.de

@@ -4,41 +4,54 @@ Version: 0.1.12
 Build: 12
 Add localization: Swedish
 
+
 --- Name (max 30) ---
 SeaCheck
 
 --- Subtitle (max 30) ---
-Kustnavhjälp för seglare
+Hjälp vid kustsegling
 
 --- Promotional text (max 170, optional, editable without a new review) ---
-GPS på kartan, ankarslarm och offlinepaket. En däckskamrat till papperskartorna, inte en certifierad plotter. Inget konto.
+GPS på sjökortet, ankaralarm och offlinepaket. En följeslagare vid rodret till papperssjökort. Inget konto krävs.
 
 --- Keywords (max 100, commas, no spaces after commas) ---
-segling,kust,GPS,karta,ankare,offline,OpenSeaMap,rutt,navigering,båt
+segling,kust,gps,sjökort,ankare,offline,överfart,navigering,båt,openseamap
 
 --- Description (max 4000) ---
-SeaCheck byggde jag för min egen småbåtssegling. En däckscompanion till papperssjökort, inte en ersättare.
+SeaCheck är en personlig följeslagare för kustnavigering vid segling med småbåt. Den är ett hjälpmedel vid rodret till papperssjökort, inte en ersättning för officiella sjökort. Den byggdes för sittbrunnen på en liten båt, ljus nog att läsas i bländning och enkel nog att användas med en hand.
 
-Jag använder den för fart, koordinater, snabb kartposition utan att gå ner, ruttutkast och ankaralarm. Jag delar den ifall en annan kustseglare har nytta av den. Ingen lansering, inget supportlöfte, på egen risk.
+För vem
+• Kustseglare som vill ha GPS på sjökortet, ruttplanering och ankaralarm utan molnkonto
+• Skippare som laddar ned OpenSeaMap-regioner på Wi-Fi för offlinebruk under gång
 
-Inte för primärnavigering
-Endast navigeringshjälp. Inte en certifierad plotter. Kartorna bygger på OpenSeaMap / OpenStreetMap-volontärdata och kan vara inaktuella. Ha alltid officiella, korrigerade sjökort ombord.
+Vad du behöver
+• En iPhone eller iPad med GPS
+• Valfritt: Wi-Fi för att ladda ned offlinepaket med sjökort
+• Ingen registrering, ingen Nextcloud-server och ingen licensnyckel
 
-Funktioner
-• GPS på kartan: COG, SOG, bäring
-• Passagerplanering, waypoints, GPX-export
-• Offline-regionpaket (nedladdning via Wi‑Fi)
-• Ankar-, ankomst- och kursavvikelsealarm
+Vad appen gör
+• GPS på sjökortet med COG, SOG och bäring
+• Ruttplanering, waypoints och GPX-export
+• Offlinepaket för regioner med OpenSeaMap-baskarta och sjömärken
+• Valfri onlinedjupöverläggning från GEBCO WMS, endast online
+• Alarm för ankare, ankomst och kursavvikelse
 • Spårinspelning
-• ui en / de
+• Gränssnitt på engelska och tyska, plus fler EU-språk
 
-Gratis. Inga annonser. Ingen analytics. Data stannar på din enhet.
+Viktigt. Inte för primär navigering.
+Endast som navigeringshjälp. Kartorna använder volontärdata från OpenSeaMap och OpenStreetMap och kan vara föråldrade. Ha alltid officiella, korrigerade sjökort med dig.
 
-Byggd av Alexander Mäule / Software by Design GbR, Schleswig, Tyskland (sidoprojekt).
+Integritet
+• Inga analys- eller annons-SDK:er från tredje part
+• Överfarter, spår och GPS-historik stannar på enheten
+• Onlinekartplattor och valfria Overpass-uppslag kan avslöja kartområden som du visar. Se integritetspolicyn för detaljer.
+
+Utgivare: Software by Design GbR, Schleswig, Tyskland · info@software-by-design.de
 
 --- What's New (this version) ---
-• Fixade en krasch efter nyinstallation / onboarding
-• Tydligare nedladdningsförlopp och avbryt vid sparande av offlinepaket
+• Åtgärdade en krasch efter ny installation och introduktion
+• Sjökortsnedladdning mörklägger inte längre andra flikar på Android
+• Tydligare nedladdningsförlopp och avbryt medan offlinepaket sparas
 
 --- Support URL ---
 https://software-by-design.de

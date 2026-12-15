@@ -1,1 +1,1 @@
-Personlig kustnav: GPS, fart, offlinekarta. Med papperssjökort.
+SeaCheck lägger GPS på sjökortet, med ankaralarm och offlinekartor.

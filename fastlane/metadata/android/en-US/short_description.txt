@@ -1,1 +1,1 @@
-GPS on the chart, anchor alarm, offline maps. A deck-side companion.
+SeaCheck puts GPS on the chart with an anchor alarm and offline maps.

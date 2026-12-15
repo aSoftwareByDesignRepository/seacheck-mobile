@@ -1,0 +1,1 @@
+SeaCheck haritaya GPS ekler. Çapa alarmı ve çevrimdışı haritalar dahildir.

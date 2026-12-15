@@ -1,0 +1,65 @@
+=== APP STORE CONNECT：繁體中文 ===
+Bundle ID: de.softwarebydesign.seacheck
+Version: 0.1.12
+Build: 12
+類別：導航（主）。副：如有，公用程式。
+
+--- 名稱（最多 30） ---
+SeaCheck
+
+--- 副標題（最多 30） ---
+沿岸航行輔助工具
+
+--- 宣傳文字（最多 170，可選） ---
+在海圖上顯示 GPS，提供錨泊警報與離線資料包。它是配合紙海圖使用的甲板輔助工具，不是經認證的海圖繪圖儀，也不需要帳戶。
+
+--- 關鍵字（最多 100，逗號分隔，無空格） ---
+航行,沿岸,GPS,海圖,錨泊,離線,OpenSeaMap,航段,導航,帆船
+
+--- 描述（最多 4000） ---
+SeaCheck 是供小型帆船沿岸航行使用的個人導航輔助工具，可在甲板上配合紙海圖使用，但不能取代官方航海海圖。它是為小型船艇駕駛艙而做：在陽光下仍看得清楚，能單手操作，也會誠實說明自身限制。
+
+適用對象
+• 希望在海圖上查看 GPS、草擬航段並設定錨泊警報，又不想使用雲端帳戶的沿岸帆船使用者
+• 會透過 Wi-Fi 下載 OpenSeaMap 區域資料，在航行時離線使用的船長
+
+您需要準備
+• 配備 GPS 的 Android 裝置，或 iPhone／iPad
+• 可選：下載離線海圖資料包時使用 Wi-Fi
+• 不需要註冊、不需要 Nextcloud 伺服器，也不需要授權金鑰
+
+應用程式功能
+• 在海圖上顯示 GPS 資料，包括 COG、SOG 與方位
+• 航段規劃、航點與 GPX 匯出
+• 離線區域資料包（OpenSeaMap 底圖與助航標誌）
+• 可選線上水深覆蓋層（GEBCO WMS，僅限線上使用）
+• 錨泊、抵達與偏離航線警報
+• 航跡記錄
+• 提供英文與德文介面，以及其他歐盟語言
+
+重要事項：不適用於主要導航
+僅供航行輔助。地圖使用 OpenSeaMap／OpenStreetMap 的志願者資料，可能已過時。請務必攜帶官方且已校正的航海海圖。
+
+隱私
+• 不含第三方分析或廣告 SDK
+• 航段、航跡與 GPS 歷史只留在您的裝置上
+• 線上地圖圖磚與可選的 Overpass 查詢可能顯示您正在查看的地圖區域，詳見隱私權政策
+
+發行者：Software by Design GbR, Schleswig, Germany · info@software-by-design.de
+
+--- 本版本新功能 ---
+• 修正首次安裝或完成引導後發生的當機問題
+• Android 版下載海圖時，不再讓其他分頁畫面變黑
+• 下載離線資料包時，進度顯示更清楚，也可取消儲存
+
+--- 支援 URL ---
+https://software-by-design.de
+
+--- 行銷 URL ---
+https://software-by-design.de
+
+--- 隱私權政策 URL ---
+https://nextcloud.software-by-design.de/zh-hant/privacy-seacheck-mobile.html
+
+--- 版權 ---
+2026 Software by Design GbR

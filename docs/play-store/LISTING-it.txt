@@ -22,7 +22,7 @@ SeaCheck è qualcosa che ho costruito per la mia navigazione su una piccola barc
 La uso per velocità della barca, coordinate, una rapida posizione sulla carta senza scendere sotto coperta, schizzi di rotta e allarmi àncora. La condivido nel caso in cui un altro velista costiero la trovi utile. Nessun lancio, nessuna promessa di supporto. Uso a proprio rischio.
 
 NON PER LA NAVIGAZIONE PRIMARIA
-Ausilio alla navigazione soltanto. Non è un plotter cartografico certificato. Le mappe utilizzano dati volontari OpenSeaMap / OpenStreetMap e possono essere obsolete. Porti sempre con sé carte nautiche ufficiali corrette.
+Ausilio alla navigazione soltanto. Non è un plotter cartografico certificato. Le mappe utilizzano dati volontari OpenSeaMap / OpenStreetMap e possono essere obsolete. Tenere sempre a bordo carte nautiche ufficiali aggiornate.
 
 FUNZIONI
 • GPS sulla carta: COG, SOG, rilevamento

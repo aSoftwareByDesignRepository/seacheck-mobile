@@ -1,1 +1,1 @@
-Osobista naw. przybrzeżna: GPS, SOG, mapa offline. Z mapami papierowymi.
+SeaCheck umieszcza GPS na mapie, z alarmem kotwicznym i mapami offline.

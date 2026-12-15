@@ -4,39 +4,43 @@ Build: 12
 Nazwa pakietu: de.softwarebydesign.seacheck
 Kategoria (ustawienia sklepu): Mapy i nawigacja
 Tagi (opcjonalnie): żeglarstwo · wybrzeże · GPS · SOG · mapa offline
-Widoczność: UNLISTED (tylko link do udostępnienia)
+Widoczność: UNLISTED, tylko link do udostępnienia
 Informacje o wersji v0.1.12: wklej release-notes/0.1.12.txt w Play Console
-Ton: osobisty projekt poboczny udostępniony jak jest: nie premierę produktu.
+ (format: <en-US>…</en-US><de-DE>…</de-DE>, maks. 500 znaków na język)
+Skopiuj każdy blok do Play Console → Główna karta sklepu.
+Ton: osobisty projekt udostępniony tak, jak jest, a nie premiera produktu.
 
 --- Nazwa aplikacji (maks. 30 znaków) ---
 SeaCheck
 
 --- Krótki opis (maks. 80 znaków) ---
-SeaCheck wyświetla pozycję GPS na mapie z alarmem kotwicznym i mapami offline.
+SeaCheck umieszcza GPS na mapie, z alarmem kotwicznym i mapami offline.
 
 --- Pełny opis (maks. 4000 znaków) ---
-SeaCheck zbudowałem dla własnych rejsów małą łodzią i używam go jako towarzysza pokładowego do map papierowych, a nie jako ich zamiennika. Używam go do prędkości łodzi, współrzędnych, szybkiego ustalenia pozycji na mapie bez schodzenia pod pokład, szkiców trasy oraz alarmów kotwicznych. Udostępniam go w nadziei, że inny żeglarz przybrzeżny uzna go za przydatny, bez premiery produktu i bez obietnicy wsparcia, a korzystanie z niego odbywa się na własne ryzyko użytkownika.
+SeaCheck zbudowałem dla własnych rejsów małą łodzią. To towarzysz pokładowy do map papierowych, a nie ich zamiennik.
+
+Używam go do prędkości łodzi, współrzędnych, szybkiego ustalenia pozycji na mapie bez schodzenia pod pokład, szkiców przejść i alarmów kotwicznych. Udostępniam go w nadziei, że inny żeglarz przybrzeżny uzna go za przydatny. Bez premiery produktu i bez obietnicy wsparcia. Korzystanie odbywa się na własne ryzyko.
 
 NIE DO NAWIGACJI GŁÓWNEJ
-Jest to wyłącznie pomoc nawigacyjna, a nie certyfikowany ploter map. Mapy korzystają z danych wolontariuszy OpenSeaMap i OpenStreetMap, które mogą być nieaktualne, dlatego należy zawsze mieć na pokładzie oficjalne, poprawione mapy morskie.
+Wyłącznie pomoc nawigacyjna. To nie certyfikowany ploter map. Mapy korzystają z danych wolontariuszy OpenSeaMap i OpenStreetMap, które mogą być nieaktualne. Należy zawsze mieć przy sobie oficjalne, poprawione mapy morskie.
 
 FUNKCJE
 • GPS na mapie: COG, SOG i namiar
-• Planowanie przejścia, punkty trasy i eksport GPX
+• Planowanie przejść, punkty trasy i eksport GPX
 • Pakiety regionów offline pobierane przez Wi-Fi
 • Alarmy kotwicy, przybycia i zejścia z kursu
 • Nagrywanie śladu
 • Interfejs EN i DE
 
-SeaCheck jest bezpłatny, bez reklam i bez analityki, a dane pozostają na urządzeniu użytkownika.
+SeaCheck jest bezpłatny, bez reklam i bez analityki, a dane pozostają na urządzeniu.
 
 Zbudował Alexander Mäule / Software by Design GbR, Schleswig, Niemcy (projekt poboczny).
 
 --- E-mail kontaktowy ---
 info@software-by-design.de
 
---- Strona WWW ---
-(opcjonalnie, proszę pozostawić puste lub użyć software-by-design.de)
+--- Strona internetowa ---
+(opcjonalnie, proszę pozostawić puste albo użyć software-by-design.de)
 
---- Polityka prywatności ---
+--- URL polityki prywatności ---
 https://nextcloud.software-by-design.de/pl/privacy-seacheck-mobile.html

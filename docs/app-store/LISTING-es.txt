@@ -1,53 +1,65 @@
-=== APP STORE CONNECT: SPANISH ===
+=== APP STORE CONNECT: ESPAÑOL (es-ES) ===
 Bundle ID: de.softwarebydesign.seacheck
 Version: 0.1.12
 Build: 12
-Add localization: Spanish
+Category: Navigation (primary). Secondary: Utilities if offered.
+--- Nombre (máx. 30) ---
 
---- Name (max 30) ---
 SeaCheck
+--- Subtítulo (máx. 30) ---
 
---- Subtitle (max 30) ---
-Ayuda nav. costera
+Ayuda costera a la navegación
+--- Texto promocional (máx. 170, opcional, editable sin nueva revisión) ---
 
---- Promotional text (max 170, optional, editable without a new review) ---
-GPS en la carta, alarma de fondeo y paquetes offline. Un compañero de cubierta para las cartas de papel, no un plotter certificado. Sin cuenta.
+GPS en la carta, alarma de fondeo y paquetes sin conexión. Una compañera junto al timón de las cartas en papel, no un trazador certificado. Sin cuenta.
+--- Palabras clave (máx. 100, comas, sin espacios tras las comas) ---
 
---- Keywords (max 100, commas, no spaces after commas) ---
-vela,costa,GPS,carta,ancla,offline,OpenSeaMap,ruta,navegación,barco
+vela,costa,GPS,carta,fondeo,sin conexión,OpenSeaMap,travesía,navegación,barco
+--- Descripción (máx. 4000) ---
 
---- Description (max 4000) ---
-SeaCheck lo hice para mi propia navegación en barco pequeño. Un compañero de cubierta junto a las cartas de papel, no un sustituto.
+SeaCheck es una compañera personal de navegación costera para barcos pequeños. Es una ayuda junto al timón de las cartas en papel, no un sustituto de las cartas náuticas oficiales. Fue creada para la bañera de un barco pequeño: lo bastante luminosa para leerse con resplandor, lo bastante sencilla para usarse con una mano y honesta sobre lo que no es.
 
-Lo uso para la velocidad, las coordenadas, una posición rápida en la carta sin bajar abajo, bocetos de derrota y alarmas de ancla. Lo comparto por si a otro navegante costero le resulta útil. Sin lanzamiento, sin promesa de soporte. Úsalo bajo tu propia responsabilidad.
+PARA QUIÉN ES
+• Navegantes costeros que quieren GPS en una carta, bocetos de travesía y alarmas de fondeo sin una cuenta en la nube
+• Capitanes que descargan regiones de OpenSeaMap por Wi-Fi para usarlas sin conexión en ruta
 
-No para navegación principal
-Solo ayuda a la navegación. No es un plotter certificado. Los mapas usan datos voluntarios de OpenSeaMap / OpenStreetMap y pueden estar desactualizados. Lleva siempre cartas náuticas oficiales y corregidas.
+QUÉ NECESITA
+• Un Android o iPhone o iPad con GPS
+• Opcional: Wi-Fi para descargar paquetes de cartas sin conexión
+• Sin registro, sin servidor Nextcloud y sin clave de licencia
 
-Funciones
-• GPS en la carta: COG, SOG, demora
-• Planificación de derrota, waypoints, export GPX
-• Paquetes de regiones sin conexión (descarga por Wi‑Fi)
-• Alarmas de ancla, llegada y desviación de rumbo
-• Grabación de track
-• Interfaz Interfaz en inglés y alemán (además de otros idiomas de la UE)
+LO QUE HACE LA APP
+• GPS en la carta: rumbo sobre el fondo, velocidad sobre el fondo y demora
+• Planificación de travesías, puntos de ruta y exportación GPX
+• Paquetes regionales sin conexión (base OpenSeaMap y marcas)
+• Capa opcional en línea de profundidad (GEBCO WMS, solo en línea)
+• Alarmas de fondeo, llegada y desvío de rumbo
+• Registro de travesía
+• Interfaz en inglés y alemán (además de otros idiomas de la UE)
 
-Gratis. Sin anuncios. Sin analytics. Los datos se quedan en tu dispositivo.
+IMPORTANTE: no para navegación principal
+Solo ayuda a la navegación. Los mapas usan datos voluntarios de OpenSeaMap y OpenStreetMap y pueden estar desactualizados. Lleve siempre cartas náuticas oficiales y corregidas.
 
-Hecho por Alexander Mäule / Software by Design GbR, Schleswig, Alemania (proyecto paralelo).
+PRIVACIDAD
+• Sin SDK de terceros de analítica ni de publicidad
+• Travesías, tracks e historial GPS permanecen en su dispositivo
+• Las consultas opcionales en línea de teselas de mapa y de Overpass pueden revelar las zonas de mapa que ve (véase la política de privacidad)
 
---- What's New (this version) ---
-• Corregido un fallo tras la instalación inicial / incorporación
-• Progreso de descarga más claro y cancelación al guardar paquetes offline
+Editor: Software by Design GbR, Schleswig, Alemania · info@software-by-design.de
+--- Novedades (esta versión) ---
 
---- Support URL ---
+• Corregido un fallo tras la instalación nueva y la bienvenida
+• La descarga de cartas ya no oscurece otras pestañas en Android
+• Progreso de descarga más claro y cancelación al guardar paquetes sin conexión
+--- URL de soporte ---
+
 https://software-by-design.de
+--- URL de marketing ---
 
---- Marketing URL ---
 https://software-by-design.de
+--- URL de la política de privacidad ---
 
---- Privacy policy URL ---
-https://nextcloud.software-by-design.de/es/privacy-seacheck-mobile.html
-
+https://nextcloud.software-by-design.de/en/privacy-seacheck-mobile.html
 --- Copyright ---
+
 2026 Software by Design GbR

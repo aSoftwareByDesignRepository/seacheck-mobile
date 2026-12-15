@@ -1,18 +1,20 @@
-SeaCheck byggde jag för min egen småbåtssegling. En däckscompanion till papperssjökort, inte en ersättare.
+SeaCheck är något jag byggt för min egen segling med småbåt. Det är en följeslagare vid rodret till papperssjökort, inte en ersättning för dem.
 
-Jag använder den för fart, koordinater, snabb kartposition utan att gå ner, ruttutkast och ankaralarm. Jag delar den ifall en annan kustseglare har nytta av den. Ingen lansering, inget supportlöfte, på egen risk.
+Jag använder den för båtfart, koordinater, en snabb sjökortsposition utan att gå under däck, ruttskisser och ankaralarm. Jag delar den om en annan kustseglare har nytta av den. Ingen lansering och inga supportlöften. Använd den på egen risk.
 
-INTE FÖR PRIMÄRNAVIGERING
-Endast navigeringshjälp. Inte en certifierad plotter. Kartorna bygger på OpenSeaMap / OpenStreetMap-volontärdata och kan vara inaktuella. Ha alltid officiella, korrigerade sjökort ombord.
+Inte för primär navigering
+Endast som navigeringshjälp. Inte en certifierad sjökortsplotter. Kartorna använder volontärdata från OpenSeaMap och OpenStreetMap och kan vara föråldrade. Ha alltid officiella, korrigerade sjökort med dig.
 
-FUNKTIONER
-• GPS på kartan: COG, SOG, bäring
-• Passagerplanering, waypoints, GPX-export
-• Offline-regionpaket (nedladdning via Wi‑Fi)
-• Ankar-, ankomst- och kursavvikelsealarm
+Funktioner
+• GPS på sjökortet: COG, SOG och bäring
+• Ruttplanering, waypoints och GPX-export
+• Offlinepaket för regioner (nedladdning via Wi-Fi)
+• Ankaralarm, ankomstalarm och alarm vid kursavvikelse
 • Spårinspelning
-• UI EN / DE
+• Gränssnitt på engelska och tyska
 
-Gratis. Inga annonser. Ingen analytics. Data stannar på din enhet.
+SeaCheck är kostnadsfritt, utan annonser och utan analys, och dina data stannar på enheten.
 
 Byggd av Alexander Mäule / Software by Design GbR, Schleswig, Tyskland (sidoprojekt).
+
+Utgivare: Software by Design GbR, Schleswig, Tyskland · info@software-by-design.de

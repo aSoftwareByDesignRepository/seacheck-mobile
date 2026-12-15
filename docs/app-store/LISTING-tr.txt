@@ -1,0 +1,65 @@
+=== APP STORE CONNECT: TÜRKÇE (tr-TR) ===
+Bundle ID: de.softwarebydesign.seacheck
+Version: 0.1.12
+Build: 12
+Kategori: Navigasyon (birincil). İkincil: varsa Araçlar.
+
+--- Ad (en çok 30) ---
+SeaCheck
+
+--- Alt başlık (en çok 30) ---
+Kıyı yelkeni yardımcısı
+
+--- Tanıtım metni (en çok 170, isteğe bağlı) ---
+Haritada GPS, çapa alarmı ve çevrimdışı paketler. Kâğıt haritaların yanında güvertede kullanılan eşlik uygulaması. Hesap gerekmez.
+
+--- Anahtar kelimeler (en çok 100, virgülle, boşluksuz) ---
+yelken,kıyı,gps,harita,çapa,çevrimdışı,seyir,navigasyon,tekne,openseamap
+
+--- Açıklama (en çok 4000) ---
+SeaCheck küçük tekne yelkeni için kişisel kıyı navigasyon eşlik uygulamasıdır. Kâğıt haritaların güvertede yardımcısıdır ve resmî deniz haritalarının yerine geçmez. Küçük bir teknenin kokpiti için yapıldı. Parlak ışıkta okunacak kadar aydınlıktır ve tek elle kullanılacak kadar basittir.
+
+Kimler için
+• Bulut hesabı olmadan haritada GPS, seyir taslakları ve çapa alarmları isteyen kıyı yelkencileri
+• Seyir sırasında çevrimdışı kullanım için OpenSeaMap bölgelerini Wi-Fi ile indiren skipperlar
+
+Gereksinimler
+• GPS özellikli iPhone ya da iPad
+• İsteğe bağlı: çevrimdışı harita paketlerini indirmek için Wi-Fi
+• Kayıt, Nextcloud sunucusu ve lisans anahtarı gerekmez
+
+Uygulama ne yapar
+• COG, SOG ve kerteriz ile haritada GPS
+• Seyir planlama, ara noktalar ve GPX dışa aktarımı
+• OpenSeaMap taban haritası ve deniz işaretleriyle çevrimdışı bölge paketleri
+• GEBCO WMS üzerinden isteğe bağlı çevrimiçi derinlik katmanı. Yalnızca çevrimiçi çalışır.
+• Çapa, varış ve rota dışı alarmları
+• İz kaydı
+• İngilizce ve Almanca arayüz. Ek AB dilleri de dahildir.
+
+Önemli. Birincil navigasyon için değildir.
+Yalnızca navigasyon yardımıdır. Haritalar OpenSeaMap ve OpenStreetMap gönüllü verisini kullanır ve güncel olmayabilir. Her zaman resmî, düzeltilmiş deniz haritalarını yanınızda taşıyın.
+
+Gizlilik
+• Üçüncü taraf analitik veya reklam yazılım geliştirme kiti yoktur.
+• Seyirler, izler ve GPS geçmişi cihazınızda kalır.
+• Çevrimiçi harita karoları ve isteğe bağlı Overpass sorguları görüntülediğiniz harita alanlarını açığa çıkarabilir. Ayrıntılar için gizlilik politikasına bakın.
+
+Yayıncı: Software by Design GbR, Schleswig, Almanya · info@software-by-design.de
+
+--- Yenilikler (bu sürüm) ---
+• Yeni kurulum ve karşılama sonrası çökme düzeltildi.
+• Harita indirme artık Android'de diğer sekmeleri karartmıyor.
+• Çevrimdışı paketleri kaydederken daha açık indirme ilerlemesi ve iptal seçeneği sunulur.
+
+--- Destek URL'si ---
+https://software-by-design.de
+
+--- Pazarlama URL'si ---
+https://software-by-design.de
+
+--- Gizlilik politikası URL'si ---
+https://nextcloud.software-by-design.de/tr/gizlilik-seacheck-mobile.html
+
+--- Telif hakkı ---
+2026 Software by Design GbR

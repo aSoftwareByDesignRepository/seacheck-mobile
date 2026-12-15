@@ -1,1 +1,1 @@
-Ayuda nav. costera: GPS, SOG, mapa offline. Con cartas de papel.
+SeaCheck pone el GPS en la carta, con alarma de fondeo y mapas sin conexión.

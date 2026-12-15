@@ -1,65 +1,65 @@
-=== APP STORE CONNECT: DEUTSCH ===
-Bundle-ID: de.softwarebydesign.seacheck
+=== APP STORE CONNECT, GERMAN (de-DE) ===
+Bundle ID: de.softwarebydesign.seacheck
 Version: 0.1.12
 Build: 12
-Kategorie: Navigation (primär). Sekundär, Dienstprogramme, falls angeboten.
+Category: Navigation (primary). Secondary: Utilities if offered.
 
 --- Name (max 30) ---
 SeaCheck
 
---- Untertitel (max 30) ---
-Küsten-Navigationshilfe
+--- Subtitle (max 30) ---
+Küsten-Navigation für Segler
 
---- Werbetext (max 170, optional) ---
-GPS auf der Karte, Offline-OpenSeaMap-Pakete, Ankeralarm: Begleiter zu Papierkarten. Kein zertifizierter Plotter. Kein Konto.
+--- Promotional text (max 170, optional) ---
+GPS auf der Seekarte, Ankeralarm, Offline-Pakete. Eine Begleitung an Deck zu Papierkarten, kein zertifizierter Plotter. Kein Konto.
 
---- Stichwörter (max 100, Kommas, keine Leerzeichen nach Kommas) ---
-Segeln,Küste,GPS,Karte,Anker,offline,OpenSeaMap,Törn,Navigation,Boot
+--- Keywords (max 100, commas, no spaces after commas) ---
+Segeln,Küste,GPS,Seekarte,Anker,offline,OpenSeaMap,Törn,Navigation,Boot
 
---- Beschreibung (max 4000) ---
-SeaCheck ist eine persönliche Küsten-Navigationshilfe für kleine Boote: eine Hilfe neben Papierkarten, kein Ersatz für amtliche Seekarten.
+--- Description (max 4000) ---
+SeaCheck ist eine persönliche Küsten-Navigationsbegleitung für das Segeln auf einem kleinen Boot. Eine Hilfe an Deck zu Papierkarten, kein Ersatz für offizielle Seekarten. Gebaut für das Cockpit eines kleinen Bootes: hell genug, um bei Blendlicht lesbar zu sein, einfach genug für eine Hand, ehrlich darin, was sie nicht ist.
 
-Für wen
-• Küstensegler mit GPS auf der Karte, Törnskizzen und Ankeralarm ohne Cloud-Konto
-• Skipper, die OpenSeaMap-Regionen im WLAN für die Fahrt offline laden
+FÜR WEN
+• Küstenbootsegler, die GPS auf einer Seekarte, Törn-Skizzen und Ankeralarme ohne Cloud-Konto wollen
+• Skipper, die OpenSeaMap-Regionen per WLAN für Offline-Nutzung unterwegs herunterladen
 
-Was Sie brauchen
-• Android- oder iPhone-/iPad-Gerät mit GPS
-• Optional: WLAN für Offline-Kartenpakete
+WAS SIE BRAUCHEN
+• Ein Android-Telefon oder ein iPhone oder iPad mit GPS
+• Optional. WLAN zum Herunterladen von Offline-Kartenpaketen
 • Keine Anmeldung, kein Nextcloud-Server, kein Lizenzschlüssel
 
-Funktionen
-• GPS auf der Karte: Kurs, Fahrt, Peilung
+WAS DIE APP KANN
+• GPS auf der Seekarte. Kurs über Grund, Geschwindigkeit über Grund, Peilung
 • Törnplanung, Wegpunkte, GPX-Export
-• Offline-Regionen (OpenSeaMap-Basis + Seezeichen)
+• Offline-Regionenpakete (OpenSeaMap-Basis plus Seezeichen)
 • Optionales Online-Tiefen-Overlay (GEBCO WMS, nur online)
-• Anker-, Ankunfts- und Abweichungsalarme
+• Anker-, Ankunfts- und Kursabweichungs-Alarme
 • Track-Aufzeichnung
-• Deutsch- und Englisch-Oberfläche (weitere EU-Sprachen)
+• Englische und deutsche Oberfläche (plus weitere EU-Sprachen)
 
-Wichtig, nicht für die Hauptnavigation
-Nur Navigationshilfe. Karten aus OpenSeaMap/OpenStreetMap-Freiwilligendaten können veraltet sein. Immer amtliche, berichtigte Seekarten mitführen.
+WICHTIG. NICHT FÜR DIE PRIMÄRE NAVIGATION
+Nur eine Navigationshilfe. Karten nutzen Freiwilligendaten von OpenSeaMap und OpenStreetMap und können veraltet sein. Führen Sie immer offizielle, berichtigte Seekarten mit.
 
-Datenschutz
-• Keine Analyse- oder Werbe-SDKs
-• Törns, Tracks und GPS-Verlauf bleiben auf dem Gerät
-• Online-Kacheln und optionale Overpass-Abfragen können Kartenbereiche verraten (siehe Datenschutzerklärung)
+DATENSCHUTZ
+• Keine Analyse- oder Werbe-SDKs von Drittanbietern
+• Törns, Tracks und GPS-Verlauf bleiben auf Ihrem Gerät
+• Online-Kacheln und optionale Overpass-Abfragen können zeigen, welche Kartengebiete Sie ansehen (siehe Datenschutzrichtlinie)
 
 Herausgeber: Software by Design GbR, Schleswig · info@software-by-design.de
 
---- Neu in dieser Version ---
-• Absturz nach Neuinstallation / Onboarding behoben
-• Kartendownload verdunkelt andere Tabs auf Android nicht mehr
-• Klarerer Download-Fortschritt und Abbrechen bei Offline-Paketen
+--- What's New (this version) ---
+• Absturz nach frischer Installation und Onboarding behoben
+• Karten-Download dunkelt andere Tabs unter Android nicht mehr ab
+• Klarerer Download-Fortschritt und Abbrechen beim Speichern von Offline-Paketen
 
---- Support-URL ---
+--- Support URL ---
 https://software-by-design.de
 
---- Marketing-URL ---
+--- Marketing URL ---
 https://software-by-design.de
 
---- Datenschutz-URL ---
-https://nextcloud.software-by-design.de/de/datenschutz-seacheck-mobile.html
+--- Privacy policy URL ---
+https://nextcloud.software-by-design.de/de/privacy-seacheck-mobile.html
 
 --- Copyright ---
 2026 Software by Design GbR

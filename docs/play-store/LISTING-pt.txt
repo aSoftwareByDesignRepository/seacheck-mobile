@@ -2,13 +2,13 @@ Version: 0.1.12
 Build: 12
 === GOOGLE PLAY LISTING: PORTUGUÊS EUROPEU (pt-PT) ===
 Nome do pacote: de.softwarebydesign.seacheck
-Categoria (configurações da loja): Mapas e navegação
-Tags (opcional): vela · costeira · GPS · SOG · mapa offline
-Visibilidade: UNLISTED (partilha apenas por ligação)
-Notas da versão v0.1.12: colar release-notes/0.1.12.txt no Play Console
+Categoria: Mapas e Navegação
+Tags (opcional): vela · costa · GPS · SOG · mapa offline
+Visibilidade: NÃO LISTADA (apenas ligação partilhada)
+Notas da versão v0.1.12: colar release-notes/0.1.12.txt na Play Console
  (formato: <en-US>…</en-US><de-DE>…</de-DE>, máx. 500 caracteres por idioma)
-Copiar cada bloco para Play Console → Ficha principal da loja.
-Tom: projeto pessoal partilhado tal como está, e não um lançamento de produto.
+Copiar cada bloco para Play Console → Main store listing.
+Tom: projeto pessoal partilhado tal como está, não um lançamento de produto.
 
 --- Nome da aplicação (máx. 30 caracteres) ---
 SeaCheck
@@ -17,22 +17,22 @@ SeaCheck
 O SeaCheck coloca o GPS na carta, com alarme de âncora e mapas offline.
 
 --- Descrição completa (máx. 4000 caracteres) ---
-O SeaCheck é algo que construí para a minha própria navegação à vela em barco pequeno. É um companheiro de convés para as cartas em papel, e não um substituto delas.
+O SeaCheck é algo que construí para a minha própria navegação à vela em barco pequeno. É um companheiro de convés das cartas em papel, não um substituto delas.
 
-Utilizo-o para a velocidade do barco, as coordenadas, uma posição rápida na carta sem descer ao interior, esboços de travessia e alarmes de âncora. Partilho-o caso outro navegante costeiro o considere útil. Sem lançamento, sem promessa de suporte. A utilização é por conta e risco do utilizador.
+Uso-o para velocidade do barco, coordenadas, uma posição rápida na carta sem descer abaixo, esboços de travessia e alarmes de âncora. Partilho-o caso outro velejador costeiro o ache útil. Sem lançamento e sem promessa de suporte. Uso por sua conta e risco.
 
-NÃO DESTINADO À NAVEGAÇÃO PRINCIPAL
-Apenas auxílio à navegação. Não é um plotter certificado. Os mapas utilizam dados voluntários do OpenSeaMap/OpenStreetMap e podem estar desatualizados. Devem sempre ser transportadas cartas náuticas oficiais e corrigidas.
+NÃO PARA NAVEGAÇÃO PRINCIPAL
+Apenas auxílio à navegação. Não é um plotter de cartas certificado. Os mapas usam dados voluntários do OpenSeaMap e do OpenStreetMap e podem estar desatualizados. Leve sempre cartas náuticas oficiais e corrigidas.
 
 FUNÇÕES
-• GPS na carta: COG, SOG e marcação (bearing).
-• Planeamento de travessias, pontos de passagem (waypoints) e exportação GPX.
-• Pacotes regionais offline (transferência por Wi-Fi).
-• Alarmes de âncora, de chegada e de desvio de rumo.
-• Gravação de trajetória (track).
-• Interface EN/DE.
+• GPS na carta: COG, SOG e rumo
+• Planeamento de travessias, pontos de passagem e exportação GPX
+• Pacotes de regiões offline com transferência por Wi-Fi
+• Alarmes de âncora, de chegada e de desvio de rota
+• Gravação de trajetos
+• Interface em inglês e alemão
 
-O SeaCheck é gratuito, sem anúncios e sem análise, e os dados permanecem no dispositivo.
+O SeaCheck é gratuito, sem anúncios e sem análise. Os seus dados ficam no seu dispositivo.
 
 Construído por Alexander Mäule / Software by Design GbR, Schleswig, Alemanha (projeto paralelo).
 
@@ -40,7 +40,7 @@ Construído por Alexander Mäule / Software by Design GbR, Schleswig, Alemanha (
 info@software-by-design.de
 
 --- Site ---
-(opcional, deixar vazio ou usar software-by-design.de)
+(opcional, deixar em branco ou usar software-by-design.de)
 
---- URL da política de privacidade ---
+--- Política de privacidade ---
 https://nextcloud.software-by-design.de/pt/privacy-seacheck-mobile.html

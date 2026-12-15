@@ -1,0 +1,18 @@
+SeaCheck'i kendi küçük tekne yelkenim için yaptım. Kâğıt haritaların yanında güvertede kullanılan bir eşlik uygulamasıdır. Onların yerine geçmez.
+
+Tekne hızı, koordinatlar, aşağı inmeden hızlı harita konumu, seyir taslakları ve çapa alarmları için kullanıyorum. Başka bir kıyı yelkencisinin işine yararsa diye paylaşıyorum. Lansman yoktur, destek sözü yoktur. Sorumluluk size aittir.
+
+BİRİNCİL NAVİGASYON İÇİN DEĞİLDİR
+Yalnızca navigasyon yardımıdır. Sertifikalı harita çizici değildir. Haritalar OpenSeaMap ve OpenStreetMap gönüllü verisini kullanır ve güncel olmayabilir. Her zaman resmî, düzeltilmiş deniz haritalarını yanınızda taşıyın.
+
+ÖZELLİKLER
+• Haritada GPS: COG, SOG, kerteriz
+• Seyir planlama, ara noktalar, GPX dışa aktarımı
+• Wi-Fi indirmesiyle çevrimdışı bölge paketleri
+• Çapa, varış ve rota dışı alarmları
+• İz kaydı
+• EN ve DE arayüz
+
+SeaCheck ücretsizdir. Reklam ve analiz yoktur. Verileriniz cihazınızda kalır.
+
+Yapan: Alexander Mäule / Software by Design GbR, Schleswig, Almanya (yan proje).

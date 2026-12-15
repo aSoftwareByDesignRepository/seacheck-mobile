@@ -2,43 +2,55 @@
 Bundle ID: de.softwarebydesign.seacheck
 Version: 0.1.12
 Build: 12
-Add localization: Danish
+Kategori: Navigation (primær). Sekundær: Hjælpeprogrammer, hvis de tilbydes.
 
---- Name (max 30) ---
+--- Navn (maks. 30) ---
 SeaCheck
 
---- Subtitle (max 30) ---
-Kystnav-hjælp til sejlere
+--- Undertitel (maks. 30) ---
+Kystnavigation til sejlere
 
---- Promotional text (max 170, optional, editable without a new review) ---
-GPS på kortet, ankeralarm og offline-pakker. En dæksledsager til papirkortene, ikke en certificeret plotter. Ingen konto.
+--- Kampagnetekst (maks. 170, valgfri) ---
+GPS på kortet, ankeralarm og offline pakker. En ledsager ved siden af papirkortene på dækket, ingen certificeret plotter. Ingen konto.
 
---- Keywords (max 100, commas, no spaces after commas) ---
-sejlads,kyst,GPS,kort,anker,offline,OpenSeaMap,rute,navigation,båd
+--- Søgeord (maks. 100, kommaer, ingen mellemrum efter komma) ---
+sejlads,kyst,GPS,kort,anker,offline,OpenSeaMap,passage,navigation,båd
 
---- Description (max 4000) ---
-SeaCheck har jeg bygget til min egen sejllads i en lille båd. En dæksledsager til papirkortene, ikke en erstatning for dem.
+--- Beskrivelse (maks. 4000) ---
+SeaCheck er en personlig navigationsledsager ved kysten til sejlads i små både. En hjælp ved siden af papirkortene på dækket, ikke en erstatning for officielle søkort. Den er bygget til cockpittet i en lille båd: lys nok til at læses i blænding, enkel nok til at bruges med én hånd og ærlig om, hvad den ikke er.
 
-Jeg bruger den til fart, koordinater, hurtig positionsvisning uden at gå under dæk, ruteskitser og ankeralarmer. Jeg deler den, hvis en anden kystsejler kan bruge den. Intet launch, intet supportløfte. Brug på eget ansvar.
+Hvem den er til
+• Kystsejlere, der ønsker GPS på et kort, passageskitser og ankeralarmer uden en konto i skyen
+• Skippere, der downloader OpenSeaMap regioner over Wi-Fi til offline brug under sejlads
 
-Ikke til primærnavigation
-Kun navigationshjælp. Ikke en certificeret kortplotter. Kortene bygger på OpenSeaMap-/OpenStreetMap-frivilligdata og kan være forældede. Medbring altid officielle, rettede søkort.
+Det skal du bruge
+• En Android eller iPhone og iPad med GPS
+• Valgfrit: Wi-Fi til at downloade offline kortpakker
+• Ingen tilmelding, ingen Nextcloud server og ingen licensnøgle
 
-Funktioner
-• GPS på kortet: COG, SOG, pejling
-• Ruteplanlægning, waypoints, GPX-eksport
-• Offline-regionpakker (Wi‑Fi-download)
-• Anker-, ankomst- og kursafvigelsesalarmer
-• Track-optagelse
-• UI på engelsk og tysk (plus flere EU-sprog)
+Det gør appen
+• GPS på kortet: COG, SOG og pejling
+• Passageplanlægning, vejpunkter og eksport til GPX
+• Offline regionpakker (OpenSeaMap grundkort + sømarkeringer)
+• Valgfrit online dybdelag (GEBCO WMS, kun online)
+• Ankeralarmer samt alarmer ved ankomst og afvigelse fra kursen
+• Registrering af spor
+• Brugerflade på engelsk og tysk (plus yderligere EU sprog)
 
-Gratis. Ingen reklamer. Ingen analytics. Data bliver på din enhed.
+Vigtigt: ikke til primær navigation
+Kun hjælp til navigation. Kort bruger frivillige data fra OpenSeaMap og OpenStreetMap og kan være forældede. Medbring altid officielle, rettede søkort.
 
-Lavet af Alexander Mäule / Software by Design GbR, Schleswig, Tyskland (sideprojekt).
+Privatliv
+• Ingen analyse eller reklame SDK er fra tredjepart
+• Passager, spor og GPS historik bliver på din enhed
+• Online kortfliser og valgfri Overpass opslag kan afsløre kortområder, du ser (se privatlivspolitikken)
 
---- What's New (this version) ---
-• Rettede et nedbrud efter frisk installation / introduktion
-• Tydeligere download-fremskridt og annullering under lagring af offline-pakker
+Udgiver: Software by Design GbR, Schleswig, Tyskland · info@software-by-design.de
+
+--- Nyheder i denne version ---
+• Rettede et nedbrud efter frisk installation og onboarding
+• Kortdownload gør ikke længere alle andre faner sorte på Android
+• Klarere downloadforløb og annullér, mens offline pakker gemmes
 
 --- Support URL ---
 https://software-by-design.de
@@ -46,7 +58,7 @@ https://software-by-design.de
 --- Marketing URL ---
 https://software-by-design.de
 
---- Privacy policy URL ---
+--- Privatlivspolitik URL ---
 https://nextcloud.software-by-design.de/da/privacy-seacheck-mobile.html
 
 --- Copyright ---

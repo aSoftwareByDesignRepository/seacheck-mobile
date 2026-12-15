@@ -1,0 +1,65 @@
+=== APP STORE CONNECT，简体中文 ===
+Bundle ID: de.softwarebydesign.seacheck
+Version: 0.1.12
+Build: 12
+类别：导航（主）。副：如有，工具。
+
+--- 名称（最多 30） ---
+SeaCheck
+
+--- 副标题（最多 30） ---
+沿岸航行助手
+
+--- 宣传文本（最多 170，可选） ---
+GPS 在海图上，带锚泊警报和离线包。是纸质海图的甲板伙伴，不是经认证的绘图仪。不需要账户。
+
+--- 关键词（最多 100，逗号分隔，逗号后不加空格） ---
+航行,沿岸,GPS,海图,锚泊,离线,OpenSeaMap,航程,导航,小船
+
+--- 描述（最多 4000） ---
+SeaCheck 是给小船沿岸航行做的个人导航伙伴。它是纸质海图的甲板旁助手，不是官方航海图的替代品。它是为小船驾驶舱做的：在强光下也看得清，一只手就能操作，也说清楚它不是什么。
+
+适用对象
+• 想要 GPS 在海图上、能画航线草图、能开锚泊警报，又不想建云账户的沿岸航海者
+• 在行船前用 Wi-Fi 下载 OpenSeaMap 区域、离线使用的船长
+
+需要准备
+• 带 GPS 的 Android 或 iPhone / iPad
+• 可选：用 Wi-Fi 下载离线海图包
+• 不用注册，不需要 Nextcloud 服务器，也不用许可证密钥
+
+应用功能
+• 海图上的 GPS：COG、SOG、方位
+• 航线规划、航点、GPX 导出
+• 离线区域包（OpenSeaMap 底图加航标）
+• 可选的在线水深图层（GEBCO WMS，仅联网时可用）
+• 锚泊、到达和偏航警报
+• 航迹记录
+• 英语和德语界面（另有其他欧盟语言）
+
+重要：不用于主要导航
+只作导航辅助。地图使用 OpenSeaMap / OpenStreetMap 志愿者数据，可能已经过时。请始终携带官方最新修正的航海图。
+
+隐私
+• 无第三方分析或广告 SDK
+• 航程、航迹和 GPS 历史只保存在您的设备上
+• 在线地图瓦片和可选的 Overpass 查询可能显示您查看过的地图区域（见隐私政策）
+
+发布者：Software by Design GbR, Schleswig, 德国 · info@software-by-design.de
+
+--- 新功能（本版本） ---
+• 修复全新安装或完成引导后闪退的问题
+• Android 上下载海图不再让其他标签页变黑
+• 保存离线包时，下载进度更清楚，也能取消
+
+--- 支持 URL ---
+https://software-by-design.de
+
+--- 营销 URL ---
+https://software-by-design.de
+
+--- 隐私政策 URL ---
+https://nextcloud.software-by-design.de/zh/privacy-seacheck-mobile.html
+
+--- 版权 ---
+2026 Software by Design GbR

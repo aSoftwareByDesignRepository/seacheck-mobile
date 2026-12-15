@@ -1,1 +1,1 @@
-Persoonlijke kustnav: GPS, vaart, offlinekaart. Bij papieren kaarten.
+SeaCheck legt GPS op de kaart met een ankeralarm en offline kaarten.

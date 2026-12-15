@@ -5,97 +5,361 @@
     {
       "pattern": "phone-01-map",
       "captions": {
-        "en": { "title": "Your boat, on a real chart.", "sub": "Live GPS, bearing and ETA — where navigation happens." },
-        "de": { "title": "Dein Boot, auf echter Karte.", "sub": "Live-GPS, Kurs und ETA — dort, wo navigiert wird." },
-        "fr": { "title": "Ton bateau, sur une vraie carte.", "sub": "GPS live, cap et ETA — là où la navigation se joue." },
-        "es": { "title": "Tu barco, en una carta real.", "sub": "GPS en vivo, rumbo y ETA — donde ocurre la navegación." },
-        "da": { "title": "Din båd, på et rigtigt kort.", "sub": "Live-GPS, kurs og ETA — dér hvor navigationen sker." },
-        "nl": { "title": "Jouw boot, op een echte kaart.", "sub": "Live GPS, koers en ETA — daar waar je navigeert." },
-        "it": { "title": "La tua barca, su una carta vera.", "sub": "GPS live, rotta ed ETA — dove si naviga davvero." },
-        "pl": { "title": "Twoja łódź, na prawdziwej mapie.", "sub": "GPS na żywo, kurs i ETA — tam, gdzie się nawiguje." },
-        "sv": { "title": "Din båt, på en riktig karta.", "sub": "Live-GPS, bäring och ETA — där navigeringen sker." },
-        "nb": { "title": "Båten din, på et ekte kart.", "sub": "Live-GPS, kurs og ETA — der navigeringen skjer." },
-        "pt": { "title": "O teu barco, numa carta real.", "sub": "GPS ao vivo, rumo e ETA — onde a navegação acontece." }
+        "en": {
+          "title": "Your boat on a chart",
+          "sub": "Live GPS, bearing, and ETA shown on the chart."
+        },
+        "de": {
+          "title": "Ihr Boot auf einer echten Karte.",
+          "sub": "Live-GPS, Peilung und Ankunftszeit, wo navigiert wird."
+        },
+        "fr": {
+          "title": "Votre bateau, sur une vraie carte",
+          "sub": "GPS en direct, cap et ETA, là où la navigation se fait."
+        },
+        "es": {
+          "title": "Su barco, en una carta real.",
+          "sub": "GPS en directo, demora y hora de llegada."
+        },
+        "da": {
+          "title": "Din båd på et rigtigt søkort.",
+          "sub": "Live GPS, kurs og ETA, hvor navigationen foregår."
+        },
+        "nl": {
+          "title": "Je boot op een echte kaart",
+          "sub": "Actuele GPS, koers en ETA, daar waar je vaart."
+        },
+        "it": {
+          "title": "La barca, su una carta reale.",
+          "sub": "GPS in diretta, rilevamento ed ETA. Dove avviene la navigazione."
+        },
+        "pl": {
+          "title": "Łódź na prawdziwej mapie morskiej",
+          "sub": "GPS na żywo, namiar i ETA. Tam, gdzie odbywa się nawigacja."
+        },
+        "sv": {
+          "title": "Din båt, på ett riktigt sjökort.",
+          "sub": "Live-GPS, bäring och ETA. Där navigeringen sker."
+        },
+        "nb": {
+          "title": "Båten din, på et ekte kart.",
+          "sub": "Live GPS, kurs og ETA der navigasjonen skjer."
+        },
+        "pt": {
+          "title": "O seu barco, numa carta real.",
+          "sub": "GPS em direto, rumo e hora de chegada."
+        },
+        "ru": {
+          "title": "Ваша лодка на настоящей карте",
+          "sub": "Живой GPS, курс и расчётное время прибытия."
+        },
+        "tr": {
+          "title": "Tekneniz gerçek haritada görünür",
+          "sub": "Canlı GPS, kerteriz ve tahmini varış süresi. Navigasyonun olduğu yerde."
+        },
+        "zh": {
+          "title": "您的船，在真实海图上。",
+          "sub": "实时 GPS、方位和预计到达时间，导航就在这里完成。"
+        },
+        "zh-hant": {
+          "title": "在真正的海圖上看見船位",
+          "sub": "即時 GPS、方位與預估抵達時間清楚顯示"
+        }
       }
     },
     {
       "pattern": "phone-02-passage-map",
       "captions": {
-        "en": { "title": "The route, drawn where it counts." },
-        "de": { "title": "Die Route, gezeichnet wo es zählt." },
-        "fr": { "title": "La route, tracée là où ça compte." },
-        "es": { "title": "La ruta, trazada donde importa." },
-        "da": { "title": "Ruten, tegnet hvor det betyder noget." },
-        "nl": { "title": "De route, getekend waar het telt." },
-        "it": { "title": "La rotta, tracciata dove conta." },
-        "pl": { "title": "Trasa, narysowana tam, gdzie się liczy." },
-        "sv": { "title": "Rutten, ritad där det räknas." },
-        "nb": { "title": "Ruten, tegnet der det teller." },
-        "pt": { "title": "A rota, desenhada onde conta." }
+        "en": {
+          "title": "Draw your passage on the chart"
+        },
+        "de": {
+          "title": "Die Route, wo sie zählt, gezeichnet."
+        },
+        "fr": {
+          "title": "La route, tracée où elle compte"
+        },
+        "es": {
+          "title": "La ruta, dibujada donde cuenta."
+        },
+        "da": {
+          "title": "Ruten tegnet på kortet."
+        },
+        "nl": {
+          "title": "Je route duidelijk uitgetekend"
+        },
+        "it": {
+          "title": "La rotta, tracciata dove conta."
+        },
+        "pl": {
+          "title": "Trasa narysowana na mapie"
+        },
+        "sv": {
+          "title": "Rutten, ritad där den spelar roll."
+        },
+        "nb": {
+          "title": "Ruten tegnet der det teller."
+        },
+        "pt": {
+          "title": "A rota desenhada no mapa."
+        },
+        "ru": {
+          "title": "Маршрут нарисован там, где нужно"
+        },
+        "tr": {
+          "title": "Rota, bilmeniz gereken yerde çizilir"
+        },
+        "zh": {
+          "title": "航线，画在真正要紧的地方。"
+        },
+        "zh-hant": {
+          "title": "航段直接畫在需要的位置"
+        }
       }
     },
     {
       "pattern": "phone-03-passage",
       "captions": {
-        "en": { "title": "Plan the leg, sail the plan.", "sub": "Waypoints, distances, ETAs — a passage that reads itself." },
-        "de": { "title": "Plane den Törn, segel den Plan.", "sub": "Wegpunkte, Distanzen, ETAs — ein Törn, der sich selbst erklärt." },
-        "fr": { "title": "Planifie l'étape, navigue le plan.", "sub": "Waypoints, distances, ETAs — un trajet qui se lit tout seul." },
-        "es": { "title": "Planea la etapa, navega el plan.", "sub": "Waypoints, distancias, ETAs — una travesía que se lee sola." },
-        "da": { "title": "Planlæg etappen, sejl planen.", "sub": "Waypoints, distancer, ETA'er — en tur, der læser sig selv." },
-        "nl": { "title": "Plan het traject, vaar het plan.", "sub": "Waypoints, afstanden, ETA's — een tocht die zichzelf voorleest." },
-        "it": { "title": "Pianifica la tratta, naviga il piano.", "sub": "Waypoint, distanze, ETA — una rotta che si legge da sola." },
-        "pl": { "title": "Zaplanuj odcinek, żegluj według planu.", "sub": "Punkty, odległości, ETA — rejs, który czyta się sam." },
-        "sv": { "title": "Planera benet, segla planen.", "sub": "Vägpunkter, distanser, ETA:er — en färd som läser sig själv." },
-        "nb": { "title": "Planlegg etappen, seil planen.", "sub": "Vei punkter, distanser, ETA-er — en tur som leser seg selv." },
-        "pt": { "title": "Planeia a etapa, navega o plano.", "sub": "Waypoints, distâncias, ETAs — uma travessia que se lê sozinha." }
+        "en": {
+          "title": "Plan waypoints for the leg",
+          "sub": "Waypoints, distances, and ETAs for the passage."
+        },
+        "de": {
+          "title": "Die Etappe planen, den Plan segeln.",
+          "sub": "Wegpunkte, Distanzen und Ankunftszeiten auf einen Blick."
+        },
+        "fr": {
+          "title": "Planifiez l’étape, naviguez le plan",
+          "sub": "Waypoints, distances, ETA. Une traversée qui se lit bien."
+        },
+        "es": {
+          "title": "Planifique el tramo, navegue el plan.",
+          "sub": "Puntos de ruta, distancias y horas de llegada claras."
+        },
+        "da": {
+          "title": "Planlæg etappen, sejl planen.",
+          "sub": "Vejpunkter, afstande og ETA. En passage, der er let at følge."
+        },
+        "nl": {
+          "title": "Plan het traject, vaar het plan",
+          "sub": "Waypoints, afstanden en ETAs in één tocht."
+        },
+        "it": {
+          "title": "Pianifichi la tratta. Navighi il piano.",
+          "sub": "Waypoint, distanze, ETA. Una traversata che si legge da sé."
+        },
+        "pl": {
+          "title": "Plan odcinka, wykonanie planu",
+          "sub": "Punkty trasy, odległości i ETA. Przejście czytelne od razu."
+        },
+        "sv": {
+          "title": "Planera sträckan, segla planen.",
+          "sub": "Waypoints, distanser, ETA. En överfart som läses av sig själv."
+        },
+        "nb": {
+          "title": "Planlegg etappen, seil planen.",
+          "sub": "Veipunkter, distanser og ETA-er for hele passasjen."
+        },
+        "pt": {
+          "title": "Planeie a etapa. Navegue o plano.",
+          "sub": "Pontos, distâncias e chegadas. Uma travessia legível."
+        },
+        "ru": {
+          "title": "Спланируйте переход и идите по плану",
+          "sub": "Путевые точки, расстояния, расчётное время: переход читается сам."
+        },
+        "tr": {
+          "title": "Etapı planlayın, planı sürdürün",
+          "sub": "Ara noktalar, mesafeler ve tahmini varış süreleri seyri okunabilir yapar."
+        },
+        "zh": {
+          "title": "先规划这一段，再照着开。",
+          "sub": "航点、距离、预计到达时间，一看就懂整段航程。"
+        },
+        "zh-hant": {
+          "title": "先規劃航段，再照計畫航行",
+          "sub": "航點、距離與預估時間一次整理"
+        }
       }
     },
     {
       "pattern": "phone-04-downloads",
       "captions": {
-        "en": { "title": "Charts that work with no signal.", "sub": "Download the region once — it stays yours." },
-        "de": { "title": "Karten, die ohne Funkloch funktionieren.", "sub": "Region einmal laden — sie bleibt deine." },
-        "fr": { "title": "Des cartes qui marchent sans réseau.", "sub": "Télécharge la région une fois — elle reste à toi." },
-        "es": { "title": "Cartas que funcionan sin cobertura.", "sub": "Descarga la región una vez — se queda tuya." },
-        "da": { "title": "Kort, der virker uden signal.", "sub": "Download regionen én gang — den bliver din." },
-        "nl": { "title": "Kaarten die zonder bereik werken.", "sub": "Download de regio één keer — hij blijft van jou." },
-        "it": { "title": "Carte che funzionano senza segnale.", "sub": "Scarica la regione una volta — resta tua." },
-        "pl": { "title": "Mapy, które działają bez zasięgu.", "sub": "Pobierz region raz — zostaje twój." },
-        "sv": { "title": "Kartor som fungerar utan täckning.", "sub": "Ladda ner regionen en gång — den blir din." },
-        "nb": { "title": "Kart som virker uten dekning.", "sub": "Last ned regionen én gang — den blir din." },
-        "pt": { "title": "Cartas que funcionam sem rede.", "sub": "Descarrega a região uma vez — fica tua." }
+        "en": {
+          "title": "Charts that work offline",
+          "sub": "Download a region once. It stays on your device."
+        },
+        "de": {
+          "title": "Karten, die ohne Signal funktionieren.",
+          "sub": "Region einmal laden. Sie bleibt bei Ihnen."
+        },
+        "fr": {
+          "title": "Des cartes utiles sans aucun signal",
+          "sub": "Téléchargez la région une fois. Elle reste à vous."
+        },
+        "es": {
+          "title": "Cartas sin señal, suyas.",
+          "sub": "Descargue la región una vez y úsela sin conexión."
+        },
+        "da": {
+          "title": "Kort, der virker uden signal.",
+          "sub": "Download regionen én gang. Den bliver på enheden."
+        },
+        "nl": {
+          "title": "Kaarten werken zonder bereik",
+          "sub": "Download een regio één keer. Die blijft van jou."
+        },
+        "it": {
+          "title": "Carte che funzionano senza segnale.",
+          "sub": "Scarichi la regione una volta. Resta Sua."
+        },
+        "pl": {
+          "title": "Mapy działające bez zasięgu",
+          "sub": "Region pobiera się raz. Zostaje na urządzeniu."
+        },
+        "sv": {
+          "title": "Sjökort som fungerar utan signal.",
+          "sub": "Ladda ned regionen en gång. Den förblir din."
+        },
+        "nb": {
+          "title": "Kart som virker uten signal.",
+          "sub": "Last ned regionen én gang. Den blir din."
+        },
+        "pt": {
+          "title": "Cartas sem sinal também funcionam.",
+          "sub": "Transfira a região uma vez. Fica sua."
+        },
+        "ru": {
+          "title": "Карты работают без сигнала",
+          "sub": "Скачайте район один раз, и он останется вашим."
+        },
+        "tr": {
+          "title": "Sinyalsiz çalışan haritalar",
+          "sub": "Bölgeyi bir kez indirin. Harita sizinle kalır."
+        },
+        "zh": {
+          "title": "没信号也能用的海图。",
+          "sub": "区域下载一次，就一直是您的。"
+        },
+        "zh-hant": {
+          "title": "沒有訊號也能使用海圖",
+          "sub": "區域資料下載一次，即可離線使用"
+        }
       }
     },
     {
       "pattern": "phone-05-tracks",
       "captions": {
-        "en": { "title": "Every track, kept." },
-        "de": { "title": "Jede Spur, behalten." },
-        "fr": { "title": "Chaque trace, gardée." },
-        "es": { "title": "Cada track, guardado." },
-        "da": { "title": "Hvert spor, gemt." },
-        "nl": { "title": "Elke track, bewaard." },
-        "it": { "title": "Ogni traccia, conservata." },
-        "pl": { "title": "Każdy ślad, zachowany." },
-        "sv": { "title": "Varje spår, sparat." },
-        "nb": { "title": "Hvert spor, lagret." },
-        "pt": { "title": "Cada trilho, guardado." }
+        "en": {
+          "title": "Recorded tracks stay on your device"
+        },
+        "de": {
+          "title": "Jeder Track bleibt gespeichert."
+        },
+        "fr": {
+          "title": "Chaque trace est gardée"
+        },
+        "es": {
+          "title": "Cada travesía, guardada."
+        },
+        "da": {
+          "title": "Hvert sejlet spor gemmes."
+        },
+        "nl": {
+          "title": "Elke gevaren route blijft bewaard"
+        },
+        "it": {
+          "title": "Ogni rotta, conservata."
+        },
+        "pl": {
+          "title": "Każdy ślad zapisany"
+        },
+        "sv": {
+          "title": "Varje spår bevarat."
+        },
+        "nb": {
+          "title": "Hvert spor, bevart."
+        },
+        "pt": {
+          "title": "Cada trajeto, guardado."
+        },
+        "ru": {
+          "title": "Каждый трек сохранён"
+        },
+        "tr": {
+          "title": "Her iz saklanır"
+        },
+        "zh": {
+          "title": "每条航迹，都留下来了。"
+        },
+        "zh-hant": {
+          "title": "每段航跡都會保留"
+        }
       }
     },
     {
       "pattern": "phone-06-disclaimer",
       "captions": {
-        "en": { "title": "A companion — not a substitute.", "sub": "Official charts and good seamanship still apply." },
-        "de": { "title": "Ein Begleiter — kein Ersatz.", "sub": "Offizielle Seekarten und seemännische Sorgfalt gelten weiter." },
-        "fr": { "title": "Un compagnon — pas un substitut.", "sub": "Cartes officielles et bon sens marin restent de mise." },
-        "es": { "title": "Un compañero — no un sustituto.", "sub": "Las cartas oficiales y la buena marinería siguen contando." },
-        "da": { "title": "En ledsager — ikke en erstatning.", "sub": "Officielle søkort og godt sømandskab gælder stadig." },
-        "nl": { "title": "Een metgezel — geen vervanging.", "sub": "Officiële kaarten en goed zeemanschap gelden nog steeds." },
-        "it": { "title": "Un compagno — non un sostituto.", "sub": "Carte ufficiali e buon senso marinaro valgono sempre." },
-        "pl": { "title": "Towarzysz — nie zamiennik.", "sub": "Oficjalne mapy i dobre żeglarstwo nadal obowiązują." },
-        "sv": { "title": "En följeslagare — inte en ersättning.", "sub": "Officiella sjökort och gott sjömannaskap gäller fortfarande." },
-        "nb": { "title": "En følgesvenn — ikke en erstatning.", "sub": "Offisielle sjøkart og godt sjømannskap gjelder fortsatt." },
-        "pt": { "title": "Um companheiro — não um substituto.", "sub": "Cartas oficiais e boa arte de marinheiro continuam a valer." }
+        "en": {
+          "title": "A companion, not a replacement",
+          "sub": "Official charts and good seamanship still apply."
+        },
+        "de": {
+          "title": "Eine Begleitung, kein Ersatz.",
+          "sub": "Offizielle Karten und gute Seemannschaft gelten weiter."
+        },
+        "fr": {
+          "title": "Un compagnon, pas un substitut",
+          "sub": "Cartes officielles et bon sens marin restent de mise."
+        },
+        "es": {
+          "title": "Una compañera, no un sustituto.",
+          "sub": "Cartas oficiales y buena marinería, siempre."
+        },
+        "da": {
+          "title": "Ledsager, ikke erstatning.",
+          "sub": "Officielle søkort og godt sømandskab gælder stadig."
+        },
+        "nl": {
+          "title": "Een hulp, geen vervanging",
+          "sub": "Officiële kaarten en goed zeemanschap blijven nodig."
+        },
+        "it": {
+          "title": "Un compagno, non un sostituto.",
+          "sub": "Carte ufficiali e buona navigazione restano indispensabili."
+        },
+        "pl": {
+          "title": "Pomocnik, nie zamiennik",
+          "sub": "Obowiązują nadal oficjalne mapy i dobra praktyka żeglarska."
+        },
+        "sv": {
+          "title": "En följeslagare, ingen ersättning.",
+          "sub": "Officiella sjökort och gott sjömansskap gäller fortfarande."
+        },
+        "nb": {
+          "title": "En følgesvenn, ikke en erstatning.",
+          "sub": "Offisielle sjøkart og godt sjømannskap gjelder fortsatt."
+        },
+        "pt": {
+          "title": "Companheiro. Não substituto.",
+          "sub": "Cartas oficiais e boa prática náutica são indispensáveis."
+        },
+        "ru": {
+          "title": "Помощник, а не замена",
+          "sub": "Официальные карты и хорошая морская практика остаются в силе."
+        },
+        "tr": {
+          "title": "Eşlik uygulamasıdır, yerine geçmez",
+          "sub": "Resmî haritalar ve iyi denizcilik hâlâ geçerlidir."
+        },
+        "zh": {
+          "title": "是助手，不是替代品。",
+          "sub": "官方海图和良好的航海习惯仍然少不了。"
+        },
+        "zh-hant": {
+          "title": "它是輔助工具，不能取代海圖",
+          "sub": "仍請攜帶官方海圖並保持良好航行判斷"
+        }
       }
     }
   ]

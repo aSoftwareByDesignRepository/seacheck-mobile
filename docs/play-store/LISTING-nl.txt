@@ -2,44 +2,45 @@ Version: 0.1.12
 Build: 12
 === GOOGLE PLAY LISTING: DUTCH (nl-NL) ===
 Pakketnaam: de.softwarebydesign.seacheck
-Categorie (Store-instellingen): Kaarten en navigatie
-Tags (optioneel): zeilen · kust · GPS · SOG · offlinekaart
-Zichtbaarheid: UNLISTED (alleen via link delen)
+Categorie: Kaarten en navigatie
+Tags (optioneel): zeilen · kust · GPS · SOG · offline kaart
+Zichtbaarheid: NIET VERMELD (alleen via deelbare link)
 Release notes v0.1.12: plak release-notes/0.1.12.txt in de Play Console
  (formaat: <en-US>…</en-US><de-DE>…</de-DE>, max. 500 tekens per taal)
-Toon: persoonlijk project gedeeld zoals het is. Geen productlancering.
+Kopieer elk blok naar Play Console → Hoofdvermelding.
+toon: een persoonlijk project dat ongewijzigd wordt gedeeld, geen productlancering.
 
 --- App-naam (max. 30 tekens) ---
 SeaCheck
 
 --- Korte beschrijving (max. 80 tekens) ---
-SeaCheck plaatst uw GPS-positie op de kaart, met ankeralarm en offline kaarten.
+SeaCheck legt GPS op de kaart met een ankeralarm en offline kaarten.
 
 --- Volledige beschrijving (max. 4000 tekens) ---
-SeaCheck is iets dat ik heb gebouwd voor mijn eigen zeilen met een klein bootje. De app is een compagnon naast papieren kaarten aan dek en geen vervanging van die kaarten.
+SeaCheck is iets dat ik heb gebouwd voor mijn eigen zeilen met een kleine boot. Het is een begeleider aan dek bij papieren kaarten, geen vervanging ervoor.
 
-Ik gebruik SeaCheck voor bootsnelheid, coördinaten, een snelle kaartpositie zonder onderdeks te gaan, routeschetsen en ankeralarms. Ik deel de app voor het geval een andere kustzeiler haar nuttig vindt. Er is geen lancering en geen supportbelofte. Gebruik is op uw eigen risico.
+Ik gebruik hem voor bootsnelheid, coördinaten, een snelle kaartpositie zonder naar beneden te gaan, passageschetsen en ankeralarmen. Ik deel hem voor het geval een andere kustzeiler hem nuttig vindt. Geen lancering en geen belofte van ondersteuning. Gebruik op eigen risico.
 
 NIET VOOR PRIMAIRE NAVIGATIE
-De app is uitsluitend een navigatiehulp. De app is geen gecertificeerde kaartplotter. De kaarten gebruiken vrijwilligersgegevens van OpenSeaMap en OpenStreetMap en kunnen verouderd zijn. Neemt u altijd officiële, gecorrigeerde zeekaarten mee.
+Alleen een hulpmiddel voor navigatie. Geen gecertificeerde kaartplotter. Kaarten gebruiken vrijwilligersgegevens van OpenSeaMap en OpenStreetMap en kunnen verouderd zijn. Neem altijd officiële, gecorrigeerde zeekaarten mee.
 
 FUNCTIES
-• GPS op de kaart: COG, SOG en peiling.
-• Routeplanning, waypoints en GPX-export.
-• Offline regiopakketten (download via wifi).
-• Anker-, aankomst- en koersafwijkingalarms.
-• Trackopname.
-• Interface in het Engels en Duits (EN/DE).
+• GPS op de kaart: COG, SOG, peiling
+• Passages plannen, waypoints, GPX-export
+• Offline regiopakketten met download via wifi
+• Anker-, aankomst- en uit-koersalarmen
+• Trackregistratie
+• Interface in EN en DE
 
-SeaCheck is gratis, er worden geen advertenties en geen analytics gebruikt en uw gegevens blijven op uw apparaat.
+SeaCheck is gratis, zonder reclame en zonder analytics. Je gegevens blijven op je toestel.
 
-Gebouwd door Alexander Mäule / Software by Design GbR, Schleswig, Duitsland (nevenproject).
+Gebouwd door Alexander Mäule / Software by Design GbR, Schleswig, Duitsland (zijproject).
 
 --- Contact-e-mail ---
 info@software-by-design.de
 
 --- Website ---
-(optioneel, leeg laten of software-by-design.de)
+(optioneel, leeg laten of software-by-design.de gebruiken)
 
 --- Privacybeleid ---
 https://nextcloud.software-by-design.de/nl/privacy-seacheck-mobile.html

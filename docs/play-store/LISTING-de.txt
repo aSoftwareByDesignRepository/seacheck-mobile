@@ -1,42 +1,46 @@
 Version: 0.1.12
 Build: 12
-=== GOOGLE PLAY LISTING: DEUTSCH (de-DE) ===
-Paketname: de.softwarebydesign.seacheck
-Kategorie (Store-Einstellungen): Karten & Navigation
-Tags (optional): Segeln · Küste · GPS · SOG · Offline-Karte
-Sichtbarkeit: UNLISTED (nur per Link teilen)
-Versionshinweise v0.1.12: release-notes/0.1.12.txt in die Play Console einfügen
- (Format: <en-US>…</en-US><de-DE>…</de-DE>, max. 500 Zeichen pro Sprache)
-Ton: persönliches Projekt, weitergegeben wie besehen: kein Produkt-Launch.
+=== GOOGLE PLAY LISTING, GERMAN (de-DE) ===
+Package name: de.softwarebydesign.seacheck
+Category (Store settings): Maps & Navigation
+Tags (optional): sailing · coastal · GPS · SOG · offline map
+Visibility: UNLISTED (share link only)
+Release notes v0.1.12: paste release-notes/0.1.12.txt into Play Console
+ (format: <en-US>…</en-US><de-DE>…</de-DE>, max 500 chars per locale)
+Copy each block into Play Console → Main store listing.
+Tone: personal project shared as-is, not a product launch.
 
 --- App-Name (max. 30 Zeichen) ---
 SeaCheck
 
 --- Kurzbeschreibung (max. 80 Zeichen) ---
-Sie ergänzen Ihre Papierkarten an Bord um GPS, Fahrt und Offline-Karte.
+SeaCheck bringt GPS auf die Seekarte, mit Ankeralarm und Offline-Karten.
 
---- Vollständige Beschreibung ---
-SeaCheck habe ich für mein eigenes kleines Boot gebaut. Die App ergänzt die Papierkarten an Deck und ersetzt sie nicht.
+--- Vollständige Beschreibung (max. 4000 Zeichen) ---
+SeaCheck habe ich für mein eigenes Segeln auf einem kleinen Boot gebaut. Sie ist eine Begleitung an Deck zu Papierkarten, kein Ersatz für sie.
 
-Ich nutze sie für Fahrt, Koordinaten und eine schnelle Positionsanzeige, ohne unter Deck gehen zu müssen, außerdem für Törnskizzen und Ankeralarme. Ich stelle sie bereit, falls sie anderen Küstenseglern hilft. Einen Produktlaunch und ein Supportversprechen gibt es nicht; Sie nutzen die App auf eigene Verantwortung.
+Ich nutze sie für Bootsgeschwindigkeit, Koordinaten, eine schnelle Kartenposition ohne unter Deck zu gehen, Törn-Skizzen und Ankeralarme. Ich teile sie, falls ein anderer Küstenbootsegler sie nützlich findet. Kein Produktstart, kein Support-Versprechen. Nutzen Sie die App auf eigenes Risiko.
 
-NICHT FÜR HAUPTNAVIGATION
-Nur Navigationshilfe. Kein zertifizierter Kartenplotter. Karten aus OpenSeaMap/OpenStreetMap-Freiwilligendaten, können veraltet sein. Immer offizielle, berichtigte Seekarten mitführen.
+NICHT FÜR DIE PRIMÄRE NAVIGATION
+Nur eine Navigationshilfe. Kein zertifizierter Kartenplotter. Karten nutzen Freiwilligendaten von OpenSeaMap und OpenStreetMap und können veraltet sein. Führen Sie immer offizielle, berichtigte Seekarten mit.
 
 FUNKTIONEN
-• GPS auf der Karte: Kurs, Fahrt, Peilung
+• GPS auf der Karte. Kurs über Grund, Geschwindigkeit über Grund, Peilung
 • Törnplanung, Wegpunkte, GPX-Export
-• Offline-Regionenpakete (WLAN)
-• Anker-, Ankunfts- und Abweichungsalarme
+• Offline-Regionenpakete (Download per WLAN)
+• Anker-, Ankunfts- und Kursabweichungs-Alarme
 • Track-Aufzeichnung
-• DE / EN Oberfläche
+• Englische und deutsche Oberfläche
 
-Die Nutzung ist kostenlos, ohne Werbung und ohne Analyse-SDKs. Ihre Daten bleiben auf dem Gerät.
+SeaCheck ist kostenlos, ohne Werbung und ohne Analyse. Ihre Daten bleiben auf Ihrem Gerät.
 
-Von Alexander Mäule / Software by Design GbR, Schleswig (Nebenprojekt).
+Gebaut von Alexander Mäule und Software by Design GbR, Schleswig (Nebenprojekt).
 
 --- Kontakt-E-Mail ---
 info@software-by-design.de
 
---- URL Datenschutzerklärung ---
-https://nextcloud.software-by-design.de/de/datenschutz-seacheck-mobile.html
+--- Website ---
+(optional, leave blank or use software-by-design.de)
+
+--- Datenschutzerklärung-URL ---
+https://nextcloud.software-by-design.de/de/privacy-seacheck-mobile.html

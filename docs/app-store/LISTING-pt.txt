@@ -1,44 +1,56 @@
-=== APP STORE CONNECT: PORTUGUESE ===
+=== APP STORE CONNECT: PORTUGUÊS EUROPEU (pt-PT) ===
 Bundle ID: de.softwarebydesign.seacheck
-Version: 0.1.12
+Versão: 0.1.12
 Build: 12
-Add localization: Portuguese
+Categoria: Navegação (principal). Secundária: Utilitários, se oferecida.
 
 --- Name (max 30) ---
 SeaCheck
 
 --- Subtitle (max 30) ---
-Ajuda nav. costeira
+Auxílio à vela costeira
 
---- Promotional text (max 170, optional, editable without a new review) ---
-GPS na carta, alarme de âncora e pacotes offline. Um companheiro de convés para as cartas de papel, não um plotter certificado. Sem conta.
+--- Promotional text (max 170, optional) ---
+GPS na carta, alarme de âncora e pacotes offline. Um companheiro de convés das cartas em papel. Sem conta.
 
 --- Keywords (max 100, commas, no spaces after commas) ---
-vela,costa,GPS,carta,âncora,offline,OpenSeaMap,rota,navegação,barco
+vela,costa,GPS,carta,âncora,offline,travessia,navegação,barco,OpenSeaMap
 
 --- Description (max 4000) ---
-O SeaCheck eu fiz para as minhas próprias saídas de barco pequeno. Um companheiro de convés às cartas de papel, não um substituto.
+O SeaCheck é um companheiro pessoal de navegação costeira para vela em barco pequeno. É um auxílio de convés das cartas em papel e não um substituto das cartas náuticas oficiais. Foi feito para o cockpit de um barco pequeno, suficientemente claro para ser lido com brilho e simples o suficiente para ser usado com uma mão.
 
-Uso para velocidade, coordenadas, posição rápida na carta sem descer, esboços de rota e alarmes de âncora. Compartilho caso outro navegante costeiro ache útil. Sem lançamento, sem promessa de suporte. Use por sua conta e risco.
+Para quem
+• Velejadores costeiros que querem GPS numa carta, esboços de travessia e alarmes de âncora sem conta na nuvem
+• Skipper que transferem regiões do OpenSeaMap por Wi-Fi para uso offline em viagem
 
-Não para navegação principal
-Apenas auxílio à navegação. Não é um plotter certificado. Os mapas usam dados voluntários do OpenSeaMap / OpenStreetMap e podem estar desatualizados. Leve sempre cartas náuticas oficiais e corrigidas.
+Do que precisa
+• Um iPhone ou iPad com GPS
+• Opcional: Wi-Fi para transferir pacotes de cartas offline
+• Sem registo, sem servidor Nextcloud e sem chave de licença
 
-Funções
-• GPS na carta: COG, SOG, marcação
-• Planejamento de rota, waypoints, exportação GPX
-• Pacotes de regiões offline (download via Wi‑Fi)
-• Alarmes de âncora, chegada e fora de rumo
-• Gravação de track
-• Interface Interface em inglês e alemão (mais outros idiomas da UE)
+O que a aplicação faz
+• GPS na carta com COG, SOG e rumo
+• Planeamento de travessias, pontos de passagem e exportação GPX
+• Pacotes de regiões offline com mapa base do OpenSeaMap e marcas marítimas
+• Camada opcional de profundidade online do GEBCO WMS, apenas online
+• Alarmes de âncora, de chegada e de desvio de rota
+• Gravação de trajetos
+• Interface em inglês e alemão, além de outras línguas da UE
 
-Grátis. Sem anúncios. Sem analytics. Os dados ficam no seu dispositivo.
+Importante. Não para navegação principal.
+Apenas auxílio à navegação. Os mapas usam dados voluntários do OpenSeaMap e do OpenStreetMap e podem estar desatualizados. Leve sempre cartas náuticas oficiais e corrigidas.
 
-Feito por Alexander Mäule / Software by Design GbR, Schleswig, Alemanha (projeto paralelo).
+Privacidade
+• Sem SDK de análise nem de publicidade de terceiros
+• Travessias, trajetos e histórico de GPS ficam no seu dispositivo
+• Mosaicos de mapas online e consultas opcionais ao Overpass podem revelar as zonas de mapa que vê. Ver a política de privacidade para detalhes.
+
+Editor: Software by Design GbR, Schleswig, Alemanha · info@software-by-design.de
 
 --- What's New (this version) ---
-• Corrigida uma falha após instalação nova / onboarding
-• Progresso de download mais claro e cancelamento ao guardar pacotes offline
+• Corrigida uma falha após instalação nova e onboarding
+• A transferência de cartas já não apaga outros separadores no Android
+• Progresso de transferência mais claro e cancelamento ao guardar pacotes offline
 
 --- Support URL ---
 https://software-by-design.de

@@ -1,18 +1,18 @@
-SeaCheck habe ich für mein eigenes kleines Boot gebaut. Ein Begleiter zu den Papierkarten an Deck, kein Ersatz dafür.
+SeaCheck habe ich für mein eigenes Segeln auf einem kleinen Boot gebaut. Sie ist eine Begleitung an Deck zu Papierkarten, kein Ersatz für sie.
 
-Ich nutze es für Fahrt, Koordinaten, schnelle Positionsanzeige ohne unter Deck zu gehen, Törnskizzen und Ankeralarme. Ich stelle es einfach bereit, falls es anderen Küstenseglern hilft. Kein Launch, kein Support-Versprechen. Nutzung auf eigene Verantwortung.
+Ich nutze sie für Bootsgeschwindigkeit, Koordinaten, eine schnelle Kartenposition ohne unter Deck zu gehen, Törn-Skizzen und Ankeralarme. Ich teile sie, falls ein anderer Küstenbootsegler sie nützlich findet. Kein Produktstart, kein Support-Versprechen. Nutzen Sie die App auf eigenes Risiko.
 
-NICHT FÜR HAUPTNAVIGATION
-Nur Navigationshilfe. Kein zertifizierter Kartenplotter. Karten aus OpenSeaMap/OpenStreetMap-Freiwilligendaten, können veraltet sein. Immer offizielle, berichtigte Seekarten mitführen.
+NICHT FÜR DIE PRIMÄRE NAVIGATION
+Nur eine Navigationshilfe. Kein zertifizierter Kartenplotter. Karten nutzen Freiwilligendaten von OpenSeaMap und OpenStreetMap und können veraltet sein. Führen Sie immer offizielle, berichtigte Seekarten mit.
 
 FUNKTIONEN
-• GPS auf der Karte: Kurs, Fahrt, Peilung
+• GPS auf der Karte. Kurs über Grund, Geschwindigkeit über Grund, Peilung
 • Törnplanung, Wegpunkte, GPX-Export
-• Offline-Regionenpakete (WLAN)
-• Anker-, Ankunfts- und Abweichungsalarme
+• Offline-Regionenpakete (Download per WLAN)
+• Anker-, Ankunfts- und Kursabweichungs-Alarme
 • Track-Aufzeichnung
-• DE / EN Oberfläche
+• Englische und deutsche Oberfläche
 
-Kostenlos. Keine Werbung. Keine Analyse-SDKs. Daten bleiben auf dem Gerät.
+SeaCheck ist kostenlos, ohne Werbung und ohne Analyse. Ihre Daten bleiben auf Ihrem Gerät.
 
-Von Alexander Mäule / Software by Design GbR, Schleswig (Nebenprojekt).
+Gebaut von Alexander Mäule und Software by Design GbR, Schleswig (Nebenprojekt).
