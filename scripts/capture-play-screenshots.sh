@@ -37,6 +37,10 @@ map_bcp() {
     sv) echo sv-SE ;;
     nb) echo nb-NO ;;
     pt) echo pt-BR ;;
+    ru) echo ru-RU ;;
+    tr) echo tr-TR ;;
+    zh) echo zh-CN ;;
+    zh-hant) echo zh-TW ;;
     *) echo "$1" ;;
   esac
 }

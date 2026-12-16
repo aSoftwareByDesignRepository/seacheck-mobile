@@ -1,0 +1,11 @@
+{
+  "brand": "SEACHECK  ·  海岸导航",
+  "shots": {
+    "zh-CN-phone-01-map.png": {"kicker": "在航线上", "headline": "航点数字您一眼看清", "sub": "方位、距离与预计到达时间指引您抵达下一标记并继续前行"},
+    "zh-CN-phone-02-passage-map.png": {"kicker": "实时 GPS", "headline": "您一览速度与航向定位", "sub": "对地航速、对地航向与 GPS 精度，坐标可直接复制"},
+    "zh-CN-phone-03-passage.png": {"kicker": "航段规划", "headline": "逐点构建您的航段", "sub": "重新排列标记，逐段核对航向方位与距离"},
+    "zh-CN-phone-04-downloads.png": {"kicker": "离线使用", "headline": "在信号消失前保存区域", "sub": "通过 Wi-Fi 下载航道区域海图包，大小预先可见"},
+    "zh-CN-phone-05-tracks.png": {"kicker": "航迹记录", "headline": "记录航行，留存航迹", "sub": "已完成的航程都附里程，可随时导出为 GPX"},
+    "zh-CN-phone-06-disclaimer.png": {"kicker": "坦诚说明", "headline": "本应用只作导航辅助", "sub": "地图数据由志愿者维护：请始终携带官方海图"}
+  }
+}

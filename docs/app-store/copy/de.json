@@ -1,11 +1,11 @@
 {
-  "brand": "SEACHECK  ·  COASTAL NAV",
+  "brand": "SEACHECK  ·  KÜSTENNAVIGATION",
   "shots": {
-    "de-DE-phone-01-map.png": {"kicker": "KARTE", "headline": "GPS auf der Karte", "sub": "SOG, COG und Position an Deck"},
-    "de-DE-phone-02-passage-map.png": {"kicker": "ROUTE", "headline": "Die Route auf der Karte", "sub": "Kurslinie und Seezeichen im Blick"},
-    "de-DE-phone-03-passage.png": {"kicker": "TÖRN", "headline": "Törn skizzieren", "sub": "Wegpunkte, Etappenkurse, ETAs — GPX-Export"},
-    "de-DE-phone-04-downloads.png": {"kicker": "PAKETE", "headline": "Per WLAN laden", "sub": "Kartenpakete bereit vor dem Ablegen"},
-    "de-DE-phone-05-offline.png": {"kicker": "OFFLINE", "headline": "Karten ohne Empfang", "sub": "Basiskarte und Seezeichen bleiben an Bord"},
-    "de-DE-phone-06-disclaimer.png": {"kicker": "EHRLICH", "headline": "Hilfsmittel, kein Plotter", "sub": "Amtliche Seekarten an Bord — Daten von Freiwilligen"}
+    "de-DE-phone-01-map.png": {"kicker": "AUF KURS", "headline": "Nächster Wegpunkt zeigt klare Zahlen", "sub": "Kurs, Distanz und ETA führen bis zur nächsten Marke und weiter"},
+    "de-DE-phone-02-passage-map.png": {"kicker": "LIVE-GPS", "headline": "Sie sehen Fahrt, Kurs und Fix sofort", "sub": "SOG, COG und GPS-Genauigkeit, Koordinaten zum Kopieren"},
+    "de-DE-phone-03-passage.png": {"kicker": "PASSAGE PLANEN", "headline": "Die Passage wächst mit jedem Wegpunkt", "sub": "Marken umordnen, Kurs und Distanz je Etappe prüfen"},
+    "de-DE-phone-04-downloads.png": {"kicker": "OFFLINE SPEICHERN", "headline": "Speichern Sie Ihr Gebiet vor Funkloch", "sub": "Kartenpakete laden Sie per WLAN, die Größe sehen Sie vorab"},
+    "de-DE-phone-05-tracks.png": {"kicker": "TRACKPROTOKOLL", "headline": "Die Fahrt bleibt als Spur gespeichert", "sub": "Exportieren Sie abgeschlossene Passagen mit Distanz jederzeit als GPX"},
+    "de-DE-phone-06-disclaimer.png": {"kicker": "EHRLICH BLEIBEN", "headline": "SeaCheck hilft, ohne zu plotten", "sub": "Kartendaten von Freiwilligen: amtliche Karten bleiben Pflicht an Bord"}
   }
 }

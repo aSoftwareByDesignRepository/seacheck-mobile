@@ -6,64 +6,64 @@
       "pattern": "phone-01-map",
       "captions": {
         "en": {
-          "title": "Your boat on a chart",
-          "sub": "Live GPS, bearing, and ETA shown on the chart."
+          "title": "Your next waypoint, at a glance",
+          "sub": "Bearing, distance and ETA (Rostock to Copenhagen)."
         },
         "de": {
-          "title": "Ihr Boot auf einer echten Karte.",
-          "sub": "Live-GPS, Peilung und Ankunftszeit, wo navigiert wird."
+          "title": "Ihr nächster Wegpunkt, immer im Blick.",
+          "sub": "Peilung, Distanz und Ankunftszeit nach Kopenhagen."
         },
         "fr": {
-          "title": "Votre bateau, sur une vraie carte",
-          "sub": "GPS en direct, cap et ETA, là où la navigation se fait."
+          "title": "Votre prochain waypoint en un coup d'œil",
+          "sub": "Cap, distance et arrivée : de Rostock à Copenhague."
         },
         "es": {
-          "title": "Su barco, en una carta real.",
-          "sub": "GPS en directo, demora y hora de llegada."
+          "title": "Su próximo waypoint, en una sola vista",
+          "sub": "Rumbo, distancia y llegada: de Rostock a Copenhague."
         },
         "da": {
-          "title": "Din båd på et rigtigt søkort.",
-          "sub": "Live GPS, kurs og ETA, hvor navigationen foregår."
+          "title": "Næste waypoint med ét blik",
+          "sub": "Kurs, afstand og ankomst fra Rostock til København."
         },
         "nl": {
-          "title": "Je boot op een echte kaart",
-          "sub": "Actuele GPS, koers en ETA, daar waar je vaart."
+          "title": "Uw volgende wegpunt in één oogopslag",
+          "sub": "Koers, afstand en aankomst: Rostock naar Kopenhagen."
         },
         "it": {
-          "title": "La barca, su una carta reale.",
-          "sub": "GPS in diretta, rilevamento ed ETA. Dove avviene la navigazione."
+          "title": "Il prossimo waypoint in un colpo d'occhio",
+          "sub": "Rilevamento, distanza e arrivo a Copenaghen."
         },
         "pl": {
-          "title": "Łódź na prawdziwej mapie morskiej",
-          "sub": "GPS na żywo, namiar i ETA. Tam, gdzie odbywa się nawigacja."
+          "title": "Następny punkt trasy: wszystko na widoku",
+          "sub": "Namiar, odległość i czas przybycia z Rostoku do Kopenhagi."
         },
         "sv": {
-          "title": "Din båt, på ett riktigt sjökort.",
-          "sub": "Live-GPS, bäring och ETA. Där navigeringen sker."
+          "title": "Nästa waypoint med en enda blick",
+          "sub": "Bäring, distans och ETA från Rostock till Köpenhamn."
         },
         "nb": {
-          "title": "Båten din, på et ekte kart.",
-          "sub": "Live GPS, kurs og ETA der navigasjonen skjer."
+          "title": "Neste veipunkt med ett blikk",
+          "sub": "Kurs, avstand og ankomst fra Rostock til København."
         },
         "pt": {
-          "title": "O seu barco, numa carta real.",
-          "sub": "GPS em direto, rumo e hora de chegada."
+          "title": "O seu próximo ponto de passagem, à vista",
+          "sub": "Rumo, distância e chegada de Rostock a Copenhaga."
         },
         "ru": {
-          "title": "Ваша лодка на настоящей карте",
-          "sub": "Живой GPS, курс и расчётное время прибытия."
+          "title": "Следующая точка на виду",
+          "sub": "Пеленг, дистанция и ETA: из Ростока в Копенгаген."
         },
         "tr": {
-          "title": "Tekneniz gerçek haritada görünür",
-          "sub": "Canlı GPS, kerteriz ve tahmini varış süresi. Navigasyonun olduğu yerde."
+          "title": "Sonraki rota noktası önünüzde",
+          "sub": "Rostock'tan Kopenhag'a kerteriz, mesafe ve varış."
         },
         "zh": {
-          "title": "您的船，在真实海图上。",
-          "sub": "实时 GPS、方位和预计到达时间，导航就在这里完成。"
+          "title": "下一个航点，一眼看清",
+          "sub": "从罗斯托克到哥本哈根的方位、距离和到达时间。"
         },
         "zh-hant": {
-          "title": "在真正的海圖上看見船位",
-          "sub": "即時 GPS、方位與預估抵達時間清楚顯示"
+          "title": "下一個航點，一目了然",
+          "sub": "航向、距離與抵達時間：從羅斯托克到哥本哈根。"
         }
       }
     },
@@ -71,49 +71,64 @@
       "pattern": "phone-02-passage-map",
       "captions": {
         "en": {
-          "title": "Draw your passage on the chart"
+          "title": "Speed, course and GPS, right on the map",
+          "sub": "SOG, COG and fix accuracy. Coordinates ready to copy."
         },
         "de": {
-          "title": "Die Route, wo sie zählt, gezeichnet."
+          "title": "Tempo, Kurs und GPS direkt auf der Karte",
+          "sub": "SOG, COG und GPS-Genauigkeit, Koordinaten zum Kopieren."
         },
         "fr": {
-          "title": "La route, tracée où elle compte"
+          "title": "Vitesse, cap et GPS sur la carte",
+          "sub": "SOG, COG et précision GPS : coordonnées à copier."
         },
         "es": {
-          "title": "La ruta, dibujada donde cuenta."
+          "title": "Velocidad, rumbo y GPS en la carta",
+          "sub": "SOG, COG y precisión GPS. Coordenadas listas para copiar."
         },
         "da": {
-          "title": "Ruten tegnet på kortet."
+          "title": "Fart, kurs og GPS på kortet",
+          "sub": "SOG, COG og GPS-nøjagtighed: koordinater til kopiering."
         },
         "nl": {
-          "title": "Je route duidelijk uitgetekend"
+          "title": "Vaart, koers en gps op de kaart",
+          "sub": "SOG, COG en gps-nauwkeurigheid, coördinaten om te kopiëren."
         },
         "it": {
-          "title": "La rotta, tracciata dove conta."
+          "title": "Velocità, rotta e GPS sulla carta",
+          "sub": "SOG, COG e precisione GPS. Coordinate pronte da copiare."
         },
         "pl": {
-          "title": "Trasa narysowana na mapie"
+          "title": "Prędkość, kurs i GPS na mapie",
+          "sub": "SOG, COG i dokładność GPS: współrzędne gotowe do skopiowania."
         },
         "sv": {
-          "title": "Rutten, ritad där den spelar roll."
+          "title": "Fart, kurs och GPS på sjökortet",
+          "sub": "SOG, COG och GPS-noggrannhet (koordinater att kopiera)."
         },
         "nb": {
-          "title": "Ruten tegnet der det teller."
+          "title": "Fart, kurs og GPS på kartet",
+          "sub": "SOG, COG og GPS-nøyaktighet: koordinater å kopiere."
         },
         "pt": {
-          "title": "A rota desenhada no mapa."
+          "title": "Velocidade, rumo e GPS na carta",
+          "sub": "SOG, COG e precisão de GPS, com coordenadas para copiar."
         },
         "ru": {
-          "title": "Маршрут нарисован там, где нужно"
+          "title": "Скорость, курс и GPS прямо на карте",
+          "sub": "SOG, COG и точность GPS. Координаты можно скопировать."
         },
         "tr": {
-          "title": "Rota, bilmeniz gereken yerde çizilir"
+          "title": "Hız, rota ve GPS haritada",
+          "sub": "SOG, COG ve GPS hassasiyeti: koordinatları kopyalayın."
         },
         "zh": {
-          "title": "航线，画在真正要紧的地方。"
+          "title": "航速、航向和 GPS 都在海图上",
+          "sub": "对地航速、对地航向和定位精度，坐标一键复制。"
         },
         "zh-hant": {
-          "title": "航段直接畫在需要的位置"
+          "title": "航速、航向與 GPS 都在海圖上",
+          "sub": "對地航速、對地航向與定位精度，座標一鍵複製。"
         }
       }
     },
@@ -121,64 +136,64 @@
       "pattern": "phone-03-passage",
       "captions": {
         "en": {
-          "title": "Plan waypoints for the leg",
-          "sub": "Waypoints, distances, and ETAs for the passage."
+          "title": "Waypoints in order, easy to reshuffle",
+          "sub": "Edit, move or remove each mark. The next stop is flagged."
         },
         "de": {
-          "title": "Die Etappe planen, den Plan segeln.",
-          "sub": "Wegpunkte, Distanzen und Ankunftszeiten auf einen Blick."
+          "title": "Wegpunkte in Reihenfolge: schnell umsortiert.",
+          "sub": "Jede Marke bearbeiten, verschieben oder entfernen."
         },
         "fr": {
-          "title": "Planifiez l’étape, naviguez le plan",
-          "sub": "Waypoints, distances, ETA. Une traversée qui se lit bien."
+          "title": "Waypoints dans l'ordre, à réorganiser",
+          "sub": "Modifiez, déplacez ou supprimez chaque repère."
         },
         "es": {
-          "title": "Planifique el tramo, navegue el plan.",
-          "sub": "Puntos de ruta, distancias y horas de llegada claras."
+          "title": "Puntos de ruta en orden, fáciles de mover",
+          "sub": "Edite, mueva o elimine cada marca del tramo."
         },
         "da": {
-          "title": "Planlæg etappen, sejl planen.",
-          "sub": "Vejpunkter, afstande og ETA. En passage, der er let at følge."
+          "title": "Waypoints i rækkefølge, nemme at flytte rundt på.",
+          "sub": "Rediger, flyt eller fjern hvert mærke på etappen."
         },
         "nl": {
-          "title": "Plan het traject, vaar het plan",
-          "sub": "Waypoints, afstanden en ETAs in één tocht."
+          "title": "Wegpunten op volgorde, makkelijk te herschikken",
+          "sub": "Bewerk, verplaats of verwijder uw punten."
         },
         "it": {
-          "title": "Pianifichi la tratta. Navighi il piano.",
-          "sub": "Waypoint, distanze, ETA. Una traversata che si legge da sé."
+          "title": "Waypoint in ordine, facili da riordinare",
+          "sub": "Modifichi, sposti o rimuova ogni punto della tratta."
         },
         "pl": {
-          "title": "Plan odcinka, wykonanie planu",
-          "sub": "Punkty trasy, odległości i ETA. Przejście czytelne od razu."
+          "title": "Punkty trasy w kolejności. Łatwo je przestawić.",
+          "sub": "Edytuj, przesuń lub usuń każdy punkt odcinka."
         },
         "sv": {
-          "title": "Planera sträckan, segla planen.",
-          "sub": "Waypoints, distanser, ETA. En överfart som läses av sig själv."
+          "title": "Waypoints i ordning, lätta att flytta om.",
+          "sub": "Redigera, flytta eller ta bort varje märke på etappen."
         },
         "nb": {
-          "title": "Planlegg etappen, seil planen.",
-          "sub": "Veipunkter, distanser og ETA-er for hele passasjen."
+          "title": "Veipunkter i rekkefølge: lette å flytte.",
+          "sub": "Rediger, flytt eller fjern hvert merke på etappen."
         },
         "pt": {
-          "title": "Planeie a etapa. Navegue o plano.",
-          "sub": "Pontos, distâncias e chegadas. Uma travessia legível."
+          "title": "Pontos de passagem em ordem, fáceis de mover",
+          "sub": "Edite, mova ou remova cada marca da etapa."
         },
         "ru": {
-          "title": "Спланируйте переход и идите по плану",
-          "sub": "Путевые точки, расстояния, расчётное время: переход читается сам."
+          "title": "Точки маршрута по порядку",
+          "sub": "Редактируйте, двигайте или удаляйте каждую точку."
         },
         "tr": {
-          "title": "Etapı planlayın, planı sürdürün",
-          "sub": "Ara noktalar, mesafeler ve tahmini varış süreleri seyri okunabilir yapar."
+          "title": "Rota noktaları sırayla, kolayca sıralayın",
+          "sub": "Her işareti düzenleyin, taşıyın veya kaldırın."
         },
         "zh": {
-          "title": "先规划这一段，再照着开。",
-          "sub": "航点、距离、预计到达时间，一看就懂整段航程。"
+          "title": "航点按顺序排列，随时调整",
+          "sub": "您可以编辑、移动或删除每一个航点。"
         },
         "zh-hant": {
-          "title": "先規劃航段，再照計畫航行",
-          "sub": "航點、距離與預估時間一次整理"
+          "title": "航點依序排列，隨時調整",
+          "sub": "您可以編輯、移動或刪除每一個航點。"
         }
       }
     },
@@ -186,64 +201,64 @@
       "pattern": "phone-04-downloads",
       "captions": {
         "en": {
-          "title": "Charts that work offline",
-          "sub": "Download a region once. It stays on your device."
+          "title": "Offline charts before the signal fades",
+          "sub": "Save a corridor on Wi-Fi, then sail with no signal."
         },
         "de": {
-          "title": "Karten, die ohne Signal funktionieren.",
-          "sub": "Region einmal laden. Sie bleibt bei Ihnen."
+          "title": "Offline-Karten, bevor das Signal verschwindet",
+          "sub": "Korridor im WLAN laden, danach offline weiter."
         },
         "fr": {
-          "title": "Des cartes utiles sans aucun signal",
-          "sub": "Téléchargez la région une fois. Elle reste à vous."
+          "title": "Cartes hors ligne avant la perte du signal",
+          "sub": "Téléchargez un couloir en Wi-Fi, naviguez sans réseau."
         },
         "es": {
-          "title": "Cartas sin señal, suyas.",
-          "sub": "Descargue la región una vez y úsela sin conexión."
+          "title": "Cartas sin conexión antes de quedarse sin señal",
+          "sub": "Guarde un corredor en Wi-Fi y navegue sin cobertura."
         },
         "da": {
-          "title": "Kort, der virker uden signal.",
-          "sub": "Download regionen én gang. Den bliver på enheden."
+          "title": "Offlinekort, før signalet forsvinder",
+          "sub": "Download et korridorområde på Wi-Fi, sejl uden signal."
         },
         "nl": {
-          "title": "Kaarten werken zonder bereik",
-          "sub": "Download een regio één keer. Die blijft van jou."
+          "title": "Offlinekaarten voordat het bereik verdwijnt",
+          "sub": "Download een corridor op wifi en vaar offline verder."
         },
         "it": {
-          "title": "Carte che funzionano senza segnale.",
-          "sub": "Scarichi la regione una volta. Resta Sua."
+          "title": "Carte offline prima che cada il segnale",
+          "sub": "Scarichi un corridoio in Wi-Fi e navighi offline."
         },
         "pl": {
-          "title": "Mapy działające bez zasięgu",
-          "sub": "Region pobiera się raz. Zostaje na urządzeniu."
+          "title": "Mapy offline, zanim zniknie zasięg",
+          "sub": "Pobierz korytarz na Wi-Fi i pływaj bez sygnału."
         },
         "sv": {
-          "title": "Sjökort som fungerar utan signal.",
-          "sub": "Ladda ned regionen en gång. Den förblir din."
+          "title": "Sjökort offline innan signalen försvinner",
+          "sub": "Ladda ned en korridor på Wi-Fi, segla utan täckning."
         },
         "nb": {
-          "title": "Kart som virker uten signal.",
-          "sub": "Last ned regionen én gang. Den blir din."
+          "title": "Kart offline før signalet forsvinner",
+          "sub": "Last ned en korridor på Wi-Fi, seil videre uten signal."
         },
         "pt": {
-          "title": "Cartas sem sinal também funcionam.",
-          "sub": "Transfira a região uma vez. Fica sua."
+          "title": "Cartas offline antes de perder o sinal",
+          "sub": "Guarde um corredor no Wi-Fi e navegue sem rede."
         },
         "ru": {
-          "title": "Карты работают без сигнала",
-          "sub": "Скачайте район один раз, и он останется вашим."
+          "title": "Офлайн-карты, пока сигнал ещё есть.",
+          "sub": "Скачайте коридор по Wi-Fi и идите дальше без сети."
         },
         "tr": {
-          "title": "Sinyalsiz çalışan haritalar",
-          "sub": "Bölgeyi bir kez indirin. Harita sizinle kalır."
+          "title": "Sinyal kaybolmadan önce çevrimdışı haritalar",
+          "sub": "Koridoru Wi-Fi ile indirin, çevrimdışı yol alın."
         },
         "zh": {
-          "title": "没信号也能用的海图。",
-          "sub": "区域下载一次，就一直是您的。"
+          "title": "信号消失前，先备好离线海图",
+          "sub": "您可在 Wi-Fi 下载航道区，断网也能航行。"
         },
         "zh-hant": {
-          "title": "沒有訊號也能使用海圖",
-          "sub": "區域資料下載一次，即可離線使用"
+          "title": "訊號消失前，先備好離線海圖",
+          "sub": "您可在 Wi-Fi 下載航道區域，斷線也能繼續航行。"
         }
       }
     },
@@ -251,49 +266,64 @@
       "pattern": "phone-05-tracks",
       "captions": {
         "en": {
-          "title": "Recorded tracks stay on your device"
+          "title": "Record the sail, keep every track",
+          "sub": "Open a finished track for stats or GPX export."
         },
         "de": {
-          "title": "Jeder Track bleibt gespeichert."
+          "title": "Fahrt aufzeichnen, jeden Track behalten",
+          "sub": "Öffnen Sie einen Track für Statistik oder GPX."
         },
         "fr": {
-          "title": "Chaque trace est gardée"
+          "title": "Enregistrez la traversée, gardez chaque trace",
+          "sub": "Ouvrez une trace terminée pour les stats ou le GPX."
         },
         "es": {
-          "title": "Cada travesía, guardada."
+          "title": "Registre la travesía y conserve cada pista",
+          "sub": "Abra una pista terminada: estadísticas o exportar GPX."
         },
         "da": {
-          "title": "Hvert sejlet spor gemmes."
+          "title": "Optag sejladsen, gem hvert spor",
+          "sub": "Åbn et færdigt spor for statistik eller GPX-eksport."
         },
         "nl": {
-          "title": "Elke gevaren route blijft bewaard"
+          "title": "Leg de tocht vast, bewaar elk spoor",
+          "sub": "Open uw voltooide track voor statistieken of GPX-export."
         },
         "it": {
-          "title": "Ogni rotta, conservata."
+          "title": "Registri la traversata, conservi ogni traccia",
+          "sub": "Apra una traccia conclusa per statistiche o GPX."
         },
         "pl": {
-          "title": "Każdy ślad zapisany"
+          "title": "Nagraj rejs i zachowaj każdy ślad",
+          "sub": "Otwórz ukończony ślad: statystyki lub eksport GPX."
         },
         "sv": {
-          "title": "Varje spår bevarat."
+          "title": "Spela in seglingen, spara varje spår",
+          "sub": "Öppna ett avslutat spår för statistik eller GPX-export."
         },
         "nb": {
-          "title": "Hvert spor, bevart."
+          "title": "Ta opp seilasen, ta vare på hvert spor",
+          "sub": "Åpne et ferdig spor for statistikk eller GPX-eksport."
         },
         "pt": {
-          "title": "Cada trajeto, guardado."
+          "title": "Registe a travessia, guarde cada trajeto",
+          "sub": "Abra um trajeto concluído para estatísticas ou GPX."
         },
         "ru": {
-          "title": "Каждый трек сохранён"
+          "title": "Записывайте каждый переход",
+          "sub": "Откройте готовый трек: статистика или экспорт GPX."
         },
         "tr": {
-          "title": "Her iz saklanır"
+          "title": "Seyri kaydedin, her izi saklayın",
+          "sub": "Bitmiş bir izi açın: istatistik veya GPX dışa aktarma."
         },
         "zh": {
-          "title": "每条航迹，都留下来了。"
+          "title": "记录航行，留住每段航迹",
+          "sub": "您可查看已完成航迹的统计或导出 GPX。"
         },
         "zh-hant": {
-          "title": "每段航跡都會保留"
+          "title": "記錄航行，留住每段航跡",
+          "sub": "您可查看已完成航跡的統計或匯出 GPX。"
         }
       }
     },
@@ -301,64 +331,64 @@
       "pattern": "phone-06-disclaimer",
       "captions": {
         "en": {
-          "title": "A companion, not a replacement",
-          "sub": "Official charts and good seamanship still apply."
+          "title": "A navigation aid, never your only chart",
+          "sub": "Community data from OpenSeaMap: keep official charts aboard."
         },
         "de": {
-          "title": "Eine Begleitung, kein Ersatz.",
-          "sub": "Offizielle Karten und gute Seemannschaft gelten weiter."
+          "title": "Nur Navigationshilfe, nie die einzige Karte",
+          "sub": "OpenSeaMap-Daten aus der Community, offizielle Karten an Bord."
         },
         "fr": {
-          "title": "Un compagnon, pas un substitut",
-          "sub": "Cartes officielles et bon sens marin restent de mise."
+          "title": "Une aide à la navigation, jamais votre seule carte",
+          "sub": "Données communautaires OpenSeaMap. Gardez vos cartes officielles."
         },
         "es": {
-          "title": "Una compañera, no un sustituto.",
-          "sub": "Cartas oficiales y buena marinería, siempre."
+          "title": "Una ayuda a la navegación, nunca su única carta",
+          "sub": "Datos de la comunidad OpenSeaMap: lleve cartas oficiales."
         },
         "da": {
-          "title": "Ledsager, ikke erstatning.",
-          "sub": "Officielle søkort og godt sømandskab gælder stadig."
+          "title": "En navigationshjælp, aldrig eneste søkort",
+          "sub": "Fællesskabets OpenSeaMap-data. Hav officielle kort med."
         },
         "nl": {
-          "title": "Een hulp, geen vervanging",
-          "sub": "Officiële kaarten en goed zeemanschap blijven nodig."
+          "title": "Een navigatiehulp, nooit uw enige kaart",
+          "sub": "Gegevens van de OpenSeaMap-community: neem officiële kaarten mee."
         },
         "it": {
-          "title": "Un compagno, non un sostituto.",
-          "sub": "Carte ufficiali e buona navigazione restano indispensabili."
+          "title": "Un aiuto alla navigazione, mai la sua unica carta",
+          "sub": "Dati OpenSeaMap della comunità, tenga carte ufficiali a bordo."
         },
         "pl": {
-          "title": "Pomocnik, nie zamiennik",
-          "sub": "Obowiązują nadal oficjalne mapy i dobra praktyka żeglarska."
+          "title": "Pomoc w nawigacji, nigdy jedyna mapa",
+          "sub": "Dane społeczności OpenSeaMap. Miej oficjalne mapy na pokładzie."
         },
         "sv": {
-          "title": "En följeslagare, ingen ersättning.",
-          "sub": "Officiella sjökort och gott sjömansskap gäller fortfarande."
+          "title": "Ett navigationsstöd, aldrig enda sjökortet",
+          "sub": "Communityns OpenSeaMap-data. Ha officiella sjökort ombord."
         },
         "nb": {
-          "title": "En følgesvenn, ikke en erstatning.",
-          "sub": "Offisielle sjøkart og godt sjømannskap gjelder fortsatt."
+          "title": "En navigasjonshjelp, aldri eneste kartet",
+          "sub": "OpenSeaMap-data fra fellesskapet, ha med offisielle kart om bord."
         },
         "pt": {
-          "title": "Companheiro. Não substituto.",
-          "sub": "Cartas oficiais e boa prática náutica são indispensáveis."
+          "title": "Uma ajuda à navegação, nunca a sua única carta",
+          "sub": "Dados comunitários do OpenSeaMap (leve cartas oficiais)."
         },
         "ru": {
-          "title": "Помощник, а не замена",
-          "sub": "Официальные карты и хорошая морская практика остаются в силе."
+          "title": "Помощник, а не единственная карта",
+          "sub": "OpenSeaMap сообщества, официальные карты с собой."
         },
         "tr": {
-          "title": "Eşlik uygulamasıdır, yerine geçmez",
-          "sub": "Resmî haritalar ve iyi denizcilik hâlâ geçerlidir."
+          "title": "Yardımcıdır, tek haritanız değil",
+          "sub": "Topluluk OpenSeaMap verileri. Resmî haritaları yanınızda tutun."
         },
         "zh": {
-          "title": "是助手，不是替代品。",
-          "sub": "官方海图和良好的航海习惯仍然少不了。"
+          "title": "导航助手，不能替代官方海图",
+          "sub": "数据来自 OpenSeaMap 社区，请您备好官方海图。"
         },
         "zh-hant": {
-          "title": "它是輔助工具，不能取代海圖",
-          "sub": "仍請攜帶官方海圖並保持良好航行判斷"
+          "title": "導航輔助，不能取代官方海圖",
+          "sub": "資料來自 OpenSeaMap 社群，請您備好官方海圖。"
         }
       }
     }

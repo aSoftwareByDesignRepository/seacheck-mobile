@@ -23,7 +23,7 @@ from pathlib import Path
 from PIL import Image
 
 PKG = "de.softwarebydesign.seacheck"
-TW, TH = 1080, 1920
+TW = 1080
 
 # Demo voyage is a seeded Rostock → Kopenhagen Baltic route (see
 # seed-demo-data.py). The injected GPS fix sits on leg 2, just south of
@@ -194,9 +194,36 @@ def dismiss_perm(serial: str, max_rounds: int = 6) -> None:
         "Ao usar a aplicação",
         "Apenas desta vez",
         "Permitir",
+        # GMS Location Accuracy decline (fallback if button2 rid differs)
+        "No thanks",
+        "Nein, danke",
+        "Non, merci",
+        "No, gracias",
+        "Нет, спасибо",
+        "不用了",
     )
     for _ in range(max_rounds):
         xml = dump(serial)
+        # GMS "Location Accuracy" dialog (first geo fix on a fresh AVD)
+        # covers the app with only GMS nodes — tab.map never appears
+        # while it is up. Identical DEBUG-stuck dumps in all 4 locales
+        # on the 2026-12-16 first run. button2 ("No thanks") was tried
+        # first (rerun): dialog still capped every map wait — the map
+        # screen's location requests re-trigger it. Prefer button1
+        # ("Turn on"): enabling accuracy dismisses it for good on this
+        # capture AVD. Falls back to button2.
+        if "com.google.android.gms" in xml:
+            hit = (
+                find_bounds(xml, rid="android:id/button1")
+                or find_bounds(xml, rid="com.google.android.gms:id/button1")
+                or find_bounds(xml, rid="android:id/button2")
+                or find_bounds(xml, rid="com.google.android.gms:id/button2")
+            )
+            if hit:
+                print("TAP gms location-accuracy dismiss", flush=True)
+                tap_xy(serial, hit[0], hit[1])
+                time.sleep(1.2)
+                continue
         hit = None
         for rid in rid_prefs:
             hit = find_bounds(xml, rid=rid)
@@ -360,20 +387,16 @@ def wait_clean_gps_chrome(serial: str, timeout: float = 35) -> None:
 
 
 def fit_phone(im: Image.Image, *, anchor: str = "bottom") -> Image.Image:
-    """Fit to 1080×1920. Bottom-anchor keeps sticky CTA / tab bar (center crop clipped #6)."""
+    """Scale to width 1080 preserving aspect, keeping the full frame.
+
+    `anchor` is kept for call compatibility and is now unused: preserving
+    the full frame supersedes the old bottom-anchor crop to 1080x1920,
+    which clipped the top of a 1080x2400 raw.
+    """
     im = im.convert("RGB")
     sw, sh = im.size
-    scale = max(TW / sw, TH / sh)
-    nw, nh = int(sw * scale), int(sh * scale)
-    im = im.resize((nw, nh), Image.Resampling.LANCZOS)
-    left = (nw - TW) // 2
-    if anchor == "top":
-        top = 0
-    elif anchor == "center":
-        top = (nh - TH) // 2
-    else:
-        top = max(0, nh - TH)
-    return im.crop((left, top, left + TW, top + TH))
+    scale = TW / sw
+    return im.resize((TW, int(sh * scale)), Image.Resampling.LANCZOS)
 
 
 def seed_databases(serial: str) -> None:
@@ -484,8 +507,8 @@ def run(locale: str, serial: str, apk: Path, out_docs: Path, fastlane_dest: Path
             break
         if has_rid(xml, "onboarding.disclaimer.continue") or "I understand" in xml or "Ich verstehe" in xml:
             if not safety_done:
-                # Stay at top: full disclaimer from sentence start. Bottom-anchor crop
-                # keeps sticky CTA without center-cropping text under the button.
+                # Stay at top: full disclaimer from sentence start. Full-frame
+                # normalize keeps the sticky CTA and the text above it.
                 for _ in range(3):
                     adb(serial, "shell", "input", "swipe", "540", "700", "540", "1500", "250", check=False)
                     time.sleep(0.25)
@@ -687,7 +710,7 @@ def run(locale: str, serial: str, apk: Path, out_docs: Path, fastlane_dest: Path
 
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("--locale", required=True, choices=["en-US","de-DE","fr-FR","es-ES","da-DK","nl-NL","it-IT","pl-PL","sv-SE","nb-NO","pt-BR"])
+    p.add_argument("--locale", required=True, choices=["en-US","de-DE","fr-FR","es-ES","da-DK","nl-NL","it-IT","pl-PL","sv-SE","nb-NO","pt-BR","ru-RU","tr-TR","zh-CN","zh-TW"])
     p.add_argument("--serial", required=True)
     p.add_argument("--apk", required=True)
     p.add_argument("--docs-out", required=True)

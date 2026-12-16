@@ -19,7 +19,7 @@ from pathlib import Path
 from PIL import Image
 
 PKG = "de.softwarebydesign.seacheck"
-TW, TH = 1080, 1920
+TW = 1080
 PASSAGE_NAME = "Kieler Foerde Laboe"
 WP = [
     ("Laboe", "54.4000", "10.2200"),
@@ -149,13 +149,11 @@ def geo(serial: str, steps: int = 12, speed_kn: float = 6.5) -> None:
 
 def fit_phone(im: Image.Image) -> Image.Image:
     im = im.convert("RGB")
+    # Preserve the full frame: scale to width TW keeping aspect instead
+    # of cropping a 1080x2400 raw to 1920.
     sw, sh = im.size
-    scale = max(TW / sw, TH / sh)
-    nw, nh = int(sw * scale), int(sh * scale)
-    im = im.resize((nw, nh), Image.Resampling.LANCZOS)
-    left = (nw - TW) // 2
-    top = max(0, nh - TH)  # bottom-anchor keeps CTA
-    return im.crop((left, top, left + TW, top + TH))
+    scale = TW / sw
+    return im.resize((TW, int(sh * scale)), Image.Resampling.LANCZOS)
 
 
 def grant_loc(serial: str) -> None:

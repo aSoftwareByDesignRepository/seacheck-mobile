@@ -1,11 +1,11 @@
 {
-  "brand": "SEACHECK  ·  COASTAL NAV",
+  "brand": "SEACHECK  ·  NAVEGAÇÃO COSTEIRA",
   "shots": {
-    "pt-BR-phone-01-map.png": {"kicker": "CARTA", "headline": "GPS na carta", "sub": "SOG, COG e posição no convés"},
-    "pt-BR-phone-02-passage-map.png": {"kicker": "ROTA", "headline": "A rota na carta", "sub": "Linha de rumo e sinais numa só vista"},
-    "pt-BR-phone-03-passage.png": {"kicker": "TRAVESSIA", "headline": "Esboce a travessia", "sub": "Waypoints, rumos de perna e ETAs — GPX"},
-    "pt-BR-phone-04-downloads.png": {"kicker": "PACOTES", "headline": "Baixe no Wi-Fi", "sub": "Cartas prontas antes de largar as amarras"},
-    "pt-BR-phone-05-offline.png": {"kicker": "OFFLINE", "headline": "Cartas sem sinal", "sub": "Mapa base e sinais ficam no aparelho"},
-    "pt-BR-phone-06-disclaimer.png": {"kicker": "HONESTO", "headline": "Um apoio, não plotter", "sub": "Leve cartas oficiais — dados de voluntários"}
+    "pt-BR-phone-01-map.png": {"kicker": "EM RUMO", "headline": "O próximo ponto mostra números claros", "sub": "Marcação, distância e ETA o levam até a próxima marca e além"},
+    "pt-BR-phone-02-passage-map.png": {"kicker": "GPS AO VIVO", "headline": "Você vê velocidade, rumo e posição", "sub": "SOG, COG e precisão GPS, com coordenadas prontas para copiar"},
+    "pt-BR-phone-03-passage.png": {"kicker": "PLANO DE TRAVESSIA", "headline": "Monte a travessia ponto a ponto", "sub": "Reordene as marcas e confirme rumo e distância de cada etapa"},
+    "pt-BR-phone-04-downloads.png": {"kicker": "OFFLINE", "headline": "Guarde a área antes de perder o sinal", "sub": "Baixe pacotes de cartas no Wi-Fi: o tamanho aparece antes"},
+    "pt-BR-phone-05-tracks.png": {"kicker": "REGISTRO", "headline": "Grave a travessia, guarde o registo", "sub": "Exporte travessias concluídas com distância em GPX quando quiser"},
+    "pt-BR-phone-06-disclaimer.png": {"kicker": "COM FRANQUEZA", "headline": "Ele ajuda você, sem traçar cartas", "sub": "Dados cartográficos voluntários: leve sempre cartas oficiais a bordo"}
   }
 }

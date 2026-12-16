@@ -1,0 +1,11 @@
+{
+  "brand": "SEACHECK  ·  KIYI NAVİGASYONU",
+  "shots": {
+    "tr-TR-phone-01-map.png": {"kicker": "ROTADA", "headline": "Sonraki nokta net rakamlarla görünür", "sub": "Kerteriz, mesafe ve ETA sizi bir sonraki işarete ve ötesine götürür"},
+    "tr-TR-phone-02-passage-map.png": {"kicker": "CANLI GPS", "headline": "Hız, rota ve konum anında görünür", "sub": "SOG, COG ve GPS doğruluğu, kopyalamaya hazır koordinatlar"},
+    "tr-TR-phone-03-passage.png": {"kicker": "SEYİR PLANI", "headline": "Seyri nokta nokta oluşturun", "sub": "İşaretleri sıralayın, her etapta kerteriz ve mesafeyi denetleyin"},
+    "tr-TR-phone-04-downloads.png": {"kicker": "ÇEVRİMDIŞI", "headline": "Sinyal kaybolmadan bölgeyi kaydedin", "sub": "Harita paketlerini Wi-Fi üzerinden indirin, boyutu önceden görürsünüz"},
+    "tr-TR-phone-05-tracks.png": {"kicker": "İZ KAYDI", "headline": "Seyri kaydedin, izi saklayın", "sub": "Mesafesiyle tamamlanmış seyirleri istediğinizde GPX dışa aktarın"},
+    "tr-TR-phone-06-disclaimer.png": {"kicker": "DÜRÜSTÇE", "headline": "Size yardım eder, harita çizmez", "sub": "Gönüllü harita verisi: resmi haritaları her zaman yanınızda bulundurun"}
+  }
+}

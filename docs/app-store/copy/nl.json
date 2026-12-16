@@ -1,11 +1,11 @@
 {
-  "brand": "SEACHECK  ·  COASTAL NAV",
+  "brand": "SEACHECK  ·  KUSTNAVIGATIE",
   "shots": {
-    "nl-NL-phone-01-map.png": {"kicker": "KAART", "headline": "GPS op de kaart", "sub": "SOG, COG en positie aan dek"},
-    "nl-NL-phone-02-passage-map.png": {"kicker": "ROUTE", "headline": "De route op de kaart", "sub": "Koerslijn en zeetekens in één beeld"},
-    "nl-NL-phone-03-passage.png": {"kicker": "TOCHT", "headline": "Schets de tocht", "sub": "Waypoints, beenkoersen en ETA's — GPX"},
-    "nl-NL-phone-04-downloads.png": {"kicker": "PAKKETTEN", "headline": "Download op wifi", "sub": "Kaartpakketten klaar vóór het afmeren"},
-    "nl-NL-phone-05-offline.png": {"kicker": "OFFLINE", "headline": "Kaarten zonder bereik", "sub": "Basiskaart en zeetekens blijven op het toestel"},
-    "nl-NL-phone-06-disclaimer.png": {"kicker": "EERLIJK", "headline": "Hulpmiddel, geen plotter", "sub": "Houd officiële kaarten aan boord — vrijwilligersdata"}
+    "nl-NL-phone-01-map.png": {"kicker": "OP KOERS", "headline": "Uw volgende punt toont heldere cijfers", "sub": "Koers, afstand en ETA leiden u naar het volgende merk en verder"},
+    "nl-NL-phone-02-passage-map.png": {"kicker": "LIVE-GPS", "headline": "U ziet snelheid, koers en fix meteen", "sub": "SOG, COG en GPS-nauwkeurigheid, coördinaten klaar om te kopiëren"},
+    "nl-NL-phone-03-passage.png": {"kicker": "PASSAGEPLAN", "headline": "Bouw de passage waypoint voor waypoint", "sub": "Orden de merken opnieuw en controleer koers en afstand per traject"},
+    "nl-NL-phone-04-downloads.png": {"kicker": "OFFLINE BEWAREN", "headline": "Bewaar het gebied voor signaalverlies", "sub": "Download kaartpakketten via wifi: de grootte ziet u vooraf"},
+    "nl-NL-phone-05-tracks.png": {"kicker": "TRACKLOGBOEK", "headline": "Neem de vaart op, bewaar het spoor", "sub": "Exporteer voltooide passages met afstand als GPX wanneer u dat wilt"},
+    "nl-NL-phone-06-disclaimer.png": {"kicker": "EERLIJK BLIJVEN", "headline": "Het helpt u, zonder te plotten", "sub": "Kaartdata van vrijwilligers: neem officiële kaarten mee"}
   }
 }

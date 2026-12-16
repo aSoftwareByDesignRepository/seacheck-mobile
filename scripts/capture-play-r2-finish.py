@@ -13,7 +13,7 @@ from PIL import Image
 
 PKG = "de.softwarebydesign.seacheck"
 SERIAL = "emulator-5602"
-TW, TH = 1080, 1920
+TW = 1080
 ROOT = Path("/home/alex/Development/nextcloud-dev/mobile/seacheck")
 DOCS = ROOT / "docs/play-store/assets/screenshots"
 FARM = Path("/home/alex/Development/nextcloud-dev/.cursor/store-farm")
@@ -79,13 +79,11 @@ def screencap(path: Path):
 
 def fit(im: Image.Image) -> Image.Image:
     im = im.convert("RGB")
+    # Preserve the full frame: scale to width TW keeping aspect instead
+    # of cropping a 1080x2400 raw to 1920.
     sw, sh = im.size
-    scale = max(TW / sw, TH / sh)
-    nw, nh = int(sw * scale), int(sh * scale)
-    im = im.resize((nw, nh), Image.Resampling.LANCZOS)
-    left = (nw - TW) // 2
-    top = max(0, nh - TH)
-    return im.crop((left, top, left + TW, top + TH))
+    scale = TW / sw
+    return im.resize((TW, int(sh * scale)), Image.Resampling.LANCZOS)
 
 
 def dump() -> str:
@@ -358,7 +356,7 @@ def write_ready():
         files = sorted((ROOT / f"fastlane/metadata/android/{loc}/images/phoneScreenshots").glob("[1-6].png"))
         counts[loc] = len(files)
         for f in files:
-            assert Image.open(f).size == (1080, 1920)
+            assert Image.open(f).size == (1080, 2400)
     en1 = (ROOT / "fastlane/metadata/android/en-US/images/phoneScreenshots/1.png").read_bytes()
     de1 = (ROOT / "fastlane/metadata/android/de-DE/images/phoneScreenshots/1.png").read_bytes()
     ready = {
@@ -403,7 +401,7 @@ def write_ready():
         "screenshots": {
             "phone_en-US": counts["en-US"],
             "phone_de-DE": counts["de-DE"],
-            "size": "1080x1920",
+            "size": "1080x2400",
             "en_de_byte_identical": en1 == de1,
             "sevenInch": 0,
             "tenInch": 0,

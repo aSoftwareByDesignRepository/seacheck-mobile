@@ -1,11 +1,11 @@
 {
   "brand": "SEACHECK  ·  COASTAL NAV",
   "shots": {
-    "en-US-phone-01-map.png": {"kicker": "CHART", "headline": "GPS on the chart", "sub": "SOG, COG and position at deck level"},
-    "en-US-phone-02-passage-map.png": {"kicker": "ROUTE", "headline": "The route on the chart", "sub": "Course line and seamarks in one view"},
-    "en-US-phone-03-passage.png": {"kicker": "PASSAGE", "headline": "Sketch the passage", "sub": "Waypoints, leg bearings and ETAs — GPX export"},
-    "en-US-phone-04-downloads.png": {"kicker": "PACKS", "headline": "Download on Wi-Fi", "sub": "Chart packs ready before you cast off"},
-    "en-US-phone-05-offline.png": {"kicker": "OFFLINE", "headline": "Charts without signal", "sub": "Base map and seamarks stay on the device"},
-    "en-US-phone-06-disclaimer.png": {"kicker": "HONEST", "headline": "An aid, not a plotter", "sub": "Carry official charts — volunteer-made data"}
+    "en-US-phone-01-map.png": {"kicker": "ON COURSE", "headline": "The next waypoint shows clear figures", "sub": "Bearing, distance and ETA guide you to the next mark and on"},
+    "en-US-phone-02-passage-map.png": {"kicker": "LIVE GPS", "headline": "You see speed, course and fix at once", "sub": "SOG, COG and GPS accuracy, with coordinates to copy"},
+    "en-US-phone-03-passage.png": {"kicker": "PASSAGE PLAN", "headline": "Build the passage waypoint by waypoint", "sub": "Reorder marks, check each leg’s bearing and distance"},
+    "en-US-phone-04-downloads.png": {"kicker": "SAVE OFFLINE", "headline": "Save the area before signal goes", "sub": "Download corridor chart packs on Wi-Fi, size shown upfront"},
+    "en-US-phone-05-tracks.png": {"kicker": "TRACK LOG", "headline": "Record the run, keep the track", "sub": "Every completed passage shows its distance. Export it as GPX anytime"},
+    "en-US-phone-06-disclaimer.png": {"kicker": "STAY HONEST", "headline": "It aids navigation, plots no charts", "sub": "Volunteer-made map data: carry official charts alongside"}
   }
 }

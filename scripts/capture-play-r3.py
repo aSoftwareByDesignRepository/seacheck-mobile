@@ -14,7 +14,7 @@ from PIL import Image
 
 PKG = "de.softwarebydesign.seacheck"
 S = "emulator-5602"
-TW, TH = 1080, 1920
+TW = 1080
 ROOT = Path("/home/alex/Development/nextcloud-dev/mobile/seacheck")
 DOCS = ROOT / "docs/play-store/assets/screenshots"
 FARM = Path("/home/alex/Development/nextcloud-dev/.cursor/store-farm")
@@ -128,26 +128,23 @@ def cap(path: Path):
 
 
 def fit(im: Image.Image) -> Image.Image:
-    """Cover-crop 1080x1920 bottom-anchored (keeps Safety CTA)."""
+    """Scale to width 1080, full frame (supersedes bottom-anchor crop)."""
     im = im.convert("RGB")
+    # Preserve the full frame: scale to width TW keeping aspect instead
+    # of cropping a 1080x2400 raw to 1920.
     sw, sh_ = im.size
-    scale = max(TW / sw, TH / sh_)
-    nw, nh = int(sw * scale), int(sh_ * scale)
-    im = im.resize((nw, nh), Image.Resampling.LANCZOS)
-    left = (nw - TW) // 2
-    top = max(0, nh - TH)
-    return im.crop((left, top, left + TW, top + TH))
+    scale = TW / sw
+    return im.resize((TW, int(sh_ * scale)), Image.Resampling.LANCZOS)
 
 
 def fit_top(im: Image.Image) -> Image.Image:
-    """Cover-crop top-anchored — keeps map tip banners fully in frame when present."""
+    """Scale to width 1080, full frame (supersedes top-anchor crop)."""
     im = im.convert("RGB")
+    # Preserve the full frame: scale to width TW keeping aspect instead
+    # of cropping a 1080x2400 raw to 1920.
     sw, sh_ = im.size
-    scale = max(TW / sw, TH / sh_)
-    nw, nh = int(sw * scale), int(sh_ * scale)
-    im = im.resize((nw, nh), Image.Resampling.LANCZOS)
-    left = (nw - TW) // 2
-    return im.crop((left, 0, left + TW, TH))
+    scale = TW / sw
+    return im.resize((TW, int(sh_ * scale)), Image.Resampling.LANCZOS)
 
 
 def grant():
@@ -619,7 +616,7 @@ def write_locale_outputs(loc: str, raw: Path):
     for src_n, (dn, fn, mode) in mapping.items():
         src = raw / src_n
         img = fit_top(Image.open(src)) if mode == "top" else fit(Image.open(src))
-        assert img.size == (1080, 1920)
+        assert img.size == (1080, 2400)
         img.save(DOCS / f"{loc}-{dn}", "PNG", optimize=True)
         if loc == "en-US":
             img.save(DOCS / dn, "PNG", optimize=True)
@@ -682,7 +679,7 @@ def write_ready():
         c[loc] = len(files)
         hs = []
         for f in files:
-            assert Image.open(f).size == (1080, 1920), f
+            assert Image.open(f).size == (1080, 2400), f
             hs.append(hashlib.md5(f.read_bytes()).hexdigest())
         if len(set(hs)) < 6:
             raise SystemExit(f"fastlane {loc} duplicate md5 {hs}")
@@ -740,7 +737,7 @@ def write_ready():
         "screenshots": {
             "phone_en-US": c["en-US"],
             "phone_de-DE": c["de-DE"],
-            "size": "1080x1920",
+            "size": "1080x2400",
             "en_de_byte_identical": en1 == de1,
             "sevenInch": 0,
             "tenInch": 0,

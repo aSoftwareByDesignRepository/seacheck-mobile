@@ -1,11 +1,11 @@
 {
-  "brand": "SEACHECK  ·  COASTAL NAV",
+  "brand": "SEACHECK  ·  KYSTNAVIGASJON",
   "shots": {
-    "nb-NO-phone-01-map.png": {"kicker": "KART", "headline": "GPS på sjøkartet", "sub": "SOG, COG og posisjon på dekk"},
-    "nb-NO-phone-02-passage-map.png": {"kicker": "RUTE", "headline": "Ruten på kartet", "sub": "Kurslinje og sjømerker i ett bilde"},
-    "nb-NO-phone-03-passage.png": {"kicker": "ETAPPE", "headline": "Legg opp turen", "sub": "Waypoints, ben og ETA-er — GPX-eksport"},
-    "nb-NO-phone-04-downloads.png": {"kicker": "PAKKER", "headline": "Last ned på Wi-Fi", "sub": "Kortpakker klare før avgang"},
-    "nb-NO-phone-05-offline.png": {"kicker": "OFFLINE", "headline": "Kart uten dekning", "sub": "Grunnkart og sjømerker ligger på enheten"},
-    "nb-NO-phone-06-disclaimer.png": {"kicker": "ÆRLIG", "headline": "Et hjelpemiddel, ikke plotter", "sub": "Ha offisielle sjøkart om bord — frivillig data"}
+    "nb-NO-phone-01-map.png": {"kicker": "PÅ KURS", "headline": "Neste veipunkt står i klare tall", "sub": "Peiling, avstand og ETA fører deg til neste merke og videre"},
+    "nb-NO-phone-02-passage-map.png": {"kicker": "LIVE-GPS", "headline": "Du ser fart, kurs og fix straks", "sub": "SOG, COG og GPS-nøyaktighet, koordinater klare til å kopiere"},
+    "nb-NO-phone-03-passage.png": {"kicker": "PASSASJEPLAN", "headline": "Bygg passasjen veipunkt for veipunkt", "sub": "Omorganiser merkene og sjekk peiling og avstand for hver etappe"},
+    "nb-NO-phone-04-downloads.png": {"kicker": "OFFLINE", "headline": "Lagre området før signalet forsvinner", "sub": "Last ned kartpakker på Wi-Fi. Størrelsen ser du før du laster ned"},
+    "nb-NO-phone-05-tracks.png": {"kicker": "SPORLOGG", "headline": "Ta opp seilasen, ta vare på sporet", "sub": "Eksporter gjennomførte passasjer med distanse som GPX når du vil"},
+    "nb-NO-phone-06-disclaimer.png": {"kicker": "ÆRLIG TALT", "headline": "Den hjelper deg uden å plotte kart", "sub": "Kartdata fra frivillige: ha alltid offisielle kart med om bord"}
   }
 }

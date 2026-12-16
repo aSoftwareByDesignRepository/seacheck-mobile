@@ -1,11 +1,11 @@
 {
-  "brand": "SEACHECK  ·  COASTAL NAV",
+  "brand": "SEACHECK  ·  NAWIGACJA PRZYBRZEŻNA",
   "shots": {
-    "pl-PL-phone-01-map.png": {"kicker": "MAPA", "headline": "GPS na mapie", "sub": "SOG, COG i pozycja przy burcie"},
-    "pl-PL-phone-02-passage-map.png": {"kicker": "TRASA", "headline": "Trasa na mapie", "sub": "Linia kursu i znaki w jednym widoku"},
-    "pl-PL-phone-03-passage.png": {"kicker": "REJS", "headline": "Naszkicuj rejs", "sub": "Waypointy, kursy odcinków, ETA — GPX"},
-    "pl-PL-phone-04-downloads.png": {"kicker": "PACZKI", "headline": "Pobierz przez Wi-Fi", "sub": "Paczki map gotowe przed odpłynięciem"},
-    "pl-PL-phone-05-offline.png": {"kicker": "OFFLINE", "headline": "Mapy bez zasięgu", "sub": "Mapa bazowa i znaki zostają na urządzeniu"},
-    "pl-PL-phone-06-disclaimer.png": {"kicker": "UCZCIWIE", "headline": "Pomoc, nie ploter", "sub": "Miej oficjalne mapy — dane od wolontariuszy"}
+    "pl-PL-phone-01-map.png": {"kicker": "NA KURSIE", "headline": "Następny punkt pokazuje liczby", "sub": "Namiar, odległość i ETA prowadzą do następnej pławy i dalej"},
+    "pl-PL-phone-02-passage-map.png": {"kicker": "GPS NA ŻYWO", "headline": "Widzisz prędkość, kurs i pozycję", "sub": "SOG, COG i dokładność GPS oraz współrzędne gotowe do kopiowania"},
+    "pl-PL-phone-03-passage.png": {"kicker": "PLAN PRZEJŚCIA", "headline": "Planuj przejście punkt po punkcie", "sub": "Przestawiaj znaki i sprawdzaj namiar oraz dystans każdego odcinka"},
+    "pl-PL-phone-04-downloads.png": {"kicker": "OFFLINE", "headline": "Zapisz obszar, zanim zniknie zasięg", "sub": "Pobieraj pakiety map przez Wi-Fi, a rozmiar widzisz z góry"},
+    "pl-PL-phone-05-tracks.png": {"kicker": "DZIENNIK TRAS", "headline": "Nagraj rejs i zachowaj ślad", "sub": "Eksportuj ukończone przejścia z dystansem do GPX, kiedy chcesz"},
+    "pl-PL-phone-06-disclaimer.png": {"kicker": "UCZCIWIE", "headline": "SeaCheck pomaga Ci, nie kreśli map", "sub": "Dane map od wolontariuszy: miej zawsze oficjalne mapy na pokładzie"}
   }
 }

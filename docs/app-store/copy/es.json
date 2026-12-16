@@ -1,11 +1,11 @@
 {
-  "brand": "SEACHECK  ·  COASTAL NAV",
+  "brand": "SEACHECK  ·  NAVEGACIÓN COSTERA",
   "shots": {
-    "es-ES-phone-01-map.png": {"kicker": "CARTA", "headline": "GPS sobre la carta", "sub": "SOG, COG y posición a nivel de cubierta"},
-    "es-ES-phone-02-passage-map.png": {"kicker": "RUTA", "headline": "La ruta en la carta", "sub": "Línea de rumbo y señales en una vista"},
-    "es-ES-phone-03-passage.png": {"kicker": "TRAVESÍA", "headline": "Trace la travesía", "sub": "Waypoints, rumbos de tramo y ETAs — GPX"},
-    "es-ES-phone-04-downloads.png": {"kicker": "PAQUETES", "headline": "Descargue con Wi-Fi", "sub": "Cartas listas antes de soltar amarras"},
-    "es-ES-phone-05-offline.png": {"kicker": "OFFLINE", "headline": "Cartas sin cobertura", "sub": "Mapa base y señales quedan en el dispositivo"},
-    "es-ES-phone-06-disclaimer.png": {"kicker": "AVISO", "headline": "Una ayuda, no un plotter", "sub": "Lleve cartas oficiales — datos de voluntarios"}
+    "es-ES-phone-01-map.png": {"kicker": "EN RUMBO", "headline": "Lea su próximo punto en cifras claras", "sub": "Marcación, distancia y ETA le llevan más allá de la siguiente marca"},
+    "es-ES-phone-02-passage-map.png": {"kicker": "GPS EN VIVO", "headline": "Usted ve velocidad, rumbo y posición", "sub": "SOG, COG y precisión GPS, con coordenadas listas para copiar"},
+    "es-ES-phone-03-passage.png": {"kicker": "PLAN DE TRAVESÍA", "headline": "Trace la travesía punto a punto", "sub": "Reordene las marcas y revise marcación y distancia de cada tramo"},
+    "es-ES-phone-04-downloads.png": {"kicker": "SIN CONEXIÓN", "headline": "Guarde la zona antes de perder señal", "sub": "Descargue paquetes de cartas por Wi-Fi, con el tamaño por adelantado"},
+    "es-ES-phone-05-tracks.png": {"kicker": "REGISTRO", "headline": "Grave la ruta y conserve el registro", "sub": "Exporte travesías completadas con distancia a GPX cuando quiera"},
+    "es-ES-phone-06-disclaimer.png": {"kicker": "CON FRANQUEZA", "headline": "Le ayuda a navegar, sin trazar cartas", "sub": "Datos de voluntarios: lleve siempre cartas oficiales a bordo"}
   }
 }

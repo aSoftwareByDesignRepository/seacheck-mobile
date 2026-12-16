@@ -1,11 +1,11 @@
 {
-  "brand": "SEACHECK  ·  COASTAL NAV",
+  "brand": "SEACHECK  ·  NAVIGATION CÔTIÈRE",
   "shots": {
-    "fr-FR-phone-01-map.png": {"kicker": "CARTE", "headline": "Le GPS sur la carte", "sub": "SOG, COG et position depuis le pont"},
-    "fr-FR-phone-02-passage-map.png": {"kicker": "ROUTE", "headline": "La route sur la carte", "sub": "Route et marques dans une même vue"},
-    "fr-FR-phone-03-passage.png": {"kicker": "TRAVERSÉE", "headline": "Esquissez la traversée", "sub": "Waypoints, caps et ETAs — export GPX"},
-    "fr-FR-phone-04-downloads.png": {"kicker": "PACKS", "headline": "Téléchargez en Wi-Fi", "sub": "Cartes prêtes avant de larguer les amarres"},
-    "fr-FR-phone-05-offline.png": {"kicker": "OFFLINE", "headline": "Des cartes sans réseau", "sub": "Fond de carte et marques gardés à bord"},
-    "fr-FR-phone-06-disclaimer.png": {"kicker": "SINCÈRE", "headline": "Une aide, pas un plotter", "sub": "Gardez les cartes officielles — données bénévoles"}
+    "fr-FR-phone-01-map.png": {"kicker": "EN ROUTE", "headline": "Lisez le prochain point en chiffres", "sub": "Relèvement, distance et ETA vous guident vers la prochaine marque"},
+    "fr-FR-phone-02-passage-map.png": {"kicker": "GPS EN DIRECT", "headline": "Vous voyez vitesse, cap et position", "sub": "SOG, COG et précision GPS, avec des coordonnées à copier"},
+    "fr-FR-phone-03-passage.png": {"kicker": "PLAN DE PASSAGE", "headline": "Composez le passage point par point", "sub": "Réordonnez les marques, vérifiez cap et distance de chaque étape"},
+    "fr-FR-phone-04-downloads.png": {"kicker": "HORS LIGNE", "headline": "Sauvez votre zone avant la coupure", "sub": "Téléchargez les packs de cartes en Wi-Fi, taille affichée avant départ"},
+    "fr-FR-phone-05-tracks.png": {"kicker": "JOURNAL DE TRACE", "headline": "Gardez la trace de votre traversée", "sub": "Passages terminés et distances: exportez-les en GPX quand vous voulez"},
+    "fr-FR-phone-06-disclaimer.png": {"kicker": "EN TOUTE CLARTÉ", "headline": "Il vous aide à naviguer sans tracer", "sub": "Données bénévoles : gardez vos cartes officielles à bord"}
   }
 }

@@ -13,7 +13,7 @@ from PIL import Image
 
 PKG = "de.softwarebydesign.seacheck"
 S = "emulator-5602"
-TW, TH = 1080, 1920
+TW = 1080
 ROOT = Path("/home/alex/Development/nextcloud-dev/mobile/seacheck")
 DOCS = ROOT / "docs/play-store/assets/screenshots"
 FARM = Path("/home/alex/Development/nextcloud-dev/.cursor/store-farm")
@@ -94,13 +94,11 @@ def cap(path: Path):
 
 def fit(im: Image.Image) -> Image.Image:
     im = im.convert("RGB")
+    # Preserve the full frame: scale to width TW keeping aspect instead
+    # of cropping a 1080x2400 raw to 1920.
     sw, sh_ = im.size
-    scale = max(TW / sw, TH / sh_)
-    nw, nh = int(sw * scale), int(sh_ * scale)
-    im = im.resize((nw, nh), Image.Resampling.LANCZOS)
-    left = (nw - TW) // 2
-    top = max(0, nh - TH)
-    return im.crop((left, top, left + TW, top + TH))
+    scale = TW / sw
+    return im.resize((TW, int(sh_ * scale)), Image.Resampling.LANCZOS)
 
 
 def focus():
@@ -264,7 +262,7 @@ def write_locale(loc: str, raw: Path):
         if not src.exists() or src.stat().st_size < 50000:
             raise SystemExit(f"weak/missing {src}")
         img = fit(Image.open(src))
-        assert img.size == (1080, 1920)
+        assert img.size == (1080, 2400)
         img.save(DOCS / f"{loc}-{dn}", "PNG", optimize=True)
         if loc == "en-US":
             img.save(DOCS / dn, "PNG", optimize=True)
@@ -324,7 +322,7 @@ def write_ready():
         files = sorted((ROOT / f"fastlane/metadata/android/{loc}/images/phoneScreenshots").glob("[1-6].png"))
         c[loc] = len(files)
         for f in files:
-            assert Image.open(f).size == (1080, 1920)
+            assert Image.open(f).size == (1080, 2400)
     en1 = (ROOT / "fastlane/metadata/android/en-US/images/phoneScreenshots/1.png").read_bytes()
     de1 = (ROOT / "fastlane/metadata/android/de-DE/images/phoneScreenshots/1.png").read_bytes()
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -370,7 +368,7 @@ def write_ready():
         "screenshots": {
             "phone_en-US": c["en-US"],
             "phone_de-DE": c["de-DE"],
-            "size": "1080x1920",
+            "size": "1080x2400",
             "en_de_byte_identical": en1 == de1,
             "sevenInch": 0,
             "tenInch": 0,
