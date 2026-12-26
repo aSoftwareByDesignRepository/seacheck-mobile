@@ -8,7 +8,15 @@
 const { spawnSync } = require('child_process');
 const fs = require('fs');
 const path = require('path');
-const { ensureJestBail, ensureJestForceExit, acquireMutationLock } = require('../../scripts/lib/mutation-jest-bail.cjs');
+let mutationJestLib;
+try {
+  // Monorepo checkout: shared lib at mobile/scripts/lib/.
+  mutationJestLib = require('../../scripts/lib/mutation-jest-bail.cjs');
+} catch {
+  // Standalone repo: vendored copy under scripts/lib/.
+  mutationJestLib = require('./lib/mutation-jest-bail.cjs');
+}
+const { ensureJestBail, ensureJestForceExit, acquireMutationLock } = mutationJestLib;
 
 const root = path.resolve(__dirname, '..');
 const backupDir = path.join(__dirname, '.mutation-backups');

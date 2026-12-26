@@ -70,7 +70,12 @@ trap cleanup EXIT
 start_metro() {
   if curl -sf -o /dev/null "http://127.0.0.1:${METRO_PORT}/status"; then
     # A listening port is not proof it is our Metro (foreign_dev_server_on_port).
-    source "$ROOT/../scripts/metro-guard.sh"
+    # In-repo vendored copy (standalone) or monorepo sibling (mobile/scripts).
+    if [[ -f "$ROOT/scripts/metro-guard.sh" ]]; then
+      source "$ROOT/scripts/metro-guard.sh"
+    else
+      source "$ROOT/../scripts/metro-guard.sh"
+    fi
     assert_own_metro "$METRO_PORT" "$ROOT" "SEACHECK_METRO_PORT" || exit 1
     log "Metro already on :${METRO_PORT} (ours)"
     return 0
