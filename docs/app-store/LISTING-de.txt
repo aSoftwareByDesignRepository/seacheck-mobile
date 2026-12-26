@@ -59,7 +59,7 @@ https://software-by-design.de
 https://software-by-design.de
 
 --- Privacy policy URL ---
-https://nextcloud.software-by-design.de/de/privacy-seacheck-mobile.html
+https://nextcloud.software-by-design.de/de/datenschutz-seacheck-mobile.html
 
 --- Copyright ---
 2026 Software by Design GbR

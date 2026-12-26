@@ -43,4 +43,4 @@ info@software-by-design.de
 (optional, leave blank or use software-by-design.de)
 
 --- Datenschutzerklärung-URL ---
-https://nextcloud.software-by-design.de/de/privacy-seacheck-mobile.html
+https://nextcloud.software-by-design.de/de/datenschutz-seacheck-mobile.html
