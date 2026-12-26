@@ -39,9 +39,21 @@ tags:
     clearState: false
     stopApp: false
 - openLink: "exp+seacheck://expo-development-client/?url=http%3A%2F%2F10.0.2.2%3A8092"
-- tapOn:
-    text: "Continue"
+# Dev chrome may appear with a delay after process death — give it a moment,
+# then dismiss repeatedly (dev-menu intro, Expo tools, stacked LogBox warnings).
+- extendedWaitUntil:
+    visible:
+      text: "Continue|Minimize|Dismiss"
+    timeout: 30000
     optional: true
+- runFlow: "06-dismiss-dev-chrome.yaml"
+- runFlow: "06-dismiss-dev-chrome.yaml"
+- runFlow: "06-dismiss-dev-chrome.yaml"
+- runFlow: "06-dismiss-dev-chrome.yaml"
+- runFlow: "06-dismiss-dev-chrome.yaml"
+- runFlow: "06-dismiss-dev-chrome.yaml"
+- runFlow: "06-dismiss-dev-chrome.yaml"
+- runFlow: "06-dismiss-dev-chrome.yaml"
 # Dev client may re-show onboarding chrome after process death — reuse helper.
 - runFlow: 01-onboarding-skip.yaml
 - runFlow: 01b-open-downloads.yaml

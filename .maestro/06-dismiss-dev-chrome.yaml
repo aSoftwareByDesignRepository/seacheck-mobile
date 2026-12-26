@@ -1,0 +1,21 @@
+appId: de.softwarebydesign.seacheck
+tags:
+  - helper
+---
+# One pass of dev-chrome dismissal after a dev-client (re)launch.
+# Intended to be run via `runFlow: {file: ..., times: N}` — post-kill the dev
+# client may stack: dev-menu intro ("Continue"), Expo tools sheet ("Close"),
+# then per-warning LogBox dialogs ("Minimize" collapses the whole stack,
+# "Dismiss" pops one). Each tap is optional so a clean relaunch costs ~0s.
+- tapOn:
+    text: "Continue"
+    optional: true
+- tapOn:
+    text: "Minimize"
+    optional: true
+- tapOn:
+    text: "Dismiss"
+    optional: true
+- tapOn:
+    text: "Close"
+    optional: true
