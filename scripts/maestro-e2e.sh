@@ -351,6 +351,12 @@ wait_for_js_ui() {
     fi
     if printf '%s' "$xml" | grep -q "package=\"$APP_ID\"" && \
        printf '%s' "$xml" | grep -Eqi 'problem loading|ConnectException|Failed to connect to|Could not connect to development'; then
+      log "UI dump (dev-launcher error):"
+      printf '%s' "$xml" | tr '>' '>\n' | grep -E 'package=|text=|content-desc=|resource-id=' | head -60 || true
+      log "manifest probe from host:"
+      curl -sm 10 -H 'expo-platform: android' "http://127.0.0.1:${METRO_PORT}/" | head -c 2000 || true
+      log "logcat tail:"
+      adb -s "$DEVICE" logcat -d -t 200 2>/dev/null | grep -iE 'seacheck|expo|ReactNative|Metro|SoLoader|connect' | tail -40 || true
       die "Dev Launcher failed to reach Metro on 10.0.2.2:${METRO_PORT} (also reversed tcp:${METRO_PORT})"
     fi
     if printf '%s' "$xml" | grep -q "package=\"$APP_ID\"" && printf '%s' "$xml" | grep -q 'text="Continue"'; then

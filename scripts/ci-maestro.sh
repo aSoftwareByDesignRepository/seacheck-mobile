@@ -110,6 +110,16 @@ adb -s "$DEVICE" install -r "$APK"
 start_metro
 adb -s "$DEVICE" reverse "tcp:${METRO_PORT}" "tcp:${METRO_PORT}" >/dev/null 2>&1 || true
 
+# Cold-cache dev bundles take tens of seconds; the dev launcher surfaces a
+# connect error if the first request outlives its timeout. Compile the bundle
+# host-side first so the device's initial load is a cache hit.
+log "warming Metro bundle (cold transform can take ~1 min)"
+for ep in index.bundle .expo/.virtual-metro-entry.bundle; do
+  code="$(curl -s -o /dev/null -w '%{http_code}' --max-time 300 \
+    "http://127.0.0.1:${METRO_PORT}/${ep}?platform=android&dev=true&hot=false&lazy=true&minify=false")"
+  log "warm ${ep} -> HTTP ${code}"
+done
+
 # Retry once — OpenSeaMap CDN / cold Metro bundle flakes are common on GHA.
 # Run cancel and kill as separate invocations (each pm-clears). Chaining both
 # in one `maestro test` left kill mid-flow asserting onboarding after cancel
