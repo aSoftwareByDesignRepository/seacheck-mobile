@@ -4,6 +4,10 @@ tags:
 ---
 # Open Downloads — Atlas phones expose tab.downloads directly; compact may use More sheet.
 # Stay on this screen briefly so the hidden offline map engine can mount (Map tab unfocused).
+# A resumed download's failure report overlays the shell (tabs unreachable) — clear first.
+- tapOn:
+    id: "downloadFailure.dismiss"
+    optional: true
 - runFlow:
     when:
       visible:
@@ -24,6 +28,15 @@ tags:
           timeout: 15000
       - tapOn:
           id: "tab.downloads"
+# The resumed download can surface a failure report mid-navigation; wait for
+# either outcome, dismiss if needed, then assert the real screen.
+- extendedWaitUntil:
+    visible:
+      id: "screen.downloads|downloadFailure.dismiss"
+    timeout: 30000
+- tapOn:
+    id: "downloadFailure.dismiss"
+    optional: true
 - extendedWaitUntil:
     visible:
       id: "screen.downloads"

@@ -4,6 +4,11 @@ tags:
 ---
 # Reach map chrome from cold start (onboarding) or warm start (already past it).
 # Never require screen.onboarding — kill-mid / chained runs may already be on tabs.
+# A download killed mid-flight surfaces its failure report after relaunch —
+# it overlays the whole shell, so clear it before asserting anything.
+- tapOn:
+    id: "downloadFailure.dismiss"
+    optional: true
 - extendedWaitUntil:
     visible:
       id: "screen\\.onboarding|tab\\.map"
