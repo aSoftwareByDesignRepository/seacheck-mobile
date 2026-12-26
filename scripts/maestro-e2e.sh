@@ -25,8 +25,31 @@ MAESTRO_AVD="${SEACHECK_MAESTRO_AVD:-SeaCheck_Atlas_API_36}"
 CLEAR="${SEACHECK_MAESTRO_CLEAR:-1}"
 DISABLE_RIVALS="${SEACHECK_MAESTRO_DISABLE_RIVALS:-1}"
 ANDROID_HOME="${ANDROID_HOME:-/home/alex/Android/Sdk}"
-# shellcheck source=../../scripts/emulator-acquire.sh
-source "$APP_ROOT/../scripts/emulator-acquire.sh"
+_EMU_ACQUIRE="$APP_ROOT/../scripts/emulator-acquire.sh"
+if [[ -f "$_EMU_ACQUIRE" ]]; then
+  # Monorepo checkout — shared lock registry (emulator-iron-law).
+  # shellcheck source=../../scripts/emulator-acquire.sh
+  source "$_EMU_ACQUIRE"
+else
+  # Standalone repo / CI: the device is already booted by the caller
+  # (SEACHECK_MAESTRO_DEVICE / ANDROID_SERIAL / single adb emulator).
+  emulator_acquire() {
+    local prefer=""
+    while [[ $# -gt 0 ]]; do
+      case "$1" in
+        --prefer-serial) prefer="$2"; shift 2 ;;
+        *) shift ;;
+      esac
+    done
+    ANDROID_SERIAL="${prefer:-${SEACHECK_MAESTRO_DEVICE:-${ANDROID_SERIAL:-${DETOX_ADB_NAME:-}}}}"
+    if [[ -z "$ANDROID_SERIAL" ]]; then
+      ANDROID_SERIAL="$(adb devices | awk '/^emulator-/{ if ($2 == "device") { print $1; exit } }')"
+    fi
+    [[ -n "$ANDROID_SERIAL" ]] || { echo "emulator_acquire: no adb device (set SEACHECK_MAESTRO_DEVICE)" >&2; return 1; }
+    export ANDROID_SERIAL
+  }
+  emulator_release() { :; }
+fi
 export PATH="${HOME}/.maestro/bin:${PATH}"
 
 log() { printf '==> %s\n' "$*"; }
