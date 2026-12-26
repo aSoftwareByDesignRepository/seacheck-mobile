@@ -3,7 +3,9 @@ import path from 'path';
 
 const root = path.resolve(__dirname, '..');
 const androidRoot = path.join(root, 'android');
-const hasAndroidTree = fs.existsSync(androidRoot);
+// ci-unit syncs android/app/src/main/assets/map/chart-style.json before jest —
+// a partial tree is not a prebuild. Only a real `expo prebuild` output counts.
+const hasAndroidTree = fs.existsSync(path.join(androidRoot, 'app/build.gradle'));
 
 describe('Android Play compliance toolchain (SeaCheck)', () => {
   it('unlocks orientation for large screens (no portrait lock)', () => {
