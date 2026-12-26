@@ -56,6 +56,28 @@ tags:
 - runFlow: "06-dismiss-dev-chrome.yaml"
 # Dev client may re-show onboarding chrome after process death — reuse helper.
 - runFlow: 01-onboarding-skip.yaml
+# Post-kill the pack auto-resumes and pins the Map tab (exclusiveMapSession —
+# "stay on the Map tab until saving finishes"), so no nav target renders.
+# Wait for the resume to surface as banner OR failure report, then clear both.
+- extendedWaitUntil:
+    visible:
+      id: "downloads\\.globalSessionChrome\\.cancel|downloadFailure\\.dismiss"
+    timeout: 180000
+    optional: true
+- tapOn:
+    id: "downloadFailure.dismiss"
+    optional: true
+- tapOn:
+    id: "downloads\\.globalSessionChrome\\.cancel"
+    optional: true
+- extendedWaitUntil:
+    notVisible:
+      id: "downloads\\.globalSessionChrome\\.cancel|map\\.downloadSession"
+    timeout: 90000
+    optional: true
+- tapOn:
+    id: "downloadFailure.dismiss"
+    optional: true
 - runFlow: 01b-open-downloads.yaml
 - waitForAnimationToEnd:
     timeout: 5000

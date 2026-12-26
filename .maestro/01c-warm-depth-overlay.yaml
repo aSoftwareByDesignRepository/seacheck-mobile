@@ -4,6 +4,10 @@ tags:
   - overlays
 ---
 # Enable the online depth overlay (GEBCO WMS) and confirm it appears on the map.
+# A resumed download's failure report can overlay the shell — clear first.
+- tapOn:
+    id: "downloadFailure.dismiss"
+    optional: true
 - tapOn:
     id: "tab.more"
 - extendedWaitUntil:
@@ -12,6 +16,13 @@ tags:
     timeout: 15000
 - tapOn:
     id: "tab.settings"
+- extendedWaitUntil:
+    visible:
+      id: "screen.settings|downloadFailure.dismiss"
+    timeout: 30000
+- tapOn:
+    id: "downloadFailure.dismiss"
+    optional: true
 - extendedWaitUntil:
     visible:
       id: "screen.settings"
