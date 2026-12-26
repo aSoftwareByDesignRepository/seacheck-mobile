@@ -1,6 +1,8 @@
 /**
  * Persist ChartStyleLocalServer + localhost cleartext + chart-style asset across prebuild.
  * Android OfflineManager createPack needs http://127.0.0.1:18765/chart-style.json.
+ * 10.0.2.2 is the emulator's host-loopback alias — the dev-client deep link
+ * (http://10.0.2.2:PORT) is cleartext and fails without this domain.
  */
 const {
   withDangerousMod,
@@ -128,6 +130,7 @@ const XML_SOURCE = `<?xml version="1.0" encoding="utf-8"?>
   <domain-config cleartextTrafficPermitted="true">
     <domain includeSubdomains="false">127.0.0.1</domain>
     <domain includeSubdomains="false">localhost</domain>
+    <domain includeSubdomains="false">10.0.2.2</domain>
   </domain-config>
   <base-config cleartextTrafficPermitted="false" />
 </network-security-config>
